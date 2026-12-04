@@ -93,7 +93,7 @@ def main() -> None:
     with tarfile.open(fileobj=io.BytesIO(tar)) as t:
         members = [m for m in t.getmembers() if not any(fnmatch(m.name, g) for g in excludes)]
         t.extractall(out, members=members, filter="data")
-    dropped = len(t.getmembers()) - len(members)
+        dropped = len(t.getmembers()) - len(members)
 
     secrets = secret_values()
     problems = []
