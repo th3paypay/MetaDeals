@@ -1,0 +1,212 @@
+[
+ {
+  "id": "base1-4",
+  "name": "Charizard",
+  "number": "4",
+  "set_total": "102",
+  "set": "Base Set"
+ },
+ {
+  "id": "base1-58",
+  "name": "Pikachu",
+  "number": "58",
+  "set_total": "102",
+  "set": "Base Set"
+ },
+ {
+  "id": "base1-2",
+  "name": "Blastoise",
+  "number": "2",
+  "set_total": "102",
+  "set": "Base Set"
+ },
+ {
+  "id": "base2-7",
+  "name": "Nidoqueen",
+  "number": "7",
+  "set_total": "64",
+  "set": "Jungle"
+ },
+ {
+  "id": "base3-4",
+  "name": "Dragonite",
+  "number": "4",
+  "set_total": "62",
+  "set": "Fossil"
+ },
+ {
+  "id": "neo1-9",
+  "name": "Lugia",
+  "number": "9",
+  "set_total": "111",
+  "set": "Neo Genesis"
+ },
+ {
+  "id": "gym2-2",
+  "name": "Blaine's Charizard",
+  "number": "2",
+  "set_total": "132",
+  "set": "Gym Challenge"
+ },
+ {
+  "id": "ecard1-6",
+  "name": "Charizard",
+  "number": "6",
+  "set_total": "165",
+  "set": "Expedition Base Set"
+ },
+ {
+  "id": "dp3-3",
+  "name": "Charizard",
+  "number": "3",
+  "set_total": "132",
+  "set": "Secret Wonders"
+ },
+ {
+  "id": "pl2-103",
+  "name": "Alakazam E4 LV.X",
+  "number": "103",
+  "set_total": "111",
+  "set": "Rising Rivals"
+ },
+ {
+  "id": "hgss1-1",
+  "name": "Arcanine",
+  "number": "1",
+  "set_total": "123",
+  "set": "HeartGold SoulSilver"
+ },
+ {
+  "id": "bw1-114",
+  "name": "Zekrom",
+  "number": "114",
+  "set_total": "114",
+  "set": "Black & White"
+ },
+ {
+  "id": "xy1-5",
+  "name": "Beedrill",
+  "number": "5",
+  "set_total": "146",
+  "set": "XY"
+ },
+ {
+  "id": "xy12-11",
+  "name": "Charizard",
+  "number": "11",
+  "set_total": "108",
+  "set": "Evolutions"
+ },
+ {
+  "id": "sm1-138",
+  "name": "Lurantis GX",
+  "number": "138",
+  "set_total": "149",
+  "set": "Sun & Moon"
+ },
+ {
+  "id": "sm12-194",
+  "name": "Island Challenge Amulet",
+  "number": "194",
+  "set_total": "236",
+  "set": "Cosmic Eclipse"
+ },
+ {
+  "id": "swsh1-1",
+  "name": "Celebi V",
+  "number": "1",
+  "set_total": "202",
+  "set": "Sword & Shield"
+ },
+ {
+  "id": "swsh4-44",
+  "name": "Pikachu VMAX",
+  "number": "44",
+  "set_total": "185",
+  "set": "Vivid Voltage"
+ },
+ {
+  "id": "swsh7-215",
+  "name": "Umbreon VMAX",
+  "number": "215",
+  "set_total": "203",
+  "set": "Evolving Skies"
+ },
+ {
+  "id": "swsh9-154",
+  "name": "Charizard V",
+  "number": "154",
+  "set_total": "172",
+  "set": "Brilliant Stars"
+ },
+ {
+  "id": "swshp-SWSH050",
+  "name": "Charizard V",
+  "number": "SWSH050",
+  "set_total": null,
+  "set": "SWSH Black Star Promos"
+ },
+ {
+  "id": "sv02-254",
+  "name": "Iono",
+  "number": "254",
+  "set_total": "193",
+  "set": "Paldea Evolved"
+ },
+ {
+  "id": "sv03.5-199",
+  "name": "Charizard ex",
+  "number": "199",
+  "set_total": "165",
+  "set": "151"
+ },
+ {
+  "id": "sv04.5-234",
+  "name": "Charizard ex",
+  "number": "234",
+  "set_total": "91",
+  "set": "Paldean Fates"
+ },
+ {
+  "id": "sv06-130",
+  "name": "Dragapult ex",
+  "number": "130",
+  "set_total": "167",
+  "set": "Twilight Masquerade"
+ },
+ {
+  "id": "sv08-238",
+  "name": "Pikachu ex",
+  "number": "238",
+  "set_total": "191",
+  "set": "Surging Sparks"
+ },
+ {
+  "id": "ex3-100",
+  "name": "Charizard",
+  "number": "100",
+  "set_total": "97",
+  "set": "Dragon"
+ },
+ {
+  "id": "ex8-105",
+  "name": "Latias \u2606",
+  "number": "105",
+  "set_total": "107",
+  "set": "Deoxys"
+ },
+ {
+  "id": "dp1-130",
+  "name": "Metal Energy",
+  "number": "130",
+  "set_total": "130",
+  "set": "Diamond & Pearl"
+ },
+ {
+  "id": "bw5-101",
+  "name": "Twist Mountain",
+  "number": "101",
+  "set_total": "108",
+  "set": "Dark Explorers"
+ }
+]

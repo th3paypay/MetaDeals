@@ -1,0 +1,27 @@
+eBay Browse quota 1770 < 2000: lean gate (skipping multi, items, aisle)
+{
+ "at": "2026-12-02 07:08:14",
+ "metrics": {
+  "tests_passed": 83,
+  "tests_failed": 0,
+  "single_correct": 30,
+  "single_wrong_confident": 0,
+  "single_p50_s": 4.7,
+  "tcgdex_up": 0,
+  "e2e_failures": 0,
+  "gate_minutes": 2.6
+ },
+ "baseline": {
+  "tests_passed": 80,
+  "single_correct": 30,
+  "single_p50_s": 4.57,
+  "multi_right": 101,
+  "items_brand_ok": 12,
+  "items_comps_sane": 1,
+  "aisle_found": 18,
+  "aisle_tags_ok": 9,
+  "aisle_invented_prices": 0
+ },
+ "pass": true,
+ "problems": []
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card Scout Admin</title>
+<link rel="stylesheet" href="../sim/sim.css">
+<style>
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+  .kpi { background: var(--panel-2); border-radius: 10px; padding: 10px; }
+  .kpi b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  table.t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.t td, table.t th { padding: 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  table.t th { color: var(--muted); font-weight: 500; }
+  .scroll { overflow-x: auto; }
+  .ok { color: var(--green); } .bad { color: var(--red); }
+  .qr { background: #fff; padding: 8px; border-radius: 10px; width: 220px; }
+  .qr svg { width: 100%; height: auto; display: block; }
+  pre { white-space: pre-wrap; word-break: break-word; font-size: 12px; background: var(--panel-2); padding: 10px; border-radius: 10px; max-height: 420px; overflow: auto; }
+  main { max-width: 1100px; }
+  #app:not([hidden]) { display: grid; gap: 12px; }
+  code.tok { word-break: break-all; font-size: 12px; }
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand">Card Scout <span class="muted">admin</span></div>
+  <div class="pills"><a class="pill" href="/sim/">Simulator</a><a class="pill" href="/docs">API docs</a><button id="logout" class="pill" hidden>Log out</button></div></header>
+<main>
+  <section id="login" class="card" hidden>
+    <h2>Sign in</h2>
+    <form id="login-form" class="grid">
+      <label>Username <input id="u" autocomplete="username" value="admin"></label>
+      <label>Password <input id="p" type="password" autocomplete="current-password"></label>
+      <button class="btn primary">Sign in</button>
+    </form>
+    <p id="login-err" class="err small"></p>
+  </section>
+
+  <div id="app" hidden>
+    <section class="card"><h2>Overview</h2><div id="kpis" class="kpis"></div></section>
+    <section class="card"><h2>Who did the work <span class="muted" style="font-weight:400">last 7 days</span></h2>
+      <div class="scroll"><table class="t" id="routing"></table></div>
+      <div class="scroll"><table class="t" id="life-routing" style="margin-top:10px"></table></div></section>
+    <section class="card"><h2>Regression gate <span class="muted" style="font-weight:400">last 20 runs</span></h2>
+      <div class="scroll"><table class="t" id="gates"></table></div></section>
+    <section class="card"><h2>Integrations</h2><div class="scroll"><table class="t" id="integrations"></table></div></section>
+    <section class="card">
+      <h2>Devices</h2>
+      <form id="token-form" class="row"><input id="token-label" placeholder="Device name, e.g. Pixel phone" required style="flex:1"><button class="btn primary">Create pairing code</button></form>
+      <div id="new-token" hidden class="row" style="align-items:flex-start;gap:16px">
+        <div class="qr" id="qr"></div>
+        <div style="flex:1;min-width:220px">
+          <p>Scan with the phone camera to open the simulator already paired. This token is shown once.</p>
+          <p><a id="pair-url" target="_blank" rel="noopener">open pairing link</a></p>
+          <p class="small muted">Token: <code class="tok" id="tok"></code></p>
+        </div>
+      </div>
+      <div class="scroll"><table class="t" id="tokens"></table></div>
+    </section>
+    <section class="card">
+      <h2>Scans <input id="q" placeholder="filter by card name" style="max-width:220px;margin-left:auto"></h2>
+      <div class="scroll"><table class="t" id="scans"></table></div>
+      <pre id="detail" hidden></pre>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const j = async (path, opts = {}) => {
+  const r = await fetch(path, { credentials: "same-origin", ...opts, headers: { "Content-Type": "application/json", ...(opts.headers || {}) } });
+  if (r.status === 401) { showLogin(); throw new Error("auth"); }
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
+  return r.json();
+};
+const td = (t, cls) => { const e = document.createElement("td"); e.textContent = t ?? ""; if (cls) e.className = cls; return e; };
+const th = (...names) => { const tr = document.createElement("tr"); for (const n of names) { const e = document.createElement("th"); e.textContent = n; tr.append(e); } return tr; };
+const money = (v) => v == null ? "—" : "$" + Number(v).toFixed(2);
+
+function showLogin() { $("login").hidden = false; $("app").hidden = true; $("logout").hidden = true; }
+async function boot() {
+  try { await j("/admin/api/me"); } catch { return; }
+  $("login").hidden = true; $("app").hidden = false; $("logout").hidden = false;
+  await Promise.all([stats(), routing(), integrations(), tokens(), scans()]);
+}
+async function stats() {
+  const s = await j("/admin/api/stats");
+  const items = [["Scans", s.scans], ["Sessions", s.sessions], ["Avg scan", s.avg_duration_ms ? (s.avg_duration_ms / 1000).toFixed(1) + "s" : "—"],
+    ...Object.entries(s.by_verdict).map(([k, v]) => [k, v])];
+  $("kpis").replaceChildren(...items.map(([k, v]) => { const d = document.createElement("div"); d.className = "kpi"; const b = document.createElement("b"); b.textContent = v; d.append(b, k); return d; }));
+}
+async function routing() {
+  const r = await j("/admin/api/routing?days=7");
+  $("routing").replaceChildren(th("Scan kind", "Scans", "Spark only", "Used Claude", "Median", "Average"),
+    ...Object.entries(r.scans).map(([k, v]) => { const tr = document.createElement("tr");
+      tr.append(td(k), td(v.scans), td(v.local_only_pct + "%"), td(v.claude_pct + "%"), td(v.p50_s != null ? v.p50_s + "s" : "—"),
+        td(v.avg_s != null ? v.avg_s + "s" : "—")); return tr; }));
+  $("life-routing").replaceChildren(th("Everyday answered by", "Answers", "Average"),
+    ...Object.entries(r.everyday).map(([k, v]) => { const tr = document.createElement("tr");
+      tr.append(td(k), td(v.answers), td(v.avg_s != null ? v.avg_s + "s" : "—")); return tr; }));
+  $("gates").replaceChildren(th("When", "Result", "Tests", "Cards", "Card p50", "Everyday", "Problems"),
+    ...r.gate_history.map((g) => { const m = g.metrics || {}; const tr = document.createElement("tr");
+      tr.append(td(g.at), td(g.pass ? "PASS" : "FAIL", g.pass ? "ok" : "bad"), td(m.tests_passed), td(m.single_correct != null ? m.single_correct + "/30" : "—"),
+        td(m.single_p50_s != null ? m.single_p50_s + "s" : "—"), td(m.life_look_ok != null ? `${m.life_look_ok}/12 · ${m.life_tasks_ok}/7` : "—"),
+        td((g.problems || []).join("; "))); return tr; }));
+}
+async function integrations() {
+  const rows = await j("/admin/api/integrations");
+  $("integrations").replaceChildren(th("Integration", "Status", "Manual action"), ...rows.map((r) => {
+    const tr = document.createElement("tr");
+    tr.append(td(r.name + (r.detail ? " — " + r.detail : "")), td(r.ok ? "ready" : "not configured", r.ok ? "ok" : "bad"), td(r.action || ""));
+    return tr;
+  }));
+}
+async function tokens() {
+  const rows = await j("/admin/api/tokens");
+  $("tokens").replaceChildren(th("Device", "Token", "Created", "Last used", ""), ...rows.map((t) => {
+    const tr = document.createElement("tr");
+    const act = document.createElement("td");
+    if (!t.revoked) { const b = document.createElement("button"); b.className = "btn small"; b.textContent = "Revoke";
+      b.onclick = async () => { if (confirm("Revoke " + t.label + "?")) { await j(`/admin/api/tokens/${t.id}/revoke`, { method: "POST" }); tokens(); } }; act.append(b); }
+    else act.textContent = "revoked";
+    tr.append(td(t.label), td(t.prefix + "…"), td(t.created_at.slice(0, 16).replace("T", " ")), td(t.last_used_at ? t.last_used_at.slice(0, 16).replace("T", " ") : "never"), act);
+    return tr;
+  }));
+}
+async function scans() {
+  const q = $("q").value.trim();
+  const rows = await j("/admin/api/scans?limit=100" + (q ? "&q=" + encodeURIComponent(q) : ""));
+  $("scans").replaceChildren(th("When", "Card", "Verdict", "Ref", "Ask", "Offers (open/target/max)", "Method", "Time", "Errors"), ...rows.map((s) => {
+    const tr = document.createElement("tr");
+    tr.style.cursor = "pointer";
+    tr.onclick = async () => { const d = await j("/admin/api/scans/" + s.id); $("detail").hidden = false; $("detail").textContent = JSON.stringify(d, null, 2); $("detail").scrollIntoView({ behavior: "smooth" }); };
+    const o = s.offer;
+    tr.append(td(s.created_at.slice(5, 16).replace("T", " ")), td((s.card_name || "—") + (s.catalog_id ? " (" + s.catalog_id + ")" : "")),
+      td(s.verdict, "v-" + s.verdict), td(money(s.reference_price_usd)), td(money(s.asking_price)),
+      td(o ? `${money(o.opening)} / ${money(o.target)} / ${money(o.maximum)}` : "—"), td(s.method), td(s.duration_ms ? (s.duration_ms / 1000).toFixed(1) + "s" : ""),
+      td((s.errors || []).length ? s.errors.length + " ⚠" : "", (s.errors || []).length ? "bad" : ""));
+    return tr;
+  }));
+}
+$("login-form").onsubmit = async (e) => {
+  e.preventDefault();
+  $("login-err").textContent = "";
+  try { await j("/admin/api/login", { method: "POST", body: JSON.stringify({ username: $("u").value, password: $("p").value }) }); $("p").value = ""; boot(); }
+  catch (err) { $("login-err").textContent = err.message; }
+};
+$("logout").onclick = async () => { await j("/admin/api/logout", { method: "POST" }); showLogin(); };
+$("token-form").onsubmit = async (e) => {
+  e.preventDefault();
+  const r = await j("/admin/api/tokens", { method: "POST", body: JSON.stringify({ label: $("token-label").value }) });
+  $("new-token").hidden = false;
+  $("qr").innerHTML = r.qr_svg;  // server-generated SVG from the qrcode library
+  $("pair-url").href = r.pair_url;
+  $("tok").textContent = r.token;
+  $("token-label").value = "";
+  tokens();
+};
+let qt; $("q").oninput = () => { clearTimeout(qt); qt = setTimeout(scans, 250); };
+showLogin(); boot();
+setInterval(() => { if (!$("app").hidden) { stats(); } }, 30000);
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+[
+ {
+  "file": "item0.jpg",
+  "src": "/data/items_eval_0.jpg",
+  "brand": "Pyrex",
+  "query": "Pyrex Butterprint mixing bowl",
+  "title": "Vintage Pyrex Butterprint Amish 402 Mixing Bowl 1.5 Qt Turquoise on White",
+  "model_re": "butterprint"
+ },
+ {
+  "file": "item1.jpg",
+  "src": "/data/items_eval_1.jpg",
+  "brand": "Canon",
+  "query": "Canon AE-1 Program 35mm film camera",
+  "title": "Canon AE-1 Program 35mm SLR Film Camera + 50mm 1:1.8 Canon Lens WORKING GREAT!!!",
+  "model_re": "ae-?1"
+ },
+ {
+  "file": "item2.jpg",
+  "src": "/data/items_eval_2.jpg",
+  "brand": "Nintendo",
+  "query": "Nintendo 64 console N64",
+  "title": "EXCELLENT - N64 Nintendo 64 Console + UP TO 4 NEW CONTROLLERS + Cords + CLEANED!",
+  "model_re": "\\bn?64\\b"
+ },
+ {
+  "file": "item3.jpg",
+  "src": "/data/items_eval_3.jpg",
+  "brand": "Levi's",
+  "query": "Levi's 501 jeans vintage",
+  "title": "Vintage Levi's 501 button fly black jeans production date 09/06 minimal Fade",
+  "model_re": "\\b501\\b"
+ },
+ {
+  "file": "item4.jpg",
+  "src": "/data/items_eval_4.jpg",
+  "brand": "KitchenAid",
+  "query": "KitchenAid Artisan stand mixer",
+  "title": "KitchenAid Refurbished Artisan Series 5 Quart Tilt-Head Stand Mixer, RRK150",
+  "model_re": "artisan"
+ },
+ {
+  "file": "item5.jpg",
+  "src": "/data/items_eval_5.jpg",
+  "brand": "Le Creuset",
+  "query": "Le Creuset dutch oven",
+  "title": "Le Creuset 26 Enameled Cast Iron Round Dutch Oven 5.5 Qt Blue with Lid",
+  "model_re": "dutch oven|cocotte|french oven"
+ },
+ {
+  "file": "item6.jpg",
+  "src": "/data/items_eval_6.jpg",
+  "brand": "LEGO",
+  "query": "LEGO Star Wars Millennium Falcon set",
+  "title": "LEGO Star Wars Millennium Falcon set 75257 ",
+  "model_re": "millennium falcon"
+ },
+ {
+  "file": "item7.jpg",
+  "src": "/data/items_eval_7.jpg",
+  "brand": "Corningware",
+  "query": "Corningware Blue Cornflower casserole",
+  "title": "Vintage CorningWare Cornflower Blue P- 1  3/4 Qt Square Casserole Dish",
+  "model_re": "cornflower"
+ },
+ {
+  "file": "item8.jpg",
+  "src": "/data/items_eval_8.jpg",
+  "brand": "Bose",
+  "query": "Bose Wave radio",
+  "title": "Bose Wave Music System AM/FM Radio and CD Player AWRCC1 *FULLY REFURBISHED*",
+  "model_re": "wave|awrc"
+ },
+ {
+  "file": "item9.jpg",
+  "src": "/data/items_eval_9.jpg",
+  "brand": "Coach",
+  "query": "Coach leather handbag",
+  "title": "Coach Brooklyn Shoulder Bag 28 Black Leather Gold Logo New in Box",
+  "model_re": "handbag|purse|bag"
+ },
+ {
+  "file": "item10.jpg",
+  "src": "/data/items_eval_10.jpg",
+  "brand": "Fiesta",
+  "query": "Fiestaware pitcher",
+  "title": "Vtg Retired Homer Laughlin Fiesta Ware  64 oz. Disk PITCHER  Rose 7\". EUC",
+  "model_re": "pitcher"
+ },
+ {
+  "file": "item11.jpg",
+  "src": "/data/items_eval_11.jpg",
+  "brand": "Polaroid",
+  "query": "Polaroid SX-70 camera",
+  "title": "Polaroid SX-70 Land Camera Folding Instant Film Camera Brown tested working",
+  "model_re": "sx-?70"
+ }
+]

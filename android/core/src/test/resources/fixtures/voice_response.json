@@ -1,0 +1,6 @@
+{
+  "intent": "set_asking_price",
+  "asking_price": 25,
+  "display": {"layout": "message", "headline": "Asking $25", "subhead": null, "lines": ["Saved for next scan"], "verdict": null, "accent": "blue", "footer": null},
+  "scan": null
+}

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d12">
+<title>Scout Glasses</title>
+<link rel="stylesheet" href="sim.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo" aria-hidden="true"></span>Scout <span class="muted">glasses</span></div>
+  <div class="modes" role="tablist" aria-label="Mode">
+    <button id="mode-life" class="mode" role="tab" data-target="life">Everyday</button>
+    <button id="mode-deals" class="mode" role="tab" data-target="deals">Deals</button>
+  </div>
+  <div class="pills">
+    <span id="pill-glasses" class="pill">Glasses: …</span>
+    <span id="pill-spark" class="pill">Spark: …</span>
+  </div>
+</header>
+
+<main>
+  <!-- Simulated view through the right lens: the world (last photo) with the 600x600 display composited on top -->
+  <section class="lens-wrap" aria-label="Simulated glasses display">
+    <div id="lens" class="lens">
+      <div id="world" class="world"></div>
+      <div id="hud" class="hud" role="status" aria-live="polite">
+        <div class="hud-inner">
+          <div class="hud-kicker"><span id="hud-icon" class="hud-icon" aria-hidden="true"></span><span id="hud-kicker"></span></div>
+          <div id="hud-verdict" class="hud-verdict" hidden></div>
+          <div id="hud-headline" class="hud-headline">Scout</div>
+          <div id="hud-subhead" class="hud-subhead">Pinch to look, or just ask</div>
+          <ul id="hud-lines" class="hud-lines"></ul>
+          <div id="hud-footer" class="hud-footer"></div>
+        </div>
+      </div>
+      <div id="hud-off" class="hud-off" hidden>display off</div>
+    </div>
+    <div class="lens-meta"><span id="battery">🔋 —</span><span id="elapsed"></span>
+      <span class="views" role="group" aria-label="Preview">
+        <button id="view-display" class="view" aria-pressed="true" title="The 600×600 display, enlarged so you can judge the text">Display</button>
+        <button id="view-inview" class="view" aria-pressed="false" title="Where the display sits in your right eye's view">In view</button>
+      </span></div>
+  </section>
+
+  <!-- Neural Band gestures -->
+  <section class="card" aria-label="Neural Band">
+    <h2>Neural Band <span class="muted">(simulated gestures)</span></h2>
+    <div class="band">
+      <button id="g-swipe-left" class="gesture" title="Swipe left (←)">◀ Swipe</button>
+      <button id="g-pinch" class="gesture primary" title="Pinch: capture / select (Space)">Pinch<br><small>capture</small></button>
+      <button id="g-swipe-right" class="gesture" title="Swipe right (→)">Swipe ▶</button>
+      <button id="g-double" class="gesture" title="Double pinch: dismiss (Esc)">Double pinch<br><small>dismiss</small></button>
+    </div>
+  </section>
+
+  <!-- Everyday: ask Scout anything -->
+  <section class="card ask" data-mode="life" aria-label="Ask Scout">
+    <h2>Ask Scout <span class="muted">Spark first · Claude when it helps</span></h2>
+    <div class="ask-row">
+      <input id="in-ask" type="text" placeholder="Ask anything, or pinch to look…" autocomplete="off" enterkeyhint="send">
+      <label class="btn icon-btn" title="Look: snap a photo and ask about it">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.6l1.2-1.6A1 1 0 0 1 10.1 4h3.8a1 1 0 0 1 .8.4L15.9 6h1.6A2.5 2.5 0 0 1 20 8.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><circle cx="12" cy="12.5" r="3.5"/></svg>
+        <span class="sr">Look</span>
+        <input id="in-look" type="file" accept="image/*" capture="environment" hidden></label>
+      <button id="btn-ask" class="btn primary icon-btn" title="Ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg><span class="sr">Ask</span></button>
+    </div>
+    <div class="chips" id="chips">
+      <button class="chip" data-q="What's this?" data-photo="1">What's this?</button>
+      <button class="chip" data-q="Read this to me" data-photo="1">Read this</button>
+      <button class="chip" data-q="Translate this" data-photo="1">Translate</button>
+      <button class="chip" data-q="Split it 4 ways with 20% tip" data-photo="1">Split the bill</button>
+      <button class="chip" data-q="How many calories is this?" data-photo="1">Calories</button>
+      <button class="chip" data-prefix="How do I ">How do I…</button>
+      <button class="chip" data-prefix="Remember ">Remember…</button>
+      <button class="chip" data-prefix="Where did I ">Where did I…</button>
+      <button class="chip deep" data-prefix="Think hard: ">Think hard</button>
+      <button class="chip deal" data-q="Price it">Price it</button>
+    </div>
+    <div class="captions-row">
+      <button id="btn-captions" class="btn captions-btn" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 11h4M7 15h7M14 11h3M17 15h0"/></svg>
+        Live captions</button>
+      <label class="inline">into
+        <select id="cap-lang"><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option>
+          <option value="de">German</option><option value="ja">Japanese</option><option value="zh">Chinese</option><option value="">(no translation)</option></select></label>
+      <span id="cap-status" class="muted small"></span>
+    </div>
+    <div class="toggles">
+      <label class="switch"><input id="opt-speak" type="checkbox"><span></span>Speak answers</label>
+      <label class="switch"><input id="opt-spark" type="checkbox"><span></span>Spark only</label>
+    </div>
+    <div id="life-detail" class="life-detail" hidden></div>
+  </section>
+
+  <section class="card" data-mode="life" aria-label="Memory">
+    <h2>Memory <span class="muted">things you asked Scout to remember</span> <button id="btn-mem" class="btn small">Refresh</button></h2>
+    <ul id="memories" class="memories"><li class="muted small">Say “remember …” to save something.</li></ul>
+  </section>
+
+  <!-- Capture -->
+  <section class="card" data-mode="deals" aria-label="Capture">
+    <h2>Capture</h2>
+    <div class="row">
+      <label class="btn primary file">📷 Take photo<input id="in-camera" type="file" accept="image/*" capture="environment" hidden></label>
+      <label class="btn file">🖼 Upload<input id="in-upload" type="file" accept="image/*" hidden></label>
+      <button id="btn-live" class="btn" hidden>🎥 Live camera</button>
+    </div>
+    <div class="row">
+      <label class="btn file">🗂 Binder / table (many cards)<input id="in-multi" type="file" accept="image/*" capture="environment" hidden></label>
+    </div>
+    <div class="row">
+      <label class="btn file">🛍 Any item<input id="in-item" type="file" accept="image/*" capture="environment" hidden></label>
+      <label class="btn file">🛒 Whole aisle / shelf<input id="in-aisle" type="file" accept="image/*" capture="environment" hidden></label>
+    </div>
+    <video id="live" class="live" playsinline muted hidden></video>
+    <div class="grid">
+      <label>Card hint <span class="muted">(optional; required without Claude)</span>
+        <input id="in-hint" type="text" placeholder="Charizard 4/102" autocomplete="off"></label>
+      <label>Asking price $
+        <input id="in-asking" type="number" inputmode="decimal" step="0.01" min="0" placeholder="e.g. 40"></label>
+      <label>Condition
+        <select id="in-condition"><option value="">Auto (Claude)</option><option>NM</option><option>LP</option><option>MP</option><option>HP</option><option>DMG</option></select></label>
+      <label>Variant
+        <select id="in-variant"><option value="">Auto</option><option value="normal">Normal</option><option value="holo">Holo</option><option value="reverse_holo">Reverse holo</option></select></label>
+    </div>
+    <div class="row">
+      <button id="btn-scan-hint" class="btn">Scan from hint only</button>
+      <button id="btn-rescan" class="btn" disabled>↻ Re-run last photo</button>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section class="card" aria-label="Voice">
+    <h2>Voice <span class="muted">(glasses mic → phone speech-to-text)</span></h2>
+    <div class="row">
+      <button id="btn-mic" class="btn mic">🎤 Hold to talk</button>
+      <input id="in-voice" type="text" placeholder="“what's this?”, “remember …”, “asking 45”" autocomplete="off">
+      <button id="btn-voice" class="btn">Send</button>
+    </div>
+    <p id="voice-status" class="muted small"></p>
+  </section>
+
+  <!-- Detail (phone screen only, not on glasses) -->
+  <section class="card" data-mode="deals" aria-label="Scan details">
+    <h2>Details <span class="muted">(phone only)</span></h2>
+    <div id="details" class="details muted">No scan yet.</div>
+  </section>
+
+  <!-- eBay listing (your store). Nothing is sent to eBay until APPROVE. -->
+  <section class="card" data-mode="deals" aria-label="eBay listing">
+    <h2>eBay listing <span class="muted">(your store)</span></h2>
+    <div class="row">
+      <button id="btn-draft" class="btn" disabled>List this card on eBay…</button>
+      <button id="btn-store" class="btn">My listings</button>
+      <button id="btn-offers" class="btn">Offers</button>
+    </div>
+    <div id="draft" hidden>
+      <p id="draft-title" class="small"></p>
+      <div class="grid">
+        <label>List price $ <input id="d-price" type="number" step="0.01" min="0.99"></label>
+        <label>Best Offer floor $ <input id="d-floor" type="number" step="0.01" min="0"></label>
+        <label>Condition <select id="d-cond"><option>NM</option><option>LP</option><option>MP</option></select></label>
+        <label>Shipping <select id="d-ship"><option value="free">Free (Ground Advantage)</option><option value="calculated">Buyer pays (calculated)</option></select></label>
+      </div>
+      <p id="draft-net" class="small"></p>
+      <div class="row">
+        <button id="btn-dupdate" class="btn">Update preview</button>
+        <button id="btn-dverify" class="btn">Check with eBay (dry run)</button>
+        <button id="btn-dcancel" class="btn">Cancel</button>
+      </div>
+      <div class="row"><button id="btn-approve" class="btn approve">APPROVE &amp; list live</button></div>
+      <p id="draft-status" class="small muted"></p>
+    </div>
+  </section>
+
+  <section class="card" aria-label="History">
+    <h2>History <button id="btn-history" class="btn small">Refresh</button></h2>
+    <ul id="history" class="history"></ul>
+  </section>
+
+  <!-- Hardware simulation -->
+  <section class="card" aria-label="Device simulator">
+    <h2>Device simulator</h2>
+    <div class="grid">
+      <label>Connection
+        <select id="sim-conn"><option value="connected">Connected</option><option value="connecting">Connecting…</option><option value="disconnected">Disconnected</option></select></label>
+      <label>Battery <input id="sim-battery" type="range" min="0" max="100" value="82"></label>
+      <label>Extra network latency (ms) <input id="sim-latency" type="number" min="0" step="250" value="0"></label>
+      <label>Inject fault
+        <select id="sim-fault">
+          <option value="">None</option>
+          <option value="camera_busy">Camera busy (in use by another app)</option>
+          <option value="camera_permission">Camera permission denied</option>
+          <option value="bt_drop">Bluetooth drop during capture</option>
+          <option value="display_thermal">Display off (thermal)</option>
+          <option value="mic_denied">Microphone permission denied</option>
+          <option value="spark_unreachable">DGX Spark unreachable</option>
+        </select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Settings">
+    <h2>Settings</h2>
+    <div class="grid">
+      <label>Backend URL <input id="set-base" type="url" placeholder="(this server)"></label>
+      <label>Device token <input id="set-token" type="password" autocomplete="off" placeholder="cs_…"></label>
+      <label>Session <span id="session-label" class="muted"></span>
+        <input id="set-session-label" type="text" placeholder="e.g. Saturday card show"></label>
+    </div>
+    <div class="row">
+      <button id="btn-save" class="btn">Save</button>
+      <button id="btn-session" class="btn">New session</button>
+      <a class="btn" href="/admin/">Admin</a>
+    </div>
+    <p class="muted small">Pair this phone by scanning the QR code from Admin → Devices. The token is stored only on this phone.</p>
+  </section>
+</main>
+<script src="sim.js"></script>
+</body>
+</html>

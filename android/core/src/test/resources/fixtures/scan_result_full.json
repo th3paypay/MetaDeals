@@ -1,0 +1,158 @@
+{
+  "id": "scn_01HZX",
+  "created_at": "2026-12-01T18:22:05Z",
+  "session_id": "ses_42",
+  "status": "complete",
+  "card": {
+    "name": "Charizard",
+    "set_name": "Base Set",
+    "number": "4/102",
+    "rarity": "Holo Rare",
+    "variant": "Unlimited",
+    "catalog_id": "base1-4",
+    "image_url": "https://example.test/base1-4.png"
+  },
+  "identification": {
+    "confidence": 0.93,
+    "method": "vision+ocr",
+    "alternatives": [
+      {
+        "name": "Charizard",
+        "set_name": "Base Set 2",
+        "number": "4/130",
+        "confidence": 0.04
+      },
+      "Charizard (Legendary Collection)"
+    ]
+  },
+  "market": {
+    "sources": [
+      {
+        "source": "tcgplayer",
+        "currency": "USD",
+        "price": 412.5,
+        "price_type": "market",
+        "updated_at": "2026-12-01T00:00:00Z",
+        "url": "https://example.test/tcg",
+        "is_fixture": true
+      },
+      {
+        "source": "pricecharting",
+        "currency": "USD",
+        "price": 398,
+        "price_type": "ungraded",
+        "updated_at": null,
+        "url": null,
+        "is_fixture": false
+      }
+    ],
+    "reference_price_usd": 405.0
+  },
+  "comps": {
+    "available": false,
+    "reason": "eBay sold listings not configured",
+    "items": []
+  },
+  "condition": {
+    "grade_estimate": 6.5,
+    "confidence": 0.55,
+    "issues": [
+      "whitening on back edges",
+      "light scratch on holo"
+    ],
+    "notes": "Estimate from a single photo"
+  },
+  "offer": {
+    "opening": 260,
+    "target": 300,
+    "maximum": 330,
+    "currency": "USD",
+    "basis": "~75% of reference for LP condition"
+  },
+  "recommendation": {
+    "verdict": "NEGOTIATE",
+    "summary": "Asking $380 is above target; open at $260."
+  },
+  "display": {
+    "layout": "scan_result",
+    "headline": "Charizard 4/102",
+    "subhead": "Base Set \u00b7 Holo Rare",
+    "lines": [
+      "Ref $405 (fixture)",
+      "Ask $380",
+      "Offer $260 \u2192 max $330",
+      "Cond ~6.5 (LP)"
+    ],
+    "verdict": "NEGOTIATE",
+    "accent": "amber",
+    "footer": "conf 93%"
+  },
+  "errors": [],
+  "some_future_field": {
+    "nested": true
+  },
+  "display_pages": [
+    {
+      "layout": "scan_result",
+      "headline": "Charizard 4/102",
+      "subhead": null,
+      "lines": [
+        "Ref $405 (fixture)",
+        "Ask $380",
+        "Verdict: NEGOTIATE"
+      ],
+      "verdict": "NEGOTIATE",
+      "accent": "amber",
+      "footer": "1/5"
+    },
+    {
+      "layout": "message",
+      "headline": "Recommendation",
+      "subhead": null,
+      "lines": [
+        "Open $260",
+        "Target $300",
+        "Walk away > $330"
+      ],
+      "verdict": null,
+      "accent": "amber",
+      "footer": "2/5"
+    },
+    {
+      "layout": "message",
+      "headline": "Prices",
+      "subhead": null,
+      "lines": [
+        "TCGplayer $412.50 (fixture)",
+        "PriceCharting $398"
+      ],
+      "verdict": null,
+      "accent": "amber",
+      "footer": "3/5"
+    },
+    {
+      "layout": "message",
+      "headline": "Condition ~6.5",
+      "subhead": null,
+      "lines": [
+        "whitening on back edges",
+        "light scratch on holo"
+      ],
+      "verdict": null,
+      "accent": "amber",
+      "footer": "4/5"
+    },
+    {
+      "layout": "message",
+      "headline": "Comps",
+      "subhead": null,
+      "lines": [
+        "Not available",
+        "eBay sold not configured"
+      ],
+      "verdict": null,
+      "accent": "amber",
+      "footer": "5/5"
+    }
+  ]
+}

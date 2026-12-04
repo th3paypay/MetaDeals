@@ -1,0 +1,12 @@
+# Copy to local.properties (never commit it).
+sdk.dir=/path/to/Android/Sdk
+
+# Meta Wearables DAT attestation values.
+# Developer Mode builds: leave both as 0 (docs: build-integration-android, "If you are using
+# Developer Mode, set both values to 0").
+# Release-channel builds: copy from Wearables Developer Center > your project > Configuration.
+mwdat_application_id=0
+mwdat_client_token=0
+
+# Optional defaults baked into BuildConfig (can be changed at runtime in Settings).
+cardscout_default_base_url=http://192.168.1.50:8088

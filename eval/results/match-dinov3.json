@@ -1,0 +1,542 @@
+[
+ {
+  "id": "base1-4",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0055,
+  "secs": 0.03
+ },
+ {
+  "id": "base1-4",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0161,
+  "secs": 0.73
+ },
+ {
+  "id": "base1-58",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 130,
+  "margin": 0.0129,
+  "secs": 0.04
+ },
+ {
+  "id": "base1-58",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 130,
+  "margin": 0.0015,
+  "secs": 0.93
+ },
+ {
+  "id": "base1-2",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 20,
+  "margin": 0.0254,
+  "secs": 0.03
+ },
+ {
+  "id": "base1-2",
+  "cond": "glasses",
+  "ok": false,
+  "rank": 2,
+  "n_cands": 20,
+  "margin": 0.0091,
+  "secs": 0.9
+ },
+ {
+  "id": "base2-7",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 20,
+  "margin": 0.0033,
+  "secs": 0.03
+ },
+ {
+  "id": "base2-7",
+  "cond": "glasses",
+  "ok": false,
+  "rank": 7,
+  "n_cands": 20,
+  "margin": 0.016,
+  "secs": 0.9
+ },
+ {
+  "id": "base3-4",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 19,
+  "margin": 0.0308,
+  "secs": 0.03
+ },
+ {
+  "id": "base3-4",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 19,
+  "margin": 0.0186,
+  "secs": 0.85
+ },
+ {
+  "id": "neo1-9",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 18,
+  "margin": 0.0546,
+  "secs": 0.03
+ },
+ {
+  "id": "neo1-9",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 18,
+  "margin": 0.0708,
+  "secs": 0.85
+ },
+ {
+  "id": "gym2-2",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.927,
+  "secs": 0.02
+ },
+ {
+  "id": "gym2-2",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.8942,
+  "secs": 0.77
+ },
+ {
+  "id": "ecard1-6",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0214,
+  "secs": 0.03
+ },
+ {
+  "id": "ecard1-6",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0256,
+  "secs": 0.9
+ },
+ {
+  "id": "dp3-3",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0421,
+  "secs": 0.03
+ },
+ {
+  "id": "dp3-3",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0232,
+  "secs": 0.84
+ },
+ {
+  "id": "pl2-103",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.9653,
+  "secs": 0.02
+ },
+ {
+  "id": "pl2-103",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.9481,
+  "secs": 0.72
+ },
+ {
+  "id": "hgss1-1",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 29,
+  "margin": 0.0859,
+  "secs": 0.03
+ },
+ {
+  "id": "hgss1-1",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 29,
+  "margin": 0.0579,
+  "secs": 0.69
+ },
+ {
+  "id": "bw1-114",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 13,
+  "margin": 0.1371,
+  "secs": 0.03
+ },
+ {
+  "id": "bw1-114",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 13,
+  "margin": 0.0505,
+  "secs": 0.66
+ },
+ {
+  "id": "xy1-5",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 21,
+  "margin": 0.0448,
+  "secs": 0.03
+ },
+ {
+  "id": "xy1-5",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 21,
+  "margin": 0.0283,
+  "secs": 0.85
+ },
+ {
+  "id": "xy12-11",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0428,
+  "secs": 0.02
+ },
+ {
+  "id": "xy12-11",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0089,
+  "secs": 0.71
+ },
+ {
+  "id": "sm1-138",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 3,
+  "margin": 0.0752,
+  "secs": 0.02
+ },
+ {
+  "id": "sm1-138",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 3,
+  "margin": 0.0326,
+  "secs": 0.84
+ },
+ {
+  "id": "sm12-194",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 2,
+  "margin": 0.1489,
+  "secs": 0.02
+ },
+ {
+  "id": "sm12-194",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 2,
+  "margin": 0.0765,
+  "secs": 0.85
+ },
+ {
+  "id": "swsh1-1",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 4,
+  "margin": 0.0887,
+  "secs": 0.02
+ },
+ {
+  "id": "swsh1-1",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 4,
+  "margin": 0.0669,
+  "secs": 0.69
+ },
+ {
+  "id": "swsh4-44",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 4,
+  "margin": 0.0183,
+  "secs": 0.04
+ },
+ {
+  "id": "swsh4-44",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 4,
+  "margin": 0.0002,
+  "secs": 0.7
+ },
+ {
+  "id": "swsh7-215",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 3,
+  "margin": 0.1777,
+  "secs": 0.04
+ },
+ {
+  "id": "swsh7-215",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 3,
+  "margin": 0.1687,
+  "secs": 0.71
+ },
+ {
+  "id": "swsh9-154",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 8,
+  "margin": 0.0872,
+  "secs": 0.03
+ },
+ {
+  "id": "swsh9-154",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 8,
+  "margin": 0.099,
+  "secs": 0.86
+ },
+ {
+  "id": "swshp-SWSH050",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 8,
+  "margin": 0.0326,
+  "secs": 0.04
+ },
+ {
+  "id": "swshp-SWSH050",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 8,
+  "margin": 0.0126,
+  "secs": 0.72
+ },
+ {
+  "id": "sv02-254",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 8,
+  "margin": 0.0288,
+  "secs": 0.04
+ },
+ {
+  "id": "sv02-254",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 8,
+  "margin": 0.0334,
+  "secs": 0.7
+ },
+ {
+  "id": "sv03.5-199",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.1577,
+  "secs": 0.03
+ },
+ {
+  "id": "sv03.5-199",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.1375,
+  "secs": 0.7
+ },
+ {
+  "id": "sv04.5-234",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.112,
+  "secs": 0.03
+ },
+ {
+  "id": "sv04.5-234",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.059,
+  "secs": 0.85
+ },
+ {
+  "id": "sv06-130",
+  "cond": "clean",
+  "ok": false,
+  "rank": 3,
+  "n_cands": 5,
+  "margin": 0.0185,
+  "secs": 0.03
+ },
+ {
+  "id": "sv06-130",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 5,
+  "margin": 0.0052,
+  "secs": 0.72
+ },
+ {
+  "id": "sv08-238",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 25,
+  "margin": 0.0453,
+  "secs": 0.03
+ },
+ {
+  "id": "sv08-238",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 25,
+  "margin": 0.0154,
+  "secs": 0.71
+ },
+ {
+  "id": "ex3-100",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0965,
+  "secs": 0.03
+ },
+ {
+  "id": "ex3-100",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 28,
+  "margin": 0.0709,
+  "secs": 1.13
+ },
+ {
+  "id": "ex8-105",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.9539,
+  "secs": 0.03
+ },
+ {
+  "id": "ex8-105",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.9533,
+  "secs": 1.14
+ },
+ {
+  "id": "dp1-130",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 26,
+  "margin": 0.0575,
+  "secs": 0.03
+ },
+ {
+  "id": "dp1-130",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 26,
+  "margin": 0.0592,
+  "secs": 1.14
+ },
+ {
+  "id": "bw5-101",
+  "cond": "clean",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.8879,
+  "secs": 0.02
+ },
+ {
+  "id": "bw5-101",
+  "cond": "glasses",
+  "ok": true,
+  "rank": 1,
+  "n_cands": 1,
+  "margin": 0.9393,
+  "secs": 1.13
+ }
+]

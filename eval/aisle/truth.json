@@ -1,0 +1,158 @@
+[
+ {
+  "file": "shelf0_phone.jpg",
+  "res": "phone",
+  "items": [
+   {
+    "file": "item2.jpg",
+    "brand": "Nintendo",
+    "tag": 4
+   },
+   {
+    "file": "item5.jpg",
+    "brand": "Le Creuset",
+    "tag": 7
+   },
+   {
+    "file": "item0.jpg",
+    "brand": "Pyrex",
+    "tag": null
+   },
+   {
+    "file": "item6.jpg",
+    "brand": "LEGO",
+    "tag": 12
+   }
+  ]
+ },
+ {
+  "file": "shelf0_glasses.jpg",
+  "res": "glasses",
+  "items": [
+   {
+    "file": "item2.jpg",
+    "brand": "Nintendo",
+    "tag": 4
+   },
+   {
+    "file": "item5.jpg",
+    "brand": "Le Creuset",
+    "tag": 7
+   },
+   {
+    "file": "item0.jpg",
+    "brand": "Pyrex",
+    "tag": null
+   },
+   {
+    "file": "item6.jpg",
+    "brand": "LEGO",
+    "tag": 12
+   }
+  ]
+ },
+ {
+  "file": "shelf1_phone.jpg",
+  "res": "phone",
+  "items": [
+   {
+    "file": "item10.jpg",
+    "brand": "Fiesta",
+    "tag": 3
+   },
+   {
+    "file": "item4.jpg",
+    "brand": "KitchenAid",
+    "tag": null
+   },
+   {
+    "file": "item1.jpg",
+    "brand": "Canon",
+    "tag": 6
+   },
+   {
+    "file": "item3.jpg",
+    "brand": "Levi's",
+    "tag": 15
+   }
+  ]
+ },
+ {
+  "file": "shelf1_glasses.jpg",
+  "res": "glasses",
+  "items": [
+   {
+    "file": "item10.jpg",
+    "brand": "Fiesta",
+    "tag": 3
+   },
+   {
+    "file": "item4.jpg",
+    "brand": "KitchenAid",
+    "tag": null
+   },
+   {
+    "file": "item1.jpg",
+    "brand": "Canon",
+    "tag": 6
+   },
+   {
+    "file": "item3.jpg",
+    "brand": "Levi's",
+    "tag": 15
+   }
+  ]
+ },
+ {
+  "file": "shelf2_phone.jpg",
+  "res": "phone",
+  "items": [
+   {
+    "file": "item9.jpg",
+    "brand": "Coach",
+    "tag": 5
+   },
+   {
+    "file": "item11.jpg",
+    "brand": "Polaroid",
+    "tag": null
+   },
+   {
+    "file": "item8.jpg",
+    "brand": "Bose",
+    "tag": 9
+   },
+   {
+    "file": "item7.jpg",
+    "brand": "Corningware",
+    "tag": 8
+   }
+  ]
+ },
+ {
+  "file": "shelf2_glasses.jpg",
+  "res": "glasses",
+  "items": [
+   {
+    "file": "item9.jpg",
+    "brand": "Coach",
+    "tag": 5
+   },
+   {
+    "file": "item11.jpg",
+    "brand": "Polaroid",
+    "tag": null
+   },
+   {
+    "file": "item8.jpg",
+    "brand": "Bose",
+    "tag": 9
+   },
+   {
+    "file": "item7.jpg",
+    "brand": "Corningware",
+    "tag": 8
+   }
+  ]
+ }
+]

@@ -1,0 +1,173 @@
+{
+ "summary": {
+  "brand_ok": 12,
+  "n": 12,
+  "p50_s": 9.4
+ },
+ "rows": [
+  {
+   "file": "item0.jpg",
+   "brand": "Pyrex",
+   "brand_ok": true,
+   "median": 30.8,
+   "n": 70,
+   "category": "Bowls",
+   "verdict": "MAYBE",
+   "route": [
+    "local"
+   ],
+   "secs": 4.6
+  },
+  {
+   "file": "item1.jpg",
+   "brand": "Canon",
+   "brand_ok": true,
+   "median": 195.0,
+   "n": 91,
+   "category": "Film Cameras",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 10.5
+  },
+  {
+   "file": "item2.jpg",
+   "brand": "Nintendo",
+   "brand_ok": true,
+   "median": 140.0,
+   "n": 27,
+   "category": "Video Game Consoles",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 9.3
+  },
+  {
+   "file": "item3.jpg",
+   "brand": "Levi's",
+   "brand_ok": true,
+   "median": 34.55,
+   "n": 76,
+   "category": "Jeans",
+   "verdict": "PASS",
+   "route": [
+    "local"
+   ],
+   "secs": 4.8
+  },
+  {
+   "file": "item4.jpg",
+   "brand": "KitchenAid",
+   "brand_ok": true,
+   "median": 315.0,
+   "n": 83,
+   "category": "Countertop Mixers",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 9.9
+  },
+  {
+   "file": "item5.jpg",
+   "brand": "Le Creuset",
+   "brand_ok": true,
+   "median": 154.99,
+   "n": 17,
+   "category": "Other Cookware",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 9.4
+  },
+  {
+   "file": "item6.jpg",
+   "brand": "LEGO",
+   "brand_ok": true,
+   "median": 200.0,
+   "n": 88,
+   "category": "LEGO (R) Complete Sets & Packs",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 11.5
+  },
+  {
+   "file": "item7.jpg",
+   "brand": "Corningware",
+   "brand_ok": true,
+   "median": 21.8,
+   "n": 5,
+   "category": "Casseroles",
+   "verdict": "PASS",
+   "route": [
+    "local"
+   ],
+   "secs": 4.2
+  },
+  {
+   "file": "item8.jpg",
+   "brand": "Bose",
+   "brand_ok": true,
+   "median": 232.47,
+   "n": 74,
+   "category": "Compact & Shelf Stereos",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 9.6
+  },
+  {
+   "file": "item9.jpg",
+   "brand": "Coach",
+   "brand_ok": true,
+   "median": 189.5,
+   "n": 74,
+   "category": "Women's Bags & Handbags",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 8.5
+  },
+  {
+   "file": "item10.jpg",
+   "brand": "Fiesta",
+   "brand_ok": true,
+   "median": 39.99,
+   "n": 55,
+   "category": "Jugs & Pitchers",
+   "verdict": "MAYBE",
+   "route": [
+    "local"
+   ],
+   "secs": 4.0
+  },
+  {
+   "file": "item11.jpg",
+   "brand": "Polaroid",
+   "brand_ok": true,
+   "median": 149.99,
+   "n": 38,
+   "category": "Instant Cameras",
+   "verdict": "BUY",
+   "route": [
+    "local",
+    "claude (valuable)"
+   ],
+   "secs": 9.7
+  }
+ ]
+}

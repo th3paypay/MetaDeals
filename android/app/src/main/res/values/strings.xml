@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Also the name Meta AI matches for "Hey Meta, open Card Scout": it must be the words people say (two words,
+         like the Developer Center project). "CardScout Glasses" never matched the spoken "card scout". -->
+    <string name="app_name">Card Scout</string>
+</resources>

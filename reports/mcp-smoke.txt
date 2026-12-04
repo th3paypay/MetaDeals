@@ -1,0 +1,5 @@
+tools: ['calculate_offer', 'ebay_best_offers', 'ebay_create_listing_draft', 'ebay_fee_estimate', 'ebay_live_asks', 'ebay_store_summary', 'get_comparable_sales', 'get_market_prices', 'get_scan', 'get_scan_history', 'scan_card', 'search_card_catalog']
+search: swsh7-215 Evolving Skies conf 1.0
+prices: ref 2045.92 | TCGplayer market price (holofoil), updated 2026-12-01T16:33:47.563Z
+offer: 960.0 1200.0 1460.0 BUY
+history items: 3

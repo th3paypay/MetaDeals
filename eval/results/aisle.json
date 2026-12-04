@@ -1,0 +1,78 @@
+{
+ "summary": {
+  "found": 22,
+  "n": 24,
+  "tags_ok": 15,
+  "n_tags": 18,
+  "invented": 0,
+  "p50_s": 16.7
+ },
+ "rows": [
+  {
+   "file": "shelf0_phone.jpg",
+   "res": "phone",
+   "found": 4,
+   "n": 4,
+   "tags_ok": 3,
+   "n_tags": 3,
+   "invented": 0,
+   "detected": 9,
+   "secs": 23.1
+  },
+  {
+   "file": "shelf0_glasses.jpg",
+   "res": "glasses",
+   "found": 3,
+   "n": 4,
+   "tags_ok": 1,
+   "n_tags": 3,
+   "invented": 0,
+   "detected": 8,
+   "secs": 16.7
+  },
+  {
+   "file": "shelf1_phone.jpg",
+   "res": "phone",
+   "found": 4,
+   "n": 4,
+   "tags_ok": 3,
+   "n_tags": 3,
+   "invented": 0,
+   "detected": 4,
+   "secs": 11.7
+  },
+  {
+   "file": "shelf1_glasses.jpg",
+   "res": "glasses",
+   "found": 4,
+   "n": 4,
+   "tags_ok": 3,
+   "n_tags": 3,
+   "invented": 0,
+   "detected": 4,
+   "secs": 12.5
+  },
+  {
+   "file": "shelf2_phone.jpg",
+   "res": "phone",
+   "found": 4,
+   "n": 4,
+   "tags_ok": 3,
+   "n_tags": 3,
+   "invented": 0,
+   "detected": 4,
+   "secs": 13.3
+  },
+  {
+   "file": "shelf2_glasses.jpg",
+   "res": "glasses",
+   "found": 3,
+   "n": 4,
+   "tags_ok": 2,
+   "n_tags": 3,
+   "invented": 0,
+   "detected": 5,
+   "secs": 17.4
+  }
+ ]
+}

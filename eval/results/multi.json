@@ -1,0 +1,98 @@
+[
+ {
+  "file": "binder0_glasses.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 4.7
+ },
+ {
+  "file": "binder0_phone.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 9,
+  "wrong_confident": [],
+  "secs": 7.4
+ },
+ {
+  "file": "table0_glasses.jpg",
+  "n": 8,
+  "found": 8,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 3.5
+ },
+ {
+  "file": "table0_phone.jpg",
+  "n": 8,
+  "found": 8,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 3.9
+ },
+ {
+  "file": "binder1_glasses.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 9,
+  "wrong_confident": [],
+  "secs": 4.1
+ },
+ {
+  "file": "binder1_phone.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 9,
+  "wrong_confident": [],
+  "secs": 4.3
+ },
+ {
+  "file": "table1_glasses.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 4.1
+ },
+ {
+  "file": "table1_phone.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 9,
+  "wrong_confident": [],
+  "secs": 4.4
+ },
+ {
+  "file": "binder2_glasses.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 4.0
+ },
+ {
+  "file": "binder2_phone.jpg",
+  "n": 9,
+  "found": 9,
+  "right": 9,
+  "wrong_confident": [],
+  "secs": 4.3
+ },
+ {
+  "file": "table2_glasses.jpg",
+  "n": 8,
+  "found": 8,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 3.5
+ },
+ {
+  "file": "table2_phone.jpg",
+  "n": 8,
+  "found": 8,
+  "right": 8,
+  "wrong_confident": [],
+  "secs": 4.0
+ }
+]

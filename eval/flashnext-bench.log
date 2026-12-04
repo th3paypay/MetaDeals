@@ -1,0 +1,235 @@
+ Container cardscout-vlm-1 Stopping 
+ Container cardscout-vlm-1 Stopped 
+
+
+  Mia's TensorFold Start Script
+  nvidia/Qwen3.8-Flash-Next-FP4-Local · 2 at once · 32768-token window · fp8 KV · vision on · drafts MTP · port 8888
+
+[1/5] Setup: image and checkpoint
+[start.sh] Ready: tensorfold-qwen38:v1.2.7-93a2e93 (patches 2d53e041c157) and nvidia/Qwen3.8-Flash-Next-FP4-Local
+[2/5] Checks: arguments, previous server, port, memory
+[start.sh] Arguments OK, port 8888 free, 115 GiB memory available (this window needs ~103 at start)
+[3/5] Launch: container qwen38-flash-next-tf
+[start.sh] tensorfold-native serve /root/.cache/huggingface/hub/models--nvidia--Qwen3.8-Flash-Next-FP4-Local/snapshots/b9ce18a6887e18c089fdea8509a33e63429a3300 --name Qwen3.8-Flash-Next --host 0.0.0.0 --port 8888 --context 32768 --parallel 2 --max-tokens 32768 --temperature 1.0 --top-p 0.95 --top-k 20 --no-thinking --kv-cache fp8 --vision --vision-max-images 50 --vision-max-videos 4 --vision-image-tokens 16384 
+[4/5] Loading: ~81 GiB of weights (the FP8 n-gram table included)
+  │ GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+  │ (found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+  │ and the Product-Specific Terms for NVIDIA AI Products
+  │ (found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+  │ info: flashnext: two-stage head on: affine4 lm_head copy 379 MB beside the BF16 head (TF_FLASHNEXT_HEAD_TWOSTAGE=0: off)
+  │ info: flashnext: rank 1/1 loaded layer 1/48
+  │ info: flashnext: rank 1/1 loaded layer 2/48
+  │ info: flashnext: rank 1/1 loaded layer 3/48
+  │ info: flashnext: rank 1/1 loaded layer 4/48
+  │ info: flashnext: rank 1/1 loaded layer 5/48
+  │ info: flashnext: rank 1/1 loaded layer 6/48
+  │ info: flashnext: rank 1/1 loaded layer 7/48
+  │ info: flashnext: rank 1/1 loaded layer 8/48
+  │ info: flashnext: rank 1/1 loaded layer 9/48
+  │ info: flashnext: rank 1/1 loaded layer 10/48
+  │ info: flashnext: rank 1/1 loaded layer 11/48
+  │ info: flashnext: rank 1/1 loaded layer 12/48
+  ⋯ 15s elapsed, 21.3 GiB on the GPU (90 GiB free)
+  │ info: flashnext: rank 1/1 loaded layer 13/48
+  │ info: flashnext: rank 1/1 loaded layer 14/48
+  │ info: flashnext: rank 1/1 loaded layer 15/48
+  │ info: flashnext: rank 1/1 loaded layer 16/48
+  │ info: flashnext: rank 1/1 loaded layer 17/48
+  │ info: flashnext: rank 1/1 loaded layer 18/48
+  │ info: flashnext: rank 1/1 loaded layer 19/48
+  │ info: flashnext: rank 1/1 loaded layer 20/48
+  │ info: flashnext: rank 1/1 loaded layer 21/48
+  │ info: flashnext: rank 1/1 loaded layer 22/48
+  │ info: flashnext: rank 1/1 loaded layer 23/48
+  │ info: flashnext: rank 1/1 loaded layer 24/48
+  │ info: flashnext: rank 1/1 loaded layer 25/48
+  │ info: flashnext: rank 1/1 loaded layer 26/48
+  │ info: flashnext: rank 1/1 loaded layer 27/48
+  │ info: flashnext: rank 1/1 loaded layer 28/48
+  │ info: flashnext: rank 1/1 loaded layer 29/48
+  │ info: flashnext: rank 1/1 loaded layer 30/48
+  │ info: flashnext: rank 1/1 loaded layer 31/48
+  │ info: flashnext: rank 1/1 loaded layer 32/48
+  │ info: flashnext: rank 1/1 loaded layer 33/48
+  │ info: flashnext: rank 1/1 loaded layer 34/48
+  │ info: flashnext: rank 1/1 loaded layer 35/48
+  │ info: flashnext: rank 1/1 loaded layer 36/48
+  │ info: flashnext: rank 1/1 loaded layer 37/48
+  │ info: flashnext: rank 1/1 loaded layer 38/48
+  ⋯ 31s elapsed, 56.5 GiB on the GPU (56 GiB free)
+  │ info: flashnext: rank 1/1 loaded layer 39/48
+  │ info: flashnext: rank 1/1 loaded layer 40/48
+  │ info: flashnext: rank 1/1 loaded layer 41/48
+  │ info: flashnext: rank 1/1 loaded layer 42/48
+  │ info: flashnext: rank 1/1 loaded layer 43/48
+  │ info: flashnext: rank 1/1 loaded layer 44/48
+  │ info: flashnext: rank 1/1 loaded layer 45/48
+  │ info: flashnext: rank 1/1 loaded layer 46/48
+  │ info: flashnext: rank 1/1 loaded layer 47/48
+  │ info: flashnext: rank 1/1 loaded layer 48/48
+  │ [tensorfold] chat template: the checkpoint's
+  │ [tensorfold] open-file limit raised: soft 1024 -> 524288
+  │ [tensorfold] CUDA sm_121 device 0 (NVIDIA GB10, memory shared with the host): model 75.13 GiB; 2 streams at once, 1.00 GiB each at a 32768-token window (fp8 caches), of 28.6 GiB left after a 9.0 GiB reserve; prompts in passes of up to 3072 rows, a 16.0 GiB prompt cache; own glue kernels
+  │ [tensorfold] profile: stable; registered overrides: none
+  │ [tensorfold] serving Qwen3.8-Flash-Next at http://0.0.0.0:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 32768; loaded in 41.4s)
+[start.sh] Server answered after 43s
+[5/5] Smoke test: one chat completion
+
+── last server log lines ──
+  │ info: flashnext: rank 1/1 loaded layer 17/48
+  │ info: flashnext: rank 1/1 loaded layer 18/48
+  │ info: flashnext: rank 1/1 loaded layer 19/48
+  │ info: flashnext: rank 1/1 loaded layer 20/48
+  │ info: flashnext: rank 1/1 loaded layer 21/48
+  │ info: flashnext: rank 1/1 loaded layer 22/48
+  │ info: flashnext: rank 1/1 loaded layer 23/48
+  │ info: flashnext: rank 1/1 loaded layer 24/48
+  │ info: flashnext: rank 1/1 loaded layer 25/48
+  │ info: flashnext: rank 1/1 loaded layer 26/48
+  │ info: flashnext: rank 1/1 loaded layer 27/48
+  │ info: flashnext: rank 1/1 loaded layer 28/48
+  │ info: flashnext: rank 1/1 loaded layer 29/48
+  │ info: flashnext: rank 1/1 loaded layer 30/48
+  │ info: flashnext: rank 1/1 loaded layer 31/48
+  │ info: flashnext: rank 1/1 loaded layer 32/48
+  │ info: flashnext: rank 1/1 loaded layer 33/48
+  │ info: flashnext: rank 1/1 loaded layer 34/48
+  │ info: flashnext: rank 1/1 loaded layer 35/48
+  │ info: flashnext: rank 1/1 loaded layer 36/48
+  │ info: flashnext: rank 1/1 loaded layer 37/48
+  │ info: flashnext: rank 1/1 loaded layer 38/48
+  │ info: flashnext: rank 1/1 loaded layer 39/48
+  │ info: flashnext: rank 1/1 loaded layer 40/48
+  │ info: flashnext: rank 1/1 loaded layer 41/48
+  │ info: flashnext: rank 1/1 loaded layer 42/48
+  │ info: flashnext: rank 1/1 loaded layer 43/48
+  │ info: flashnext: rank 1/1 loaded layer 44/48
+  │ info: flashnext: rank 1/1 loaded layer 45/48
+  │ info: flashnext: rank 1/1 loaded layer 46/48
+  │ info: flashnext: rank 1/1 loaded layer 47/48
+  │ info: flashnext: rank 1/1 loaded layer 48/48
+  │ [tensorfold] chat template: the checkpoint's
+  │ [tensorfold] open-file limit raised: soft 1024 -> 524288
+  │ [tensorfold] CUDA sm_121 device 0 (NVIDIA GB10, memory shared with the host): model 75.13 GiB; 2 streams at once, 1.00 GiB each at a 32768-token window (fp8 caches), of 28.6 GiB left after a 9.0 GiB reserve; prompts in passes of up to 3072 rows, a 16.0 GiB prompt cache; own glue kernels
+  │ [tensorfold] profile: stable; registered overrides: none
+  │ [tensorfold] serving Qwen3.8-Flash-Next at http://0.0.0.0:8888/v1 (sampling: temperature 1.0, top_k 20, top_p 0.95; drafts: MTP + copies; context: 32768; loaded in 41.4s)
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 - key=unauthenticated
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 401 - key=unauthenticated
+  │ [tensorfold] 127.0.0.1 "POST /v1/chat/completions HTTP/1.1" 401 - key=unauthenticated
+[start.sh] ERROR: the smoke test request failed; the server is still running
+(the recipe's smoke test sends no API key, so a 401 there is expected)
+ Container cardscout-db-1 Running 
+ Container cardscout-mcp-1 Running 
+ Container cardscout-api-1 Recreate 
+ Container cardscout-api-1 Recreated 
+ Container cardscout-vlm-1 Starting 
+ Container cardscout-vlm-1 Started 
+ Container cardscout-db-1 Waiting 
+ Container cardscout-db-1 Healthy 
+ Container cardscout-api-1 Starting 
+ Container cardscout-api-1 Started 
+OK clean   base1-4            2.6s  want Charizard 4/102  got Charizard 4/102 
+OK glasses base1-4            2.4s  want Charizard 4/102  got Charizard 4/102 
+OK clean   base1-58           1.8s  want Pikachu 58/102  got Pikachu 58/102 
+OK glasses base1-58           2.5s  want Pikachu 58/102  got Pikachu 58/102 
+OK clean   base1-2            2.0s  want Blastoise 2/102  got Blastoise 2/102 
+OK glasses base1-2            2.5s  want Blastoise 2/102  got Blastoise 2/102 
+OK clean   base2-7            1.8s  want Nidoqueen 7/64  got Nidoqueen 7/64 
+OK glasses base2-7            2.5s  want Nidoqueen 7/64  got Nidoqueen 7/64 
+OK clean   base3-4            2.0s  want Dragonite 4/62  got Dragonite 4/62 
+OK glasses base3-4            2.6s  want Dragonite 4/62  got Dragonite 4/62 
+OK clean   neo1-9             2.0s  want Lugia 9/111  got Lugia 9/111 
+OK glasses neo1-9             2.6s  want Lugia 9/111  got Lugia 9/111 
+OK clean   gym2-2             1.9s  want Blaine's Charizard 2/132  got Blaine's Charizard 2/132 
+OK glasses gym2-2             2.6s  want Blaine's Charizard 2/132  got Blaine's Charizard 2/132 
+OK clean   ecard1-6           2.1s  want Charizard 6/165  got Charizard 6/165 
+XX glasses ecard1-6           2.5s  want Charizard 6/165  got Charizard 4/102 
+XX clean   dp3-3              2.2s  want Charizard 3/132  got Charizard DP8P#006/132 
+XX glasses dp3-3              2.9s  want Charizard 3/132  got Charizard Lv.X 3/120 
+XX clean   pl2-103            2.3s  want Alakazam E4 LV.X 103/111  got Alakazam Lv.X 103/111 
+XX glasses pl2-103            3.1s  want Alakazam E4 LV.X 103/111  got Alakazam Lv.X 103/111 
+OK clean   hgss1-1            2.0s  want Arcanine 1/123  got Arcanine 1/123 
+OK glasses hgss1-1            2.7s  want Arcanine 1/123  got Arcanine 1/123 
+OK clean   bw1-114            1.9s  want Zekrom 114/114  got Zekrom 114/114 
+XX glasses bw1-114            2.6s  want Zekrom 114/114  got Zekrom 13/101 
+OK clean   xy1-5              2.0s  want Beedrill 5/146  got Beedrill 5/146 
+OK glasses xy1-5              2.6s  want Beedrill 5/146  got Beedrill 5/146 
+OK clean   xy12-11            2.0s  want Charizard 11/108  got Charizard 11/108 
+XX glasses xy12-11            2.8s  want Charizard 11/108  got Charizard 111/98 
+OK clean   sm1-138            2.2s  want Lurantis GX 138/149  got Lurantis GX 138/149 
+XX glasses sm1-138            2.5s  want Lurantis GX 138/149  got Lurantis GX 18/139 
+OK clean   sm12-194           2.1s  want Island Challenge Amulet 194/236  got Island Challenge Amulet 194/236 
+OK glasses sm12-194           2.6s  want Island Challenge Amulet 194/236  got Island Challenge Amulet 194/236 
+OK clean   swsh1-1            2.0s  want Celebi V 1/202  got Celebi V 001/202 
+OK glasses swsh1-1            2.7s  want Celebi V 1/202  got Celebi V 001/202 
+OK clean   swsh4-44           2.2s  want Pikachu VMAX 44/185  got Pikachu VMAX 044/185 
+OK glasses swsh4-44           2.7s  want Pikachu VMAX 44/185  got Pikachu VMAX 044/185 
+OK clean   swsh7-215          2.0s  want Umbreon VMAX 215/203  got Umbreon VMAX 215/203 
+OK glasses swsh7-215          2.7s  want Umbreon VMAX 215/203  got Umbreon VMAX 215/203 
+XX clean   swsh9-154          2.0s  want Charizard V 154/172  got Charizard V 134/172 
+XX glasses swsh9-154          2.7s  want Charizard V 154/172  got Charizard V 134/192 
+OK clean   swshp-SWSH050      1.9s  want Charizard V SWSH050/None  got Charizard V SWSH050/None 
+XX glasses swshp-SWSH050      3.0s  want Charizard V SWSH050/None  got Charizard V 050/189 
+OK clean   sv02-254           2.0s  want Iono 254/193  got Iono 254/193 
+OK glasses sv02-254           2.6s  want Iono 254/193  got Iono 254/193 
+OK clean   sv03.5-199         2.3s  want Charizard ex 199/165  got Charizard ex 199/165 
+XX glasses sv03.5-199         2.7s  want Charizard ex 199/165  got Charizard ex 122/165 
+OK clean   sv04.5-234         2.2s  want Charizard ex 234/91  got Charizard ex 234/091 
+OK glasses sv04.5-234         2.9s  want Charizard ex 234/91  got Charizard ex 234/091 
+OK clean   sv06-130           2.1s  want Dragapult ex 130/167  got Dragapult ex 130/167 
+OK glasses sv06-130           2.7s  want Dragapult ex 130/167  got Dragapult ex 130/167 
+OK clean   sv08-238           2.1s  want Pikachu ex 238/191  got Pikachu ex 238/191 
+OK glasses sv08-238           2.6s  want Pikachu ex 238/191  got Pikachu ex 238/191 
+OK clean   ex3-100            2.3s  want Charizard 100/97  got Charizard 100/97 
+XX glasses ex3-100            3.1s  want Charizard 100/97  got Charizard 100/107 
+OK clean   ex8-105            2.0s  want Latias ☆ 105/107  got Latias 105/107 
+OK glasses ex8-105            2.6s  want Latias ☆ 105/107  got Latias 105/107 
+XX clean   dp1-130            2.1s  want Metal Energy 130/130  got ENERGY 130/130 
+XX glasses dp1-130            2.5s  want Metal Energy 130/130  got Energy 130/130 
+OK clean   bw5-101            2.1s  want Twist Mountain 101/108  got Twist Mountain 101/108 
+OK glasses bw5-101            2.6s  want Twist Mountain 101/108  got Twist Mountain 101/108 
+qwen3.8-flash-next-nvfp4 clean    exact 26/30  name 28  number 28  total 30  p50 2.04s max 2.62s errors 0
+qwen3.8-flash-next-nvfp4 glasses  exact 19/30  name 27  number 23  total 23  p50 2.64s max 3.13s errors 0
+OK base1-4          got base1-4  conf 0.95  9.4s  ['local']
+OK base1-58         got base1-58  conf 0.95  8.3s  ['local']
+OK base1-2          got base1-2  conf 0.95  9.4s  ['local']
+OK base2-7          got base2-7  conf 0.83  9.3s  ['local']
+OK base3-4          got base3-4  conf 0.85  8.5s  ['local']
+OK neo1-9           got neo1-9  conf 0.72  9.3s  ['local']
+OK gym2-2           got gym2-2  conf 0.89  8.9s  ['local']
+XX ecard1-6         got base1-4  conf 0.95  7.9s  ['local']
+XX dp3-3            got ecard1-6  conf 0.38  8.6s  ['local']
+OK pl2-103          got pl2-103  conf 0.67  8.5s  ['local']
+OK hgss1-1          got hgss1-1  conf 0.65  9.0s  ['local']
+XX bw1-114          got bw9-39  conf 0.23  9.6s  ['local']
+OK xy1-5            got xy1-5  conf 0.81  8.3s  ['local']
+XX xy12-11          got ecard1-6  conf 0.19  8.9s  ['local']
+XX sm1-138          got sm1-15  conf 0.19  9.5s  ['local']
+OK sm12-194         got sm12-194  conf 0.91  8.8s  ['local']
+OK swsh1-1          got swsh1-1  conf 0.84  8.1s  ['local']
+OK swsh4-44         got swsh4-44  conf 0.89  8.5s  ['local']
+OK swsh7-215        got swsh7-215  conf 0.95  8.7s  ['local']
+XX swsh9-154        got swsh12.5-018  conf 0.2  9.2s  ['local']
+OK swshp-SWSH050    got swshp-SWSH050  conf 0.57  8.7s  ['local']
+OK sv02-254         got sv02-254  conf 0.92  9.2s  ['local']
+XX sv03.5-199       got sv03.5-006  conf 0.51  9.0s  ['local']
+OK sv04.5-234       got sv04.5-234  conf 0.86  9.1s  ['local']
+OK sv06-130         got sv06-130  conf 0.84  8.3s  ['local']
+OK sv08-238         got sv08-238  conf 0.85  8.3s  ['local']
+OK ex3-100          got ex3-100  conf 0.37  8.6s  ['local']
+OK ex8-105          got ex8-105  conf 0.95  9.2s  ['local']
+OK dp1-130          got dp1-130  conf 0.77  9.3s  ['local']
+OK bw5-101          got bw5-101  conf 0.83  8.0s  ['local']
+{'label': 'qwen3.8-flash-next-nvfp4', 'cond': 'glasses', 'correct': 23, 'n': 30, 'p50_s': 8.87, 'max_s': 9.65, 'wrong_but_confident': 1, 'used_claude': 0}
+min MemAvailable during run: 18 GiB
+[stop.sh] Stopping qwen38-flash-next-tf (up to 30s)
+[stop.sh] Stopped and removed qwen38-flash-next-tf; its GPU memory is free again
+ Container cardscout-mcp-1 Running 
+ Container cardscout-db-1 Running 
+ Container cardscout-vlm-1 Running 
+ Container cardscout-api-1 Recreate 
+ Container cardscout-api-1 Recreated 
+ Container cardscout-db-1 Waiting 
+ Container cardscout-db-1 Healthy 
+ Container cardscout-api-1 Starting 
+ Container cardscout-api-1 Started 

@@ -1,0 +1,130 @@
+name: cardscout
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cardscout
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/setup.sh}
+      POSTGRES_DB: cardscout
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cardscout -d cardscout"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  vlm:
+    # Local vision-language model on the Spark's GPU (free): Qwen3-VL-30B-A3B-Instruct FP8, 3B active params.
+    # Same image/recipe as the Dominus VLM on this machine. OpenAI-compatible API, localhost only.
+    image: ghcr.io/aeon-7/aeon-vllm-ultimate:latest
+    restart: unless-stopped
+    entrypoint: ["vllm"]
+    command: ["serve", "/m", "--served-model-name", "card-vlm", "--host", "0.0.0.0", "--port", "8000",
+              "--max-model-len", "16384", "--max-num-seqs", "8", "--gpu-memory-utilization", "${VLM_GPU_MEM:-0.36}",
+              "--limit-mm-per-prompt", '{"image":1}', "--enable-auto-tool-choice", "--tool-call-parser", "hermes"]
+    gpus: all
+    ipc: host
+    volumes:
+      - ${VLM_MODEL_DIR:-~/models/dominus/qwen3-vl-30b-a3b-fp8}:/m:ro
+    ports:
+      - "127.0.0.1:${VLM_PORT:-30020}:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1:8000/v1/models >/dev/null || exit 1"]
+      interval: 20s
+      timeout: 5s
+      retries: 60
+      start_period: 600s
+
+  embed:
+    # Card image matching: DINOv3 ViT-L embeddings on the Spark's GPU (~1.2 GB). Compares the photo with official
+    # catalog images, which beats reading tiny collector numbers off a glasses photo.
+    build: ./embed
+    image: cardscout-embed:1
+    restart: unless-stopped
+    gpus: all
+    volumes:
+      - ${EMBED_MODEL_DIR:-~/models/trellis2/facebook/dinov3-vitl16-pretrain-lvd1689m}:/m:ro
+      # BiRefNet (listing cutouts) + Whisper large-v3-turbo (live captions), loaded on first use, offline
+      - ${HF_CACHE:-~/.cache/huggingface}:/hf:ro
+    environment:
+      HF_HOME: /hf
+      HF_HUB_OFFLINE: "1"
+      HF_MODULES_CACHE: /tmp/hf_modules  # BiRefNet ships its own code; copy it somewhere writable
+    ports:
+      - "127.0.0.1:${EMBED_PORT:-30030}:8000"
+
+  api:
+    build:
+      context: ./backend
+      args:
+        APP_UID: ${APP_UID:-1000}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://cardscout:${POSTGRES_PASSWORD}@db:5432/cardscout
+      DATA_DIR: /data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  # reach a local model served on the host (e.g. TensorFold :8888)
+    secrets:
+      - source: ebay
+        target: ebay.json
+      - source: claude_token
+        target: claude_oauth_token
+    volumes:
+      - scandata:/data
+      - ./eval/gate_history.jsonl:/eval/gate_history.jsonl:ro  # regression-gate runs, shown on the admin dashboard
+    ports:
+      # LAN + Tailscale reachable so the Android phone can connect
+      - "0.0.0.0:${API_PORT:-8088}:8088"
+    depends_on:
+      db:
+        condition: service_healthy
+      vlm:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8088/api/v1/health').status==200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  mcp:
+    build:
+      context: ./backend
+      args:
+        APP_UID: ${APP_UID:-1000}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://cardscout:${POSTGRES_PASSWORD}@db:5432/cardscout
+      DATA_DIR: /data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  # reach a local model served on the host (e.g. TensorFold :8888)
+    command: ["python", "-m", "app.mcp_server", "--http", "--host", "0.0.0.0", "--port", "8089"]
+    secrets:
+      - source: ebay
+        target: ebay.json
+      - source: claude_token
+        target: claude_oauth_token
+    volumes:
+      - scandata:/data
+    ports:
+      # localhost only: MCP HTTP has no auth of its own
+      - "127.0.0.1:${MCP_PORT:-8089}:8089"
+    depends_on:
+      db:
+        condition: service_healthy
+
+secrets:
+  claude_token:
+    # Output of `claude setup-token` (Claude subscription). Mode 600, outside this folder. Empty = Claude off.
+    file: ${CLAUDE_TOKEN_PATH:-~/.config/cardscout/secrets/claude_oauth_token}
+  ebay:
+    # Lives outside the project folder, mode 600. Mounted read-only at /run/secrets/ebay.json.
+    file: ${EBAY_SECRETS_PATH:-~/.config/cardscout/secrets/ebay.json}
+
+volumes:
+  pgdata:
+  scandata:

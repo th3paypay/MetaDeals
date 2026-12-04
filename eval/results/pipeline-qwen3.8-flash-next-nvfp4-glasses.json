@@ -1,0 +1,314 @@
+{
+ "summary": {
+  "label": "qwen3.8-flash-next-nvfp4",
+  "cond": "glasses",
+  "correct": 23,
+  "n": 30,
+  "p50_s": 8.87,
+  "max_s": 9.65,
+  "wrong_but_confident": 1,
+  "used_claude": 0
+ },
+ "rows": [
+  {
+   "id": "base1-4",
+   "got": "base1-4",
+   "ok": true,
+   "secs": 9.39,
+   "route": [
+    "local"
+   ],
+   "conf": 0.95
+  },
+  {
+   "id": "base1-58",
+   "got": "base1-58",
+   "ok": true,
+   "secs": 8.27,
+   "route": [
+    "local"
+   ],
+   "conf": 0.95
+  },
+  {
+   "id": "base1-2",
+   "got": "base1-2",
+   "ok": true,
+   "secs": 9.39,
+   "route": [
+    "local"
+   ],
+   "conf": 0.95
+  },
+  {
+   "id": "base2-7",
+   "got": "base2-7",
+   "ok": true,
+   "secs": 9.25,
+   "route": [
+    "local"
+   ],
+   "conf": 0.83
+  },
+  {
+   "id": "base3-4",
+   "got": "base3-4",
+   "ok": true,
+   "secs": 8.51,
+   "route": [
+    "local"
+   ],
+   "conf": 0.85
+  },
+  {
+   "id": "neo1-9",
+   "got": "neo1-9",
+   "ok": true,
+   "secs": 9.31,
+   "route": [
+    "local"
+   ],
+   "conf": 0.72
+  },
+  {
+   "id": "gym2-2",
+   "got": "gym2-2",
+   "ok": true,
+   "secs": 8.87,
+   "route": [
+    "local"
+   ],
+   "conf": 0.89
+  },
+  {
+   "id": "ecard1-6",
+   "got": "base1-4",
+   "ok": false,
+   "secs": 7.93,
+   "route": [
+    "local"
+   ],
+   "conf": 0.95
+  },
+  {
+   "id": "dp3-3",
+   "got": "ecard1-6",
+   "ok": false,
+   "secs": 8.61,
+   "route": [
+    "local"
+   ],
+   "conf": 0.38
+  },
+  {
+   "id": "pl2-103",
+   "got": "pl2-103",
+   "ok": true,
+   "secs": 8.51,
+   "route": [
+    "local"
+   ],
+   "conf": 0.67
+  },
+  {
+   "id": "hgss1-1",
+   "got": "hgss1-1",
+   "ok": true,
+   "secs": 8.97,
+   "route": [
+    "local"
+   ],
+   "conf": 0.65
+  },
+  {
+   "id": "bw1-114",
+   "got": "bw9-39",
+   "ok": false,
+   "secs": 9.65,
+   "route": [
+    "local"
+   ],
+   "conf": 0.23
+  },
+  {
+   "id": "xy1-5",
+   "got": "xy1-5",
+   "ok": true,
+   "secs": 8.3,
+   "route": [
+    "local"
+   ],
+   "conf": 0.81
+  },
+  {
+   "id": "xy12-11",
+   "got": "ecard1-6",
+   "ok": false,
+   "secs": 8.93,
+   "route": [
+    "local"
+   ],
+   "conf": 0.19
+  },
+  {
+   "id": "sm1-138",
+   "got": "sm1-15",
+   "ok": false,
+   "secs": 9.48,
+   "route": [
+    "local"
+   ],
+   "conf": 0.19
+  },
+  {
+   "id": "sm12-194",
+   "got": "sm12-194",
+   "ok": true,
+   "secs": 8.78,
+   "route": [
+    "local"
+   ],
+   "conf": 0.91
+  },
+  {
+   "id": "swsh1-1",
+   "got": "swsh1-1",
+   "ok": true,
+   "secs": 8.12,
+   "route": [
+    "local"
+   ],
+   "conf": 0.84
+  },
+  {
+   "id": "swsh4-44",
+   "got": "swsh4-44",
+   "ok": true,
+   "secs": 8.55,
+   "route": [
+    "local"
+   ],
+   "conf": 0.89
+  },
+  {
+   "id": "swsh7-215",
+   "got": "swsh7-215",
+   "ok": true,
+   "secs": 8.69,
+   "route": [
+    "local"
+   ],
+   "conf": 0.95
+  },
+  {
+   "id": "swsh9-154",
+   "got": "swsh12.5-018",
+   "ok": false,
+   "secs": 9.19,
+   "route": [
+    "local"
+   ],
+   "conf": 0.2
+  },
+  {
+   "id": "swshp-SWSH050",
+   "got": "swshp-SWSH050",
+   "ok": true,
+   "secs": 8.67,
+   "route": [
+    "local"
+   ],
+   "conf": 0.57
+  },
+  {
+   "id": "sv02-254",
+   "got": "sv02-254",
+   "ok": true,
+   "secs": 9.19,
+   "route": [
+    "local"
+   ],
+   "conf": 0.92
+  },
+  {
+   "id": "sv03.5-199",
+   "got": "sv03.5-006",
+   "ok": false,
+   "secs": 9.04,
+   "route": [
+    "local"
+   ],
+   "conf": 0.51
+  },
+  {
+   "id": "sv04.5-234",
+   "got": "sv04.5-234",
+   "ok": true,
+   "secs": 9.1,
+   "route": [
+    "local"
+   ],
+   "conf": 0.86
+  },
+  {
+   "id": "sv06-130",
+   "got": "sv06-130",
+   "ok": true,
+   "secs": 8.31,
+   "route": [
+    "local"
+   ],
+   "conf": 0.84
+  },
+  {
+   "id": "sv08-238",
+   "got": "sv08-238",
+   "ok": true,
+   "secs": 8.33,
+   "route": [
+    "local"
+   ],
+   "conf": 0.85
+  },
+  {
+   "id": "ex3-100",
+   "got": "ex3-100",
+   "ok": true,
+   "secs": 8.58,
+   "route": [
+    "local"
+   ],
+   "conf": 0.37
+  },
+  {
+   "id": "ex8-105",
+   "got": "ex8-105",
+   "ok": true,
+   "secs": 9.22,
+   "route": [
+    "local"
+   ],
+   "conf": 0.95
+  },
+  {
+   "id": "dp1-130",
+   "got": "dp1-130",
+   "ok": true,
+   "secs": 9.27,
+   "route": [
+    "local"
+   ],
+   "conf": 0.77
+  },
+  {
+   "id": "bw5-101",
+   "got": "bw5-101",
+   "ok": true,
+   "secs": 7.98,
+   "route": [
+    "local"
+   ],
+   "conf": 0.83
+  }
+ ]
+}

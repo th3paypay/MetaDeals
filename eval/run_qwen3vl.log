@@ -1,0 +1,62 @@
+OK clean   base1-4            2.4s  want Charizard 4/102  got Charizard 4/102 
+OK glasses base1-4            2.1s  want Charizard 4/102  got Charizard 4/102 
+OK clean   base1-58           1.9s  want Pikachu 58/102  got Pikachu 58/102 
+OK glasses base1-58           2.0s  want Pikachu 58/102  got Pikachu 58/102 
+OK clean   base1-2            1.8s  want Blastoise 2/102  got Blastoise 2/102 
+OK glasses base1-2            2.0s  want Blastoise 2/102  got Blastoise 2/102 
+XX clean   base2-7            1.8s  want Nidoqueen 7/64  got Nidoqueen 7/164 
+OK glasses base2-7            2.0s  want Nidoqueen 7/64  got Nidoqueen 7/64 
+OK clean   base3-4            1.8s  want Dragonite 4/62  got Dragonite 4/62 
+OK glasses base3-4            2.0s  want Dragonite 4/62  got Dragonite 4/62 
+OK clean   neo1-9             1.9s  want Lugia 9/111  got Lugia 9/111 
+OK glasses neo1-9             2.0s  want Lugia 9/111  got Lugia 9/111 
+OK clean   gym2-2             1.9s  want Blaine's Charizard 2/132  got Blaine's Charizard 2/132 
+OK glasses gym2-2             2.1s  want Blaine's Charizard 2/132  got Blaine's Charizard 2/132 
+OK clean   ecard1-6           2.1s  want Charizard 6/165  got Charizard 6/165 
+XX glasses ecard1-6           2.0s  want Charizard 6/165  got Charizard 4/102 
+OK clean   dp3-3              1.8s  want Charizard 3/132  got Charizard 3/132 
+OK glasses dp3-3              2.2s  want Charizard 3/132  got Charizard 3/132 
+XX clean   pl2-103            2.2s  want Alakazam E4 LV.X 103/111  got Alakazam ex None/None 
+XX glasses pl2-103            2.1s  want Alakazam E4 LV.X 103/111  got Alakazam LV.X 103/111 
+OK clean   hgss1-1            1.9s  want Arcanine 1/123  got Arcanine 1/123 
+OK glasses hgss1-1            2.0s  want Arcanine 1/123  got Arcanine 1/123 
+XX clean   bw1-114            2.1s  want Zekrom 114/114  got Zekrom None/None 
+XX glasses bw1-114            2.1s  want Zekrom 114/114  got Zekrom 13/144 
+OK clean   xy1-5              1.9s  want Beedrill 5/146  got BeeDrill 5/146 
+OK glasses xy1-5              2.0s  want Beedrill 5/146  got BeeDrill 5/146 
+XX clean   xy12-11            1.8s  want Charizard 11/108  got Charizard 1/108 
+XX glasses xy12-11            2.0s  want Charizard 11/108  got Charizard 111/160 
+OK clean   sm1-138            2.0s  want Lurantis GX 138/149  got Lurantis GX 138/149 
+XX glasses sm1-138            2.1s  want Lurantis GX 138/149  got Lurantis GX 128/129 
+XX clean   sm12-194           1.9s  want Island Challenge Amulet 194/236  got Island Challenge Amulet None/None 
+OK glasses sm12-194           2.2s  want Island Challenge Amulet 194/236  got Island Challenge Amulet 194/236 
+OK clean   swsh1-1            1.9s  want Celebi V 1/202  got Celebi V 001/202 
+OK glasses swsh1-1            2.1s  want Celebi V 1/202  got Celebi V 001/202 
+OK clean   swsh4-44           2.0s  want Pikachu VMAX 44/185  got Pikachu VMAX 044/185 
+OK glasses swsh4-44           2.1s  want Pikachu VMAX 44/185  got Pikachu VMAX 044/185 
+OK clean   swsh7-215          2.0s  want Umbreon VMAX 215/203  got Umbreon VMAX 215/203 
+OK glasses swsh7-215          2.2s  want Umbreon VMAX 215/203  got Umbreon VMAX 215/203 
+OK clean   swsh9-154          1.9s  want Charizard V 154/172  got Charizard V 154/172 
+XX glasses swsh9-154          2.1s  want Charizard V 154/172  got Charizard V 153/172 
+XX clean   swshp-SWSH050      2.0s  want Charizard V SWSH050/None  got Charizard V 050/198 
+XX glasses swshp-SWSH050      2.1s  want Charizard V SWSH050/None  got Charizard V 0/50 
+OK clean   sv02-254           1.9s  want Iono 254/193  got Iono 254/193 
+OK glasses sv02-254           2.0s  want Iono 254/193  got Iono 254/193 
+OK clean   sv03.5-199         1.9s  want Charizard ex 199/165  got Charizard ex 199/165 
+XX glasses sv03.5-199         2.1s  want Charizard ex 199/165  got Charizard ex 422/453 
+OK clean   sv04.5-234         2.0s  want Charizard ex 234/91  got Charizard ex 234/091 
+OK glasses sv04.5-234         2.1s  want Charizard ex 234/91  got Charizard ex 234/091 
+OK clean   sv06-130           2.0s  want Dragapult ex 130/167  got Dragapult ex 130/167 
+OK glasses sv06-130           2.1s  want Dragapult ex 130/167  got Dragapult ex 130/167 
+OK clean   sv08-238           1.9s  want Pikachu ex 238/191  got Pikachu ex 238/191 
+OK glasses sv08-238           2.2s  want Pikachu ex 238/191  got Pikachu ex 238/191 
+OK clean   ex3-100            1.9s  want Charizard 100/97  got Charizard 100/97 
+XX glasses ex3-100            2.0s  want Charizard 100/97  got Charizard 100/197 
+OK clean   ex8-105            1.9s  want Latias ☆ 105/107  got Latias 105/107 
+XX glasses ex8-105            2.1s  want Latias ☆ 105/107  got Latias 105/167 
+XX clean   dp1-130            1.8s  want Metal Energy 130/130  got Energy None/None 
+XX glasses dp1-130            1.9s  want Metal Energy 130/130  got Energy None/None 
+OK clean   bw5-101            1.9s  want Twist Mountain 101/108  got Twist Mountain 101/108 
+OK glasses bw5-101            2.0s  want Twist Mountain 101/108  got Twist Mountain 101/108 
+qwen3vl-30b-a3b-fp8      clean    exact 23/30  name 28  number 24  total 25  p50 1.91s max 2.4s errors 0
+qwen3vl-30b-a3b-fp8      glasses  exact 19/30  name 28  number 22  total 22  p50 2.06s max 2.19s errors 0

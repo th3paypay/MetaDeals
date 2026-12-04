@@ -1,0 +1,26 @@
+.env
+__pycache__/
+*.pyc
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.env
+.env*
+!.env.example
+eval/candidates/
+eval/cand_high/
+eval/warped/
+android/**/build/
+android/.gradle/
+android/local.properties
+reports/e2e-2*.json
+reports/e2e-2*.md
+
+# glasses test set: generated images (rebuild with scripts/glasses_sim.py build) and real glasses photos (local only)
+eval/glasses_sim/
+eval/glasses_real/*.jpg
+eval/datasets/
+
+# export rules for the public repo (hold personal details)
+.public-redact

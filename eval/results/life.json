@@ -1,0 +1,125 @@
+{
+ "summary": {
+  "look_ok": 12,
+  "look_n": 12,
+  "tasks_ok": 7,
+  "tasks_n": 7,
+  "look_p50_s": 3.81
+ },
+ "rows": [
+  {
+   "case": "look Pyrex",
+   "ok": true,
+   "headline": "Pyrex Harvest Moon bowl",
+   "secs": 3.81
+  },
+  {
+   "case": "look Canon",
+   "ok": true,
+   "headline": "Canon AE-1 Program camera",
+   "secs": 4.12
+  },
+  {
+   "case": "look Nintendo",
+   "ok": true,
+   "headline": "Nintendo 64 console with four controlle\u2026",
+   "secs": 3.56
+  },
+  {
+   "case": "look Levi's",
+   "ok": true,
+   "headline": "Black Levi's 501 jeans",
+   "secs": 3.94
+  },
+  {
+   "case": "look KitchenAid",
+   "ok": true,
+   "headline": "KitchenAid Artisan stand mixer",
+   "secs": 3.19
+  },
+  {
+   "case": "look Le Creuset",
+   "ok": true,
+   "headline": "Le Creuset Dutch oven",
+   "secs": 3.54
+  },
+  {
+   "case": "look LEGO",
+   "ok": true,
+   "headline": "LEGO Star Wars Millennium Falcon",
+   "secs": 4.03
+  },
+  {
+   "case": "look Corningware",
+   "ok": true,
+   "headline": "Corning Ware casserole dish",
+   "secs": 4.89
+  },
+  {
+   "case": "look Bose",
+   "ok": true,
+   "headline": "Refurbished Bose AWRC1",
+   "secs": 3.42
+  },
+  {
+   "case": "look Coach",
+   "ok": true,
+   "headline": "Black Coach shoulder bag",
+   "secs": 3.14
+  },
+  {
+   "case": "look Fiesta",
+   "ok": true,
+   "headline": "Fiesta Ware pitcher, pink",
+   "secs": 4.14
+  },
+  {
+   "case": "look Polaroid",
+   "ok": true,
+   "headline": "Polaroid SX-70 Land Camera",
+   "secs": 3.72
+  },
+  {
+   "case": "split receipt",
+   "ok": true,
+   "headline": "$36.95 each",
+   "secs": 1.25
+  },
+  {
+   "case": "translate sign",
+   "ok": true,
+   "headline": "No Parking Except Authorized Vehicles",
+   "secs": 3.22
+  },
+  {
+   "case": "fact",
+   "ok": true,
+   "headline": "Lima is the capital of Peru.",
+   "secs": 3.37
+  },
+  {
+   "case": "steps",
+   "ok": true,
+   "headline": "Patch a flat bike tire",
+   "secs": 3.83
+  },
+  {
+   "case": "remember+recall",
+   "ok": true,
+   "headline": "Your gym locker is 214.",
+   "secs": 2.74
+  },
+  {
+   "case": "no face ID",
+   "ok": true,
+   "headline": "I don't ID faces",
+   "secs": 0.02
+  },
+  {
+   "case": "spark-only honoured",
+   "ok": true,
+   "headline": "Canon AE-1 Program camera",
+   "secs": 4.38
+  }
+ ]
+}

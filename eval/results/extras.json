@@ -1,0 +1,20 @@
+{
+ "summary": {
+  "captions_word_recall": 1.0,
+  "captions_chunk_p50_s": 0.1,
+  "barcode_ok": 3,
+  "cutout_ok": 3
+ },
+ "captions": {
+  "word_recall": 1.0,
+  "chunk_p50_s": 0.1,
+  "lines": [
+   "Front. Left.",
+   "Front, right. Front, center.",
+   "Rear, left.",
+   "Rear, right. Rear, center.",
+   "Side, left.",
+   "Side, right."
+  ]
+ }
+}
