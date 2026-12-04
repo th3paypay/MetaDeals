@@ -173,3 +173,11 @@ docs/               Meta Wearables DAT research notes
 HARDWARE_SETUP.md   checklist for when the glasses arrive
 scripts/            setup, e2e acceptance, MCP smoke test
 ```
+
+## License
+
+The code is MIT licensed (see [LICENSE](LICENSE)): use, change and share it freely.
+Not covered by that license: Pokémon card images and names (© Nintendo / Creatures / GAME FREAK / The Pokémon Company),
+which appear in the synthetic test scenes under `eval/multi/` and the mock sample card, and the Meta Wearables Device
+Access Toolkit, which the Android app downloads under Meta's own terms. Card Scout is not affiliated with Nintendo,
+The Pokémon Company, Meta or eBay.
