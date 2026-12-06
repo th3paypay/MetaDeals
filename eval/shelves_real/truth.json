@@ -1,0 +1,42 @@
+{"_note": "Real shelves, hand-labelled Dec 5 2026. glasses_*: Meta Ray-Ban Display stills from a thrift trip (Dec 4, stored at 2048 px). phone_*: retail shelves (phone, 2000x1500) with e-ink shelf-edge labels. products: name = regex matched against brand+model+what+search_query of a found item; tag = the price that belongs to it (list = any of these), only where it is clearly readable in the photo. deals_possible false: new retail stock at full price, so any BUY/MAYBE is a false deal.",
+ "shelves": [
+  {"file": "glasses_funko_wall.jpg", "source": "glasses", "store": "thrift", "deals_possible": true, "products": [
+    {"name": "sweet\\b|buffy"}, {"name": "julio|rodr[ií]guez"}, {"name": "dedra|meero"}, {"name": "pocahontas"},
+    {"name": "kirk|star trek"}, {"name": "\\bzero\\b|nightmare before"}, {"name": "bullseye"}, {"name": "brisby|secret of nimh"},
+    {"name": "red guardian"}, {"name": "kronk"}, {"name": "franky|one piece"}, {"name": "darkwing"}, {"name": "pascow|pet sematary"},
+    {"name": "jinwoo|solo leveling"}, {"name": "maggie|evolve"}, {"name": "black manta|aquaman"}, {"name": "april|ludgate|parks"},
+    {"name": "plush|bunny|rabbit|keychain"}]},
+  {"file": "glasses_jewelry_wall.jpg", "source": "glasses", "store": "thrift", "deals_possible": true, "products": [
+    {"name": "earring|jewel|necklace|bracelet"}, {"name": "keychain|key chain|lanyard"}, {"name": "hat|beanie|cap\\b|glove"},
+    {"name": "print|painting|poppy|poppies|frame"}, {"name": "mannequin|bust|head\\b"}, {"name": "mirror"}]},
+  {"file": "glasses_case_a.jpg", "source": "glasses", "store": "thrift", "deals_possible": true, "products": [
+    {"name": "magic mouse|apple"}, {"name": "echo|alexa|smart speaker"}, {"name": "controller|gamepad"},
+    {"name": "calculator|ti-?8[34]|texas instruments"}, {"name": "binocular|leather|camera case|camera bag"},
+    {"name": "headphone|headset|beats"}, {"name": "eero|mesh|router|wi-?fi"}, {"name": "combo touch|logitech|keyboard case"},
+    {"name": "quest|oculus|meta"}, {"name": "\\brig\\b|nacon"}, {"name": "ecoflow"}, {"name": "\\bds\\b|nintendo"}]},
+  {"file": "glasses_case_b.jpg", "source": "glasses", "store": "thrift", "deals_possible": true, "products": [
+    {"name": "magic mouse|apple"}, {"name": "echo|alexa|smart speaker"}, {"name": "controller|gamepad"},
+    {"name": "calculator|ti-?8[34]|texas instruments"}, {"name": "binocular|leather|camera case|camera bag"},
+    {"name": "headphone|headset|beats"}, {"name": "eero|mesh"}, {"name": "combo touch|logitech|keyboard case"},
+    {"name": "quest|oculus|meta"}, {"name": "\\brig\\b|nacon"}, {"name": "ecoflow"}, {"name": "netgear|ax1800|router"},
+    {"name": "slide viewer|kodak|scanner"}, {"name": "christmas|centerpiece"}]},
+  {"file": "phone_kayou_tcg.jpg", "source": "phone", "store": "retail", "deals_possible": false, "products": [
+    {"name": "gundam"}, {"name": "dragon ?ball"}, {"name": "sailor moon"}, {"name": "demon slayer.*(gold|breath|box|collectible cards)", "tag": 29.99},
+    {"name": "naruto"}, {"name": "little pony|\\bmlp\\b"}, {"name": "winx"}, {"name": "k-?pop demon hunters.*(classic|collector|box)", "tag": [39.99, 22.99, 19.99, 11.99, 21.99, 7.99, 9.99]},
+    {"name": "topps"}, {"name": "binder|album"}]},
+  {"file": "phone_mtg_commander.jpg", "source": "phone", "store": "retail", "deals_possible": false, "products": [
+    {"name": "fallout", "tag": 59.99}, {"name": "lorwyn", "tag": 49.99}, {"name": "borg|star trek.*commander|commander.*star trek", "tag": 74.99},
+    {"name": "avengers", "tag": 44.99}, {"name": "wakanda", "tag": 44.99}, {"name": "fantastic four", "tag": 39.99},
+    {"name": "edge of eternities|counter intelligence", "tag": 47.99}, {"name": "final fantasy|limit break|revival trance"},
+    {"name": "reality fracture"}, {"name": "foundations"}, {"name": "jumpstart"}, {"name": "star trek.*bundle|bundle.*star trek"},
+    {"name": "super heroes.*bundle|bundle.*super heroes"}, {"name": "ultra ?pro|alcove|deck box"}, {"name": "topps"}]},
+  {"file": "phone_tcg_endcap.jpg", "source": "phone", "store": "retail", "deals_possible": false, "products": [
+    {"name": "lorcana", "tag": 29.99}, {"name": "star wars"}, {"name": "invincible"}, {"name": "overpower"}, {"name": "yu-?gi-?oh|konami"},
+    {"name": "displate", "tag": 14.99}, {"name": "contenders|panini"}, {"name": "prizm"}, {"name": "select"}, {"name": "donruss"},
+    {"name": "heavensward|final fantasy", "tag": 19.99}, {"name": "cyberpunk"}]},
+  {"file": "phone_switch_mtg.jpg", "source": "phone", "store": "retail", "deals_possible": false, "products": [
+    {"name": "joy-?con", "tag": [89.99, 99.99]}, {"name": "killswitch|travel kit", "tag": 79.99}, {"name": "foundations|beginner box", "tag": 59.99},
+    {"name": "dbrand|prism|screen protector", "tag": 34.99}, {"name": "grip kit|ergonomic", "tag": 44.99}, {"name": "go travel case|travel case", "tag": 34.99},
+    {"name": "lorcana"}, {"name": "invincible"}, {"name": "bruce lee"}, {"name": "g923|racing wheel", "tag": null}, {"name": "lorwyn"},
+    {"name": "headset|headphone"}]}
+ ]}

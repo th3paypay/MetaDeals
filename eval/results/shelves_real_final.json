@@ -1,0 +1,644 @@
+{
+ "summary": {
+  "all": {
+   "items": 112,
+   "found": 55,
+   "products": 99,
+   "tags_labelled": 19,
+   "tags_right": 10,
+   "tags_wrong": 5,
+   "false_deals": 0,
+   "secs": 821.3
+  },
+  "glasses": {
+   "items": 47,
+   "found": 19,
+   "products": 50,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 313.4
+  },
+  "phone": {
+   "items": 65,
+   "found": 36,
+   "products": 49,
+   "tags_labelled": 19,
+   "tags_right": 10,
+   "tags_wrong": 5,
+   "false_deals": 0,
+   "secs": 507.9
+  }
+ },
+ "shelves": [
+  {
+   "file": "glasses_funko_wall.jpg",
+   "source": "glasses",
+   "items": 26,
+   "found": 6,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [
+    "MAYBE items plush gnome doll items items tag 12.99 resale 53.24",
+    "BUY football cards bag lot of vintage football trading tag 3.99 resale 42.48",
+    "MAYBE Funko Pop Solo Funko Pop vinyl figure Funko Pop So tag 14.99 resale 50.97",
+    "MAYBE cards bulk lot of assorted stickers/decals in plas tag 14.99 resale 42.5"
+   ],
+   "secs": 112.301,
+   "rows": [
+    {
+     "product": "sweet\\b|buffy",
+     "found": false
+    },
+    {
+     "product": "julio|rodr[i\u00ed]guez",
+     "found": false
+    },
+    {
+     "product": "dedra|meero",
+     "found": false
+    },
+    {
+     "product": "pocahontas",
+     "found": true,
+     "tag": 9.99
+    },
+    {
+     "product": "kirk|star trek",
+     "found": false
+    },
+    {
+     "product": "\\bzero\\b|nightmare before",
+     "found": false
+    },
+    {
+     "product": "bullseye",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "brisby|secret of nimh",
+     "found": false
+    },
+    {
+     "product": "red guardian",
+     "found": false
+    },
+    {
+     "product": "kronk",
+     "found": false
+    },
+    {
+     "product": "franky|one piece",
+     "found": false
+    },
+    {
+     "product": "darkwing",
+     "found": false
+    },
+    {
+     "product": "pascow|pet sematary",
+     "found": false
+    },
+    {
+     "product": "jinwoo|solo leveling",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "maggie|evolve",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "black manta|aquaman",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "april|ludgate|parks",
+     "found": false
+    },
+    {
+     "product": "plush|bunny|rabbit|keychain",
+     "found": true,
+     "tag": 12.99
+    }
+   ]
+  },
+  {
+   "file": "glasses_jewelry_wall.jpg",
+   "source": "glasses",
+   "items": 1,
+   "found": 1,
+   "products": 6,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 41.38,
+   "rows": [
+    {
+     "product": "earring|jewel|necklace|bracelet",
+     "found": false
+    },
+    {
+     "product": "keychain|key chain|lanyard",
+     "found": false
+    },
+    {
+     "product": "hat|beanie|cap\\b|glove",
+     "found": false
+    },
+    {
+     "product": "print|painting|poppy|poppies|frame",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "mannequin|bust|head\\b",
+     "found": false
+    },
+    {
+     "product": "mirror",
+     "found": false
+    }
+   ]
+  },
+  {
+   "file": "glasses_case_a.jpg",
+   "source": "glasses",
+   "items": 13,
+   "found": 7,
+   "products": 12,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 83.118,
+   "rows": [
+    {
+     "product": "magic mouse|apple",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "echo|alexa|smart speaker",
+     "found": false
+    },
+    {
+     "product": "controller|gamepad",
+     "found": false
+    },
+    {
+     "product": "calculator|ti-?8[34]|texas instruments",
+     "found": false
+    },
+    {
+     "product": "binocular|leather|camera case|camera bag",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "headphone|headset|beats",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "eero|mesh|router|wi-?fi",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "combo touch|logitech|keyboard case",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "quest|oculus|meta",
+     "found": true,
+     "tag": 499.99
+    },
+    {
+     "product": "\\brig\\b|nacon",
+     "found": false
+    },
+    {
+     "product": "ecoflow",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "\\bds\\b|nintendo",
+     "found": false
+    }
+   ]
+  },
+  {
+   "file": "glasses_case_b.jpg",
+   "source": "glasses",
+   "items": 7,
+   "found": 5,
+   "products": 14,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 76.557,
+   "rows": [
+    {
+     "product": "magic mouse|apple",
+     "found": false
+    },
+    {
+     "product": "echo|alexa|smart speaker",
+     "found": false
+    },
+    {
+     "product": "controller|gamepad",
+     "found": false
+    },
+    {
+     "product": "calculator|ti-?8[34]|texas instruments",
+     "found": false
+    },
+    {
+     "product": "binocular|leather|camera case|camera bag",
+     "found": false
+    },
+    {
+     "product": "headphone|headset|beats",
+     "found": false
+    },
+    {
+     "product": "eero|mesh",
+     "found": false
+    },
+    {
+     "product": "combo touch|logitech|keyboard case",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "quest|oculus|meta",
+     "found": false
+    },
+    {
+     "product": "\\brig\\b|nacon",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "ecoflow",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "netgear|ax1800|router",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "slide viewer|kodak|scanner",
+     "found": false
+    },
+    {
+     "product": "christmas|centerpiece",
+     "found": true,
+     "tag": null
+    }
+   ]
+  },
+  {
+   "file": "phone_kayou_tcg.jpg",
+   "source": "phone",
+   "items": 15,
+   "found": 7,
+   "products": 10,
+   "tags_labelled": 2,
+   "tags_right": 1,
+   "tags_wrong": 1,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 185.405,
+   "rows": [
+    {
+     "product": "gundam",
+     "found": true,
+     "tag": 4.99
+    },
+    {
+     "product": "dragon ?ball",
+     "found": false
+    },
+    {
+     "product": "sailor moon",
+     "found": false
+    },
+    {
+     "product": "demon slayer.*(gold|breath|box|collectible cards)",
+     "found": true,
+     "tag": 47.99,
+     "tag_right": false,
+     "tag_wrong": true
+    },
+    {
+     "product": "naruto",
+     "found": true,
+     "tag": 9.99
+    },
+    {
+     "product": "little pony|\\bmlp\\b",
+     "found": true,
+     "tag": 3.99
+    },
+    {
+     "product": "winx",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "k-?pop demon hunters.*(classic|collector|box)",
+     "found": true,
+     "tag": 9.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "topps",
+     "found": false
+    },
+    {
+     "product": "binder|album",
+     "found": true,
+     "tag": 19.99
+    }
+   ]
+  },
+  {
+   "file": "phone_mtg_commander.jpg",
+   "source": "phone",
+   "items": 23,
+   "found": 13,
+   "products": 15,
+   "tags_labelled": 7,
+   "tags_right": 5,
+   "tags_wrong": 1,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 130.98,
+   "rows": [
+    {
+     "product": "fallout",
+     "found": false
+    },
+    {
+     "product": "lorwyn",
+     "found": true,
+     "tag": 49.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "borg|star trek.*commander|commander.*star trek",
+     "found": true,
+     "tag": 74.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "avengers",
+     "found": true,
+     "tag": 44.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "wakanda",
+     "found": true,
+     "tag": 44.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "fantastic four",
+     "found": true,
+     "tag": 39.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "edge of eternities|counter intelligence",
+     "found": true,
+     "tag": 47.0,
+     "tag_right": false,
+     "tag_wrong": true
+    },
+    {
+     "product": "final fantasy|limit break|revival trance",
+     "found": true,
+     "tag": 29.0
+    },
+    {
+     "product": "reality fracture",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "foundations",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "jumpstart",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "star trek.*bundle|bundle.*star trek",
+     "found": true,
+     "tag": 29.0
+    },
+    {
+     "product": "super heroes.*bundle|bundle.*super heroes",
+     "found": false
+    },
+    {
+     "product": "ultra ?pro|alcove|deck box",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "topps",
+     "found": true,
+     "tag": 29.0
+    }
+   ]
+  },
+  {
+   "file": "phone_tcg_endcap.jpg",
+   "source": "phone",
+   "items": 10,
+   "found": 5,
+   "products": 12,
+   "tags_labelled": 3,
+   "tags_right": 1,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 71.439,
+   "rows": [
+    {
+     "product": "lorcana",
+     "found": true,
+     "tag": 29.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "star wars",
+     "found": true,
+     "tag": 4.99
+    },
+    {
+     "product": "invincible",
+     "found": true,
+     "tag": 59.99
+    },
+    {
+     "product": "overpower",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "yu-?gi-?oh|konami",
+     "found": true,
+     "tag": 34.99
+    },
+    {
+     "product": "displate",
+     "found": false
+    },
+    {
+     "product": "contenders|panini",
+     "found": false
+    },
+    {
+     "product": "prizm",
+     "found": false
+    },
+    {
+     "product": "select",
+     "found": false
+    },
+    {
+     "product": "donruss",
+     "found": false
+    },
+    {
+     "product": "heavensward|final fantasy",
+     "found": false
+    },
+    {
+     "product": "cyberpunk",
+     "found": false
+    }
+   ]
+  },
+  {
+   "file": "phone_switch_mtg.jpg",
+   "source": "phone",
+   "items": 17,
+   "found": 11,
+   "products": 12,
+   "tags_labelled": 7,
+   "tags_right": 3,
+   "tags_wrong": 3,
+   "false_deals": 0,
+   "deals": [],
+   "secs": 120.082,
+   "rows": [
+    {
+     "product": "joy-?con",
+     "found": true,
+     "tag": 44.99,
+     "tag_right": false,
+     "tag_wrong": true
+    },
+    {
+     "product": "killswitch|travel kit",
+     "found": true,
+     "tag": 79.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "foundations|beginner box",
+     "found": true,
+     "tag": 25.99,
+     "tag_right": false,
+     "tag_wrong": true
+    },
+    {
+     "product": "dbrand|prism|screen protector",
+     "found": true,
+     "tag": null,
+     "tag_right": false,
+     "tag_wrong": false
+    },
+    {
+     "product": "grip kit|ergonomic",
+     "found": true,
+     "tag": 44.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "go travel case|travel case",
+     "found": true,
+     "tag": 34.99,
+     "tag_right": true,
+     "tag_wrong": false
+    },
+    {
+     "product": "lorcana",
+     "found": true,
+     "tag": 41.99
+    },
+    {
+     "product": "invincible",
+     "found": true,
+     "tag": 59.99
+    },
+    {
+     "product": "bruce lee",
+     "found": false
+    },
+    {
+     "product": "g923|racing wheel",
+     "found": true,
+     "tag": 25.99,
+     "tag_right": false,
+     "tag_wrong": true
+    },
+    {
+     "product": "lorwyn",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "headset|headphone",
+     "found": true,
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

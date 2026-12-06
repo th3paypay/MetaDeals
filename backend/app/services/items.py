@@ -79,6 +79,12 @@ EXCLUDE = re.compile(r"\b(lot of|bundle|for parts|parts only|not working|broken|
                      r"manual only|replacement|case only|charger only|cover only|sticker|decal)\b", re.I)
 
 
+def _excluded(title: str, own: str) -> bool:
+    """A listing for a lot, a part or a broken unit - unless that word is in the item's own name: a Magic: The Gathering
+    "Bundle" is a product, and dropping every "bundle" listing left it with no comps (real shelf, Dec 5)."""
+    return any(m.group(0).lower() not in own for m in EXCLUDE.finditer(title))
+
+
 TAG_SCHEMA = {"type": "object", "properties": {"sticker_visible": {"type": "boolean"}, "price_usd": {"type": ["number", "null"]}},
               "required": ["sticker_visible", "price_usd"], "additionalProperties": False}
 TAG_PROMPT = """Is there a store price sticker or a handwritten price tag physically stuck on or placed next to this item?
@@ -165,6 +171,8 @@ QUICK_PROMPT = """You help a reseller in a thrift store. Identify this item on a
 what: short noun phrase. brand/model: only if printed or unmistakable (null otherwise). key_text: at most 4 words or numbers
 you can actually read. condition from what is visible. price_tag_usd: a store price sticker or tag on or next to the item,
 else null. search_query: the best 4-8 word eBay search for this exact item, no condition words. confidence 0-1.
+Boxed collectibles (Funko Pop, figures, trading card products): model = the character or product name and number printed
+on the box (e.g. "Pocahontas #1017", "Lorwyn Eclipsed Commander Deck"), and put them in search_query.
 Be terse; never invent a brand or model you cannot see."""
 
 
@@ -460,11 +468,12 @@ async def comps(item: dict, photo: bytes, image_items: list[dict] | None = None)
     key = _norm_tokens(" ".join(x for x in (item.get("brand"), item.get("model"), item.get("what")) if x))
     brand = _norm_tokens(item.get("brand"))
     allow_parts = cond == "for_parts"
+    own = " ".join(x for x in (q, item.get("brand"), item.get("model"), item.get("what")) if x).lower()
     seen, pool = set(), []
     # Same barcode = same product: these comps skip the fuzzy title checks below.
     for it in gtin_items:
         s = _summ(it, "barcode")
-        if s and s["id"] not in seen and (allow_parts or not EXCLUDE.search(s["title"])):
+        if s and s["id"] not in seen and (allow_parts or not _excluded(s["title"], own)):
             s["overlap"] = 1.0
             seen.add(s["id"])
             pool.append(s)
@@ -472,7 +481,7 @@ async def comps(item: dict, photo: bytes, image_items: list[dict] | None = None)
     for via, items_ in ([] if exact else [("text", text_items), ("image", image_items)]):
         for it in items_:
             s = _summ(it, via)
-            if not s or s["id"] in seen or (not allow_parts and EXCLUDE.search(s["title"])):
+            if not s or s["id"] in seen or (not allow_parts and _excluded(s["title"], own)):
                 continue
             t = _norm_tokens(s["title"])
             overlap = len(key & t) / max(1, len(key))
@@ -755,13 +764,16 @@ def item_pages(r: dict) -> list[dict]:
 # looped through dozens of keychains until the reply was cut off.
 DETECT_PROMPT = ('Detect every separate product for sale in this store photo, including items on shelves, hooks and inside '
                  'glass display cases; skip shelves, walls, signs and people. Output JSON: [{"bbox_2d": [x1, y1, x2, y2], '
-                 '"label": "short product name"}], at most 15, biggest and most valuable-looking first.')
+                 '"label": "short product name"}], at most 25, biggest and most valuable-looking first.')
 BBOX_RE = re.compile(r'"bbox_2d"\s*:\s*\[?\s*"?\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)')
 
 
 # A crowded shelf is looked at in two overlapping halves: asked about the whole thing, the model summarised it and
 # skipped a full row of Funko Pop boxes; per half it named all 16 by character (real thrift photo, Dec 3).
 TILES = ((0.0, 0.55), (0.45, 1.0))
+# A retail shelf holds 25-30 products; 15 left half of one unscanned (real shelves, Dec 5). Each item costs ~4 eBay calls.
+MAX_SHELF_ITEMS = 30
+SHELF_CROP_SIDE = 768
 
 
 async def _detect_tile(photo: bytes) -> list[list[int]]:
@@ -772,7 +784,7 @@ async def _detect_tile(photo: bytes) -> list[list[int]]:
     return [[int(float(v)) for v in m.groups()] for m in BBOX_RE.finditer(text)] or local_llm.parse_boxes(text)
 
 
-async def _item_boxes(photo: bytes) -> list[list[int]]:
+def _tiles(photo: bytes) -> list[tuple[float, float, bytes]]:
     img = Image.open(io.BytesIO(photo)).convert("RGB")
     W, H = img.size
     tiles = []
@@ -780,14 +792,142 @@ async def _item_boxes(photo: bytes) -> list[list[int]]:
         buf = io.BytesIO()
         img.crop((0, int(top * H), W, int(bottom * H))).save(buf, "JPEG", quality=90)
         tiles.append((top, bottom, buf.getvalue()))
+    return tiles
+
+
+def _untile(top: float, bottom: float, b: list) -> list[int]:
+    """A tile's 0-1000 box back to whole-photo 0-1000 coordinates."""
+    return [int(b[0]), int(top * 1000 + b[1] * (bottom - top)), int(b[2]), int(top * 1000 + b[3] * (bottom - top))]
+
+
+async def _item_boxes(photo: bytes) -> list[list[int]]:
+    tiles = _tiles(photo)
     found = await asyncio.gather(*(_detect_tile(b) for _, _, b in tiles))
-    boxes = []
-    for (top, bottom, _), bs in zip(tiles, found):  # back to whole-photo 0-1000 coordinates
-        boxes += [[b[0], int(top * 1000 + b[1] * (bottom - top)), b[2], int(top * 1000 + b[3] * (bottom - top))] for b in bs]
-    return clean_boxes(boxes)
+    return clean_boxes([_untile(top, bottom, b) for (top, bottom, _), bs in zip(tiles, found) for b in bs])
 
 
-def clean_boxes(boxes: list[list[int]], max_items: int = 15) -> list[list[int]]:
+# Retail shelves price products with labels on the shelf edge (or on the peg hook), not stickers on the product. Read
+# from each product's crop, the price came from whichever label sat in the crop's margin: a $250 racing wheel got a
+# neighbour's $29 and a $40 booster box a $5.99 single-pack hook label (real shelves, Dec 5). The labels are read once
+# for the whole shelf and each product takes the one in its own column.
+LABEL_PROMPT = ('Find every printed store price label on the shelf edges and on peg hooks in this photo (electronic or paper '
+                'shelf labels; not stickers on products, not prices printed on packaging). Electronic labels print the cents '
+                'as small raised digits next to the dollars ("$59" with a small "99" = 59.99): include them. Output JSON: [{"bbox_2d": [x1, y1, '
+                'x2, y2], "price": 19.99, "text": "the product words printed on the label, if readable, else empty"}].')
+LABEL_RE = re.compile(r'\{[^{}]*?"bbox_2d"\s*:\s*\[([^\]]*)\][^{}]*?"price"\s*:\s*"?\$?(\d+(?:\.\d+)?)"?(?:[^{}]*?"text"\s*:\s*"([^"]*)")?', re.S)
+
+
+async def _label_tile(photo: bytes) -> list[dict]:
+    msg, _ = await local_llm.chat([{"role": "user", "content": [local_llm._image_part(photo), {"type": "text", "text": LABEL_PROMPT}]}],
+                                  max_tokens=900)
+    out = []
+    for m in LABEL_RE.finditer(re.sub(r"^.*?</think>", "", msg.get("content") or "", flags=re.S)):
+        nums = [float(v) for v in re.findall(r"-?\d+(?:\.\d+)?", m.group(1))][:4]
+        if len(nums) == 4 and 0 < float(m.group(2)) < 10000:
+            out.append({"box": nums, "price": float(m.group(2)), "text": (m.group(3) or "").strip()})
+    return out
+
+
+async def shelf_labels(photo: bytes) -> list[dict]:
+    tiles = _tiles(photo)
+    found = await asyncio.gather(*(_label_tile(b) for _, _, b in tiles))
+    labels = []
+    for (top, bottom, _), ls in zip(tiles, found):
+        for lab in ls:
+            box = _untile(top, bottom, lab["box"])
+            # the tiles overlap: a label seen in both halves is one label
+            if not any(abs(box[0] - o["box"][0]) < 15 and abs(box[1] - o["box"][1]) < 15 and o["price"] == lab["price"] for o in labels):
+                labels.append({**lab, "box": box})
+    # the raised cents are the easiest part to miss ("$47" for $47.99): where most of the shelf's labels end in .99,
+    # a whole-dollar reading is one of them
+    cents99 = [lab for lab in labels if round(lab["price"] % 1, 2) == 0.99]
+    if len(cents99) >= 0.6 * len(labels):
+        for lab in labels:
+            if lab["price"] % 1 == 0:
+                lab["price"] += 0.99
+    return labels
+
+
+GENERIC = {"pack", "packs", "card", "cards", "game", "games", "box", "boxes", "edition", "collection", "collector", "trading",
+           "booster", "set", "the", "and", "for", "with", "new", "series", "deck", "kit", "bundle", "tcg"}
+# a maker or platform name says little about WHICH product: a "Nintendo Joy-Con" label went to a Nintendo screen
+# protector (Dec 5)
+PLATFORM = {"nintendo", "switch", "magic", "gathering", "pokemon", "disney", "marvel", "star", "wars", "playstation", "xbox",
+            "sony", "apple", "kayou", "topps", "panini", "wizards", "coast", "netflix", "funko"}
+
+
+def _label_contradicts(label_text: str, item: dict) -> bool:
+    """The label names a product and none of its specific words are in what we think the item is (both read off one photo)."""
+    words = {w for w in re.findall(r"[a-z0-9]{3,}", label_text.lower()) if w not in GENERIC and w not in PLATFORM}
+    own = " ".join(str(x) for x in (item.get("brand"), item.get("model"), item.get("what"), item.get("search_query")) if x).lower()
+    return bool(words) and not any(w in own for w in words)
+
+
+def assign_shelf_labels(pairs: list[tuple[dict, dict]], labels: list[dict], W: int, H: int) -> int:
+    """Give each item the price label in its own column: on the shelf edge just below it, or on the hook just above it.
+    Box coordinates: items in pixels (c["box"]), labels in 0-1000. Returns how many items got a label."""
+    n = 0
+    for c, it in pairs:
+        x1, y1, x2, y2 = c["box"][0] / W * 1000, c["box"][1] / H * 1000, c["box"][2] / W * 1000, c["box"][3] / H * 1000
+        h = max(1.0, y2 - y1)
+        below_best, above_best = None, None  # (gap, label)
+        for lab in labels:
+            lx = (lab["box"][0] + lab["box"][2]) / 2
+            if not x1 <= lx <= x2 or _label_contradicts(lab["text"], it):
+                continue
+            if y1 <= (lab["box"][1] + lab["box"][3]) / 2 <= y2:  # on the product itself (a clearance sticker)
+                below_best = (-1e9, lab)
+                break
+            below, above = lab["box"][1] - y2, y1 - lab["box"][3]
+            # a shelf-edge label sits under the product (allowing the box to overlap it a little); a hook label just above
+            if -0.15 * h <= below <= 0.6 * h and (below_best is None or below < below_best[0]):
+                below_best = (below, lab)
+            elif -0.1 * h <= above <= 0.35 * h and (above_best is None or above < above_best[0]):
+                above_best = (above, lab)
+        # the rail above a shelf item prices the shelf above it (a Displate took the Yu-Gi-Oh label over it, Dec 5):
+        # a label above counts only when there is none below, as for an item hanging from a hook
+        best = (below_best or above_best or (None, None))[1]
+        if best is not None:
+            it["price_tag_usd"], it["price_tag_source"] = best["price"], "shelf label"
+            if best["text"]:
+                it["price_label_text"] = best["text"]
+            n += 1
+        else:
+            # a retail shelf: a price read from the crop is a neighbour's label, not this item's
+            it["price_tag_usd"], it["price_tag_source"] = None, "no shelf label in its column"
+    return n
+
+
+RETAIL_MIN_LABELS = 3
+
+
+def is_retail_shelf(labels: list[dict], boxes: list[list[int]]) -> bool:
+    """Priced by labels on the shelf edges and hooks (a store), not stickers on each item (a thrift store). The label
+    pass also finds stickers, but those sit inside an item's box; shelf labels sit outside, on the rails."""
+    def inside(lab):
+        cx, cy = (lab["box"][0] + lab["box"][2]) / 2, (lab["box"][1] + lab["box"][3]) / 2
+        return any(b[0] <= cx <= b[2] and b[1] <= cy <= b[3] for b in boxes)
+
+    return len(labels) >= RETAIL_MIN_LABELS and sum(not inside(lab) for lab in labels) > len(labels) / 2
+
+
+# eBay asks run above what sells, and new stock at full price rarely resells for even 2x: the four 2.3-2.6x "deals" left on
+# the real retail shelves were all a wrong label or comps of a bigger product (Joy-Con priced as console bundles, Dec 5)
+RETAIL_GUARD_RATIO = 2.0
+
+
+def retail_guard(deal: dict) -> dict:
+    """New retail stock almost never sells on eBay for 2x its shelf price. When the math says it does, the label belongs
+    to a neighbour or the comps are a bigger product (a $45 Commander deck priced as the $196 set of four, Dec 5): show
+    the numbers but ask for a check instead of saying buy."""
+    tag, resale = deal.get("buy_price"), deal.get("est_resale")
+    if deal.get("verdict") in ("BUY", "MAYBE") and tag and resale and resale >= RETAIL_GUARD_RATIO * tag:
+        return {**deal, "verdict": "CHECK", "reason": f"~${resale:,.0f} on eBay vs ${tag:,.2f} here looks too good for new "
+                                                      "stock: check the label is this item's and the comps are the same product"}
+    return deal
+
+
+def clean_boxes(boxes: list[list[int]], max_items: int = MAX_SHELF_ITEMS) -> list[list[int]]:
     """Tidy the model's item boxes (0-1000 coords): it sometimes repeats boxes in a loop, boxes parts of one item
     (a lens, a controller in a bundle), or boxes price stickers and shelf boards."""
     def area(b):
@@ -828,7 +968,9 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
     from PIL import Image
 
     t0 = time.perf_counter()
-    boxes = await _item_boxes(_shrink(photo, DETECT_SIDE))
+    small = _shrink(photo, DETECT_SIDE)
+    boxes, labels = await asyncio.gather(_item_boxes(small), shelf_labels(small))
+    retail = is_retail_shelf(labels, boxes)
     img = Image.open(io.BytesIO(hires or photo)).convert("RGB")
     W, H = img.size
     crops = []
@@ -838,8 +980,11 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
             continue
         mx, my = (x2 - x1) * 0.12, (y2 - y1) * 0.12  # margin so a price tag next to the item comes along
         crop = img.crop((int(max(0, x1 - mx)), int(max(0, y1 - my)), int(min(W, x2 + mx)), int(min(H, y2 + my))))
-        if max(crop.size) < 320:
-            crop = crop.resize((crop.size[0] * 320 // max(crop.size), crop.size[1] * 320 // max(crop.size)), Image.LANCZOS)
+        # small items get blown up so their printed names are big enough to read: at 320 px a Funko box in a glasses
+        # still came back as "Funko Pop vinyl figure" for 15 of 18 boxes whose names a person can read (Dec 5)
+        if max(crop.size) < SHELF_CROP_SIDE:
+            k = SHELF_CROP_SIDE / max(crop.size)
+            crop = crop.resize((int(crop.size[0] * k), int(crop.size[1] * k)), Image.LANCZOS)
         buf = io.BytesIO()
         crop.save(buf, "JPEG", quality=90)
         jpeg = _shrink(buf.getvalue(), 1024)
@@ -847,7 +992,7 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
         crops.append({"box": [round(x1), round(y1), round(x2), round(y2)], "jpeg": jpeg,
                       "image_task": asyncio.create_task(_browse_image(jpeg))})
     t_detect = int((time.perf_counter() - t0) * 1000)
-    sem = asyncio.Semaphore(8)  # matches the vLLM server's max_num_seqs
+    sem = asyncio.Semaphore(12)  # the Qwen4 server batches up to 16 requests
 
     async def ident(c):  # phase 1: read every crop, 8 at a time on 1024 px crops (vLLM batches these)
         async with sem:
@@ -863,7 +1008,10 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
     idents = await asyncio.gather(*(ident(c) for c in crops))
     t_ident = int((time.perf_counter() - t1) * 1000)
     pairs = assign_tags([(c, it) for c, it in zip(crops, idents) if it and it.get("is_item", True)])
-    await verify_tags(pairs, sem, look_everywhere=True)
+    if retail:
+        assign_shelf_labels(pairs, labels, W, H)
+    else:
+        await verify_tags(pairs, sem, look_everywhere=True)
     # name each item from what its look-alikes agree on (as single scans do)
     for c, it in pairs:
         try:
@@ -903,6 +1051,8 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
             continue
         it["flags"] = risk_flags(it)
         deal = flip_math(it, comp, it.get("price_tag_usd"))
+        if retail:
+            deal = retail_guard(deal)
         cx = (c["box"][0] + c["box"][2]) / 2 / W
         cy = (c["box"][1] + c["box"][3]) / 2 / H
         where = ("top" if cy < 0.34 else "middle" if cy < 0.67 else "bottom") + " " + ("left" if cx < 0.34 else "center" if cx < 0.67 else "right")
@@ -914,7 +1064,8 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
         return (d.get("profit") if d.get("profit") is not None else (d.get("net_after_fees") or 0) * 0.5)
 
     found.sort(key=score, reverse=True)
-    return {"items": found, "timings_ms": {"detect": t_detect, "identify": t_ident, "comps": t_comps, "comp_lookups": len(groups),
+    return {"items": found, "shelf_type": "retail" if retail else "thrift", "labels": len(labels),
+            "timings_ms": {"detect": t_detect, "identify": t_ident, "comps": t_comps, "comp_lookups": len(groups),
                                            "total": int((time.perf_counter() - t0) * 1000)}}
 
 

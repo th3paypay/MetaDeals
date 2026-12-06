@@ -1,0 +1,7430 @@
+{
+ "glasses_funko_wall.jpg": {
+  "timings_ms": {
+   "detect": 37737,
+   "identify": 50606,
+   "comps": 2885,
+   "comp_lookups": 17,
+   "total": 112301
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "top right",
+    "box": [
+     1335,
+     14,
+     1546,
+     272
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure box",
+     "brand": "Funko",
+     "model": "Wilson Bethel",
+     "key_text": [
+      "POP",
+      "1546",
+      "BULLSEYE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Wilson Bethel Signed Daredevil Bullseye 1546",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Wilson",
+       "Bethel",
+       "Signed",
+       "Daredevil",
+       "Bullseye",
+       "COA"
+      ],
+      "support": 15,
+      "dropped": [
+       "hawkeye"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Wilson Bethel Signed Daredevil Bullseye 1546",
+     "stats": {
+      "n": 15,
+      "floor": 90.99,
+      "p25": 90.99,
+      "median": 90.99,
+      "p75": 90.99
+     },
+     "category": {
+      "id": "157002",
+      "name": "Movies",
+      "votes": 15
+     }
+    },
+    "deal": {
+     "est_resale": 77.34,
+     "basis": "median ask $90.99 of 15 listings \u00d7 0.85",
+     "fees": 11.47,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 56.87,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$77; no price tag seen",
+     "max_buy": 28.43
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1393,
+     525,
+     1765,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "plush gnome doll",
+     "brand": null,
+     "model": "items",
+     "key_text": [
+      "12.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 12.99,
+     "search_query": "items",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "items"
+      ],
+      "support": 15,
+      "dropped": [
+       "beard",
+       "christmas",
+       "doll",
+       "gnome",
+       "plush",
+       "white"
+      ]
+     }
+    },
+    "comps": {
+     "query": "items",
+     "stats": {
+      "n": 18,
+      "floor": 37.68,
+      "p25": 49.04,
+      "median": 62.64,
+      "p75": 74.96
+     },
+     "category": {
+      "id": "26425",
+      "name": "Other Collectible Lots",
+      "votes": 18
+     }
+    },
+    "deal": {
+     "est_resale": 53.24,
+     "basis": "median ask $62.64 of 18 listings \u00d7 0.85",
+     "fees": 8.02,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 36.22,
+     "buy_price": 12.99,
+     "profit": 23.23,
+     "roi": 1.79,
+     "max_buy": 18.11,
+     "verdict": "MAYBE",
+     "reason": "~$23 profit; thin"
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     1040,
+     691,
+     1393,
+     1121
+    ],
+    "item": {
+     "is_item": true,
+     "what": "bag lot of vintage football trading cards",
+     "brand": null,
+     "model": "football cards",
+     "key_text": [
+      "DUANE BICKETT",
+      "FLEER",
+      "$3.99"
+     ],
+     "condition": "unknown",
+     "price_tag_usd": 3.99,
+     "search_query": "football cards",
+     "confidence": 0.86,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "football",
+       "cards"
+      ],
+      "support": 15,
+      "dropped": [
+       "bulk",
+       "trading"
+      ]
+     }
+    },
+    "comps": {
+     "query": "football cards",
+     "stats": {
+      "n": 27,
+      "floor": 15.0,
+      "p25": 24.82,
+      "median": 49.98,
+      "p75": 62.44
+     },
+     "category": {
+      "id": "261329",
+      "name": "Trading Card Lots",
+      "votes": 27
+     }
+    },
+    "deal": {
+     "est_resale": 42.48,
+     "basis": "median ask $49.98 of 27 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.0,
+     "buy_price": 3.99,
+     "profit": 23.01,
+     "roi": 5.77,
+     "max_buy": 13.5,
+     "verdict": "BUY",
+     "reason": "~$23 profit (577% ROI)"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     127,
+     373,
+     393,
+     644
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure",
+     "brand": "Funko",
+     "model": "Pop Solo",
+     "key_text": [
+      "SUNG JINWOO",
+      "1982",
+      "POP! GAMES"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop Solo Leveling 1982",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Solo",
+       "Leveling"
+      ],
+      "support": 15,
+      "dropped": [
+       "games"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Solo Leveling 1982",
+     "stats": {
+      "n": 43,
+      "floor": 15.05,
+      "p25": 29.99,
+      "median": 59.96,
+      "p75": 90.0
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 43
+     }
+    },
+    "deal": {
+     "est_resale": 50.97,
+     "basis": "median ask $59.96 of 43 listings \u00d7 0.85",
+     "fees": 7.69,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 34.28,
+     "buy_price": 14.99,
+     "profit": 19.29,
+     "roi": 1.29,
+     "max_buy": 17.14,
+     "verdict": "MAYBE",
+     "reason": "~$19 profit; thin"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     537,
+     1160,
+     727,
+     1393
+    ],
+    "item": {
+     "is_item": true,
+     "what": "vintage cloth-body doll with white blouse, teal vest, blue skirt",
+     "brand": null,
+     "model": "doll",
+     "key_text": [],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "doll",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "doll"
+      ],
+      "support": 15,
+      "dropped": [
+       "blouse",
+       "blue",
+       "body",
+       "cloth",
+       "skirt",
+       "white"
+      ]
+     }
+    },
+    "comps": {
+     "query": "doll",
+     "stats": {
+      "n": 16,
+      "floor": 17.63,
+      "p25": 32.0,
+      "median": 47.5,
+      "p75": 55.64
+     },
+     "category": {
+      "id": "262346",
+      "name": "Dolls & Doll Playsets",
+      "votes": 16
+     }
+    },
+    "deal": {
+     "est_resale": 40.38,
+     "basis": "median ask $47.50 of 16 listings \u00d7 0.85",
+     "fees": 6.18,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 25.2,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$40; no price tag seen",
+     "max_buy": 12.6
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     946,
+     525,
+     1393,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "bulk lot of assorted stickers/decals in plastic bag",
+     "brand": null,
+     "model": "cards",
+     "key_text": [
+      "14.99",
+      "9.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "cards",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "cards"
+      ],
+      "support": 15,
+      "dropped": [
+       "bulk",
+       "decals",
+       "mixed",
+       "pack",
+       "stickers"
+      ]
+     }
+    },
+    "comps": {
+     "query": "cards",
+     "stats": {
+      "n": 12,
+      "floor": 25.0,
+      "p25": 38.62,
+      "median": 50.0,
+      "p75": 63.74
+     },
+     "category": {
+      "id": "261329",
+      "name": "Trading Card Lots",
+      "votes": 12
+     }
+    },
+    "deal": {
+     "est_resale": 42.5,
+     "basis": "median ask $50.00 of 12 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.02,
+     "buy_price": 14.99,
+     "profit": 12.03,
+     "roi": 0.8,
+     "max_buy": 13.51,
+     "verdict": "MAYBE",
+     "reason": "~$12 profit; thin"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1479,
+     691,
+     1765,
+     991
+    ],
+    "item": {
+     "is_item": true,
+     "what": "set of Christmas gnome/dwarf figurines",
+     "brand": null,
+     "model": "Seven Dwarfs",
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Seven Dwarfs",
+     "confidence": 0.82,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Seven",
+       "Dwarfs"
+      ],
+      "support": 15,
+      "dropped": [
+       "christmas",
+       "gnomes"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Seven Dwarfs",
+     "stats": {
+      "n": 37,
+      "floor": 18.5,
+      "p25": 28.0,
+      "median": 36.99,
+      "p75": 57.5
+     },
+     "category": {
+      "id": "35855",
+      "name": "Snow White",
+      "votes": 37
+     }
+    },
+    "deal": {
+     "est_resale": 31.44,
+     "basis": "median ask $36.99 of 37 listings \u00d7 0.85",
+     "fees": 4.9,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 17.54,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$31; no price tag seen",
+     "max_buy": 8.77
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     625,
+     1240,
+     836,
+     1485
+    ],
+    "item": {
+     "is_item": true,
+     "what": "fashion doll figure",
+     "brand": "Barbie",
+     "model": "Ken",
+     "key_text": [],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "Barbie Ken",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Ken"
+      ],
+      "support": 14,
+      "dropped": [
+       "assorted",
+       "fashion",
+       "figures"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Barbie Ken",
+     "stats": {
+      "n": 47,
+      "floor": 14.99,
+      "p25": 21.62,
+      "median": 36.98,
+      "p75": 71.59
+     },
+     "category": {
+      "id": "262346",
+      "name": "Dolls & Doll Playsets",
+      "votes": 47
+     }
+    },
+    "deal": {
+     "est_resale": 31.43,
+     "basis": "median ask $36.98 of 47 listings \u00d7 0.85",
+     "fees": 4.9,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 17.53,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$31; no price tag seen",
+     "max_buy": 8.77
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     741,
+     1035,
+     946,
+     1350
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed board game",
+     "brand": "Firebirds",
+     "model": "Coachella Valley",
+     "key_text": [
+      "FIREBIRDS"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "Firebirds Coachella Valley Dan AHL Christmas",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Coachella",
+       "Valley",
+       "Dan",
+       "AHL",
+       "Christmas",
+       "Bobblehead"
+      ],
+      "support": 11,
+      "dropped": [
+       "board",
+       "boxed",
+       "game"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Firebirds Coachella Valley Dan AHL Christmas",
+     "stats": {
+      "n": 19,
+      "floor": 6.99,
+      "p25": 17.47,
+      "median": 19.99,
+      "p75": 25.99
+     },
+     "category": {
+      "id": "24510",
+      "name": "Hockey-NHL",
+      "votes": 6
+     }
+    },
+    "deal": {
+     "est_resale": 16.99,
+     "basis": "median ask $19.99 of 19 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.16,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$17; no price tag seen",
+     "max_buy": 7.08
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     485,
+     691,
+     719,
+     982
+    ],
+    "item": {
+     "is_item": true,
+     "what": "pink plush bunny rabbit charm/keychain",
+     "brand": null,
+     "model": "Baby Three",
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Baby Three Pink Rabbit Plush",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Baby",
+       "Three",
+       "Pink",
+       "Rabbit",
+       "Plush"
+      ],
+      "support": 15,
+      "dropped": [
+       "bow"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Baby Three Pink Rabbit Plush",
+     "stats": {
+      "n": 95,
+      "floor": 6.0,
+      "p25": 15.0,
+      "median": 18.99,
+      "p75": 25.0
+     },
+     "category": {
+      "id": "230",
+      "name": "Other Stuffed Animals",
+      "votes": 45
+     }
+    },
+    "deal": {
+     "est_resale": 16.14,
+     "basis": "median ask $18.99 of 95 listings \u00d7 0.85",
+     "fees": 2.71,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 13.43,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$16; no price tag seen",
+     "max_buy": 6.71
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     475,
+     339,
+     700,
+     605
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! Heroes vinyl figure",
+     "brand": "Funko",
+     "model": "Black Manta #249 (Aquaman, Regal Cinemas Exclusive)",
+     "key_text": [
+      "BLACK MANTA",
+      "249",
+      "AQUAMAN",
+      "REGAL CINEMAS EXCLUSIVE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Pop Black Manta Regal Cinemas 249",
+     "confidence": 0.96,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Black",
+       "Manta",
+       "Regal",
+       "Cinemas",
+       "exclusive"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Black Manta Regal Cinemas 249",
+     "stats": {
+      "n": 59,
+      "floor": 4.56,
+      "p25": 9.98,
+      "median": 12.88,
+      "p75": 16.7
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 59
+     }
+    },
+    "deal": {
+     "est_resale": 10.95,
+     "basis": "median ask $12.88 of 59 listings \u00d7 0.85",
+     "fees": 1.97,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 8.98,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$11; no price tag seen",
+     "max_buy": 4.49
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     631,
+     52,
+     842,
+     333
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop figure",
+     "brand": "Funko",
+     "model": "Pocahontas #1017",
+     "key_text": [
+      "POCAHONTAS",
+      "1017",
+      "Disney Princess",
+      "$9.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Funko pop disney princess 1017",
+     "confidence": 0.97,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "pop",
+       "disney",
+       "princess"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko pop disney princess 1017",
+     "stats": {
+      "n": 73,
+      "floor": 7.0,
+      "p25": 12.8,
+      "median": 20.0,
+      "p75": 29.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 73
+     }
+    },
+    "deal": {
+     "est_resale": 17.0,
+     "basis": "median ask $20.00 of 73 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.17,
+     "buy_price": 9.99,
+     "profit": 4.18,
+     "roi": 0.42,
+     "max_buy": 7.08,
+     "verdict": "PASS",
+     "reason": "~$4 profit after fees"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     645,
+     318,
+     897,
+     591
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure",
+     "brand": "Funko",
+     "model": "POP",
+     "key_text": [
+      "APRIL",
+      "LUDGATE",
+      "502",
+      "POP!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko POP 502",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "dropped (no sticker seen)",
+     "consensus": {
+      "words": [
+       "POP"
+      ],
+      "support": 15,
+      "dropped": [
+       "april",
+       "ludgate",
+       "parks",
+       "recreation"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$20; no price tag seen",
+     "max_buy": 3.94
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     1417,
+     258,
+     1614,
+     508
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure box",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "RED GUARDIAN",
+      "1482",
+      "THUNDERBOLTS",
+      "POP!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Pop 1482",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "guardian",
+       "red",
+       "thunderbolts"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$20; no price tag seen",
+     "max_buy": 3.94
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     281,
+     349,
+     537,
+     622
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure",
+     "brand": "Funko",
+     "model": "POP Evolve",
+     "key_text": [
+      "MAGGIE",
+      "EVOLVE",
+      "40",
+      "POP! GAMES"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko POP Evolve Maggie",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "POP",
+       "Evolve",
+       "Maggie"
+      ],
+      "support": 14,
+      "dropped": [
+       "overwatch"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko POP Evolve Maggie",
+     "stats": {
+      "n": 71,
+      "floor": 4.0,
+      "p25": 8.0,
+      "median": 10.99,
+      "p75": 15.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 71
+     }
+    },
+    "deal": {
+     "est_resale": 9.34,
+     "basis": "median ask $10.99 of 71 listings \u00d7 0.85",
+     "fees": 1.74,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 7.6,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$9; no price tag seen",
+     "max_buy": 3.8
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     231,
+     77,
+     485,
+     373
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure",
+     "brand": "Funko",
+     "model": "Pop Vinyl",
+     "key_text": [
+      "JULIO RODR\u00cdGUEZ",
+      "104",
+      "POP! MLB",
+      "EXCLUSIVE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop Vinyl 104",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Vinyl"
+      ],
+      "support": 15,
+      "dropped": [
+       "guez",
+       "julio",
+       "mlb",
+       "rodr",
+       "rodriguez",
+       "yankees"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Vinyl 104",
+     "stats": {
+      "n": 57,
+      "floor": 6.88,
+      "p25": 14.99,
+      "median": 20.0,
+      "p75": 45.0
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 57
+     }
+    },
+    "deal": {
+     "est_resale": 17.0,
+     "basis": "median ask $20.00 of 57 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.17,
+     "buy_price": 14.99,
+     "profit": -0.82,
+     "roi": -0.05,
+     "max_buy": 7.08,
+     "verdict": "PASS",
+     "reason": "~$-1 profit after fees"
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     1102,
+     1166,
+     1307,
+     1528
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Silver-plated altar cross",
+     "brand": null,
+     "model": "Silver Cross",
+     "key_text": [
+      "19.99"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": 19.99,
+     "search_query": "Silver Cross",
+     "confidence": 0.82,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Silver",
+       "Cross"
+      ],
+      "support": 15,
+      "dropped": [
+       "altar",
+       "communion"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Silver Cross",
+     "stats": {
+      "n": 81,
+      "floor": 16.0,
+      "p25": 24.99,
+      "median": 39.0,
+      "p75": 99.99
+     },
+     "category": {
+      "id": "261993",
+      "name": "Necklaces & Pendants",
+      "votes": 21
+     }
+    },
+    "deal": {
+     "est_resale": 33.15,
+     "basis": "median ask $39.00 of 81 listings \u00d7 0.85",
+     "fees": 5.14,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 19.01,
+     "buy_price": 19.99,
+     "profit": -0.98,
+     "roi": -0.05,
+     "max_buy": 9.51,
+     "verdict": "PASS",
+     "reason": "~$-1 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     31,
+     95,
+     291,
+     393
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "SWEET",
+      "1774",
+      "$9.99",
+      "POP!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Funko Pop 1774",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 14,
+      "dropped": [
+       "sweet",
+       "twilight",
+       "zone"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 9.99,
+     "profit": -2.11,
+     "roi": -0.21,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-2 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     842,
+     306,
+     1051,
+     567
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "1328",
+      "DARKWING DUCK",
+      "DISNEY",
+      "EXCLUSIVE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.9,
+     "search_query": "Funko Pop 1328",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "darkwing",
+       "disney",
+       "duck",
+       "exclusive"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 14.9,
+     "profit": -7.02,
+     "roi": -0.47,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     426,
+     69,
+     686,
+     355
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure (boxed)",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "Supervisor",
+      "Dedra",
+      "Meero",
+      "784"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 784",
+     "confidence": 0.96,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "dedra",
+       "meero",
+       "supervisor"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 14.99,
+     "profit": -7.11,
+     "roi": -0.47,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1018,
+     14,
+     1237,
+     306
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure (boxed)",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "ZERO",
+      "71",
+      "GLITTER",
+      "Disney"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 2022",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "convention",
+       "fall"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 14.99,
+     "profit": -7.11,
+     "roi": -0.47,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1030,
+     292,
+     1245,
+     542
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop figure",
+     "brand": "Funko",
+     "model": "POP",
+     "key_text": [
+      "General Franky",
+      "1776"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko POP 1776",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "POP"
+      ],
+      "support": 14,
+      "dropped": [
+       "franky",
+       "general"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 14.99,
+     "profit": -7.11,
+     "roi": -0.47,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1241,
+     272,
+     1446,
+     525
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure box",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "MRS. BRISBY",
+      "1320"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 1320",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "life",
+       "pets",
+       "secret"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 14.99,
+     "profit": -7.11,
+     "roi": -0.47,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     0,
+     398,
+     180,
+     656
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "VICTOR",
+      "PASCOW",
+      "1586"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 1586",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "pascow",
+       "victor"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 52,
+      "floor": 9.99,
+      "p25": 16.0,
+      "median": 23.73,
+      "p75": 46.25
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 20.17,
+     "basis": "median ask $23.73 of 52 listings \u00d7 0.85",
+     "fees": 3.29,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.88,
+     "buy_price": 14.99,
+     "profit": -7.11,
+     "roi": -0.47,
+     "max_buy": 3.94,
+     "verdict": "PASS",
+     "reason": "~$-7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     1077,
+     962,
+     1661,
+     1362
+    ],
+    "item": {
+     "is_item": true,
+     "what": "toy semi truck with trailer",
+     "brand": "Chevron",
+     "model": null,
+     "key_text": [
+      "Chevron"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": 17.99,
+     "search_query": "Chevron semi truck toy trailer model",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "Chevron semi truck toy trailer model",
+     "stats": {
+      "n": 13,
+      "floor": 9.95,
+      "p25": 19.99,
+      "median": 27.0,
+      "p75": 37.98
+     },
+     "category": {
+      "id": "180506",
+      "name": "Contemporary Manufacture",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 22.95,
+     "basis": "median ask $27.00 of 13 listings \u00d7 0.85",
+     "fees": 3.68,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 10.27,
+     "buy_price": 17.99,
+     "profit": -7.72,
+     "roi": -0.43,
+     "max_buy": 5.13,
+     "verdict": "PASS",
+     "reason": "~$-8 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     954,
+     691,
+     1147,
+     969
+    ],
+    "item": {
+     "is_item": true,
+     "what": "bag of vintage sports trading cards",
+     "brand": null,
+     "model": "cards",
+     "key_text": [
+      "5.99"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": 59.99,
+     "search_query": "cards",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "cards"
+      ],
+      "support": 15,
+      "dropped": [
+       "bulk"
+      ]
+     }
+    },
+    "comps": {
+     "query": "cards",
+     "stats": {
+      "n": 12,
+      "floor": 25.0,
+      "p25": 38.62,
+      "median": 50.0,
+      "p75": 63.74
+     },
+     "category": {
+      "id": "261329",
+      "name": "Trading Card Lots",
+      "votes": 12
+     }
+    },
+    "deal": {
+     "est_resale": 42.5,
+     "basis": "median ask $50.00 of 12 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.02,
+     "buy_price": 59.99,
+     "profit": -32.97,
+     "roi": -0.55,
+     "max_buy": 13.51,
+     "verdict": "PASS",
+     "reason": "~$-33 profit after fees and shipping"
+    }
+   }
+  ]
+ },
+ "glasses_jewelry_wall.jpg": {
+  "timings_ms": {
+   "detect": 29360,
+   "identify": 6893,
+   "comps": 738,
+   "comp_lookups": 1,
+   "total": 41380
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "middle center",
+    "box": [
+     1040,
+     720,
+     1245,
+     1098
+    ],
+    "item": {
+     "is_item": true,
+     "what": "butterfly print crossbody bag",
+     "brand": null,
+     "model": "Floral Crossbody",
+     "key_text": [],
+     "condition": "new_open",
+     "price_tag_usd": null,
+     "search_query": "Floral Crossbody Bag",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Floral",
+       "Crossbody",
+       "Bag"
+      ],
+      "support": 15,
+      "dropped": [
+       "butterfly",
+       "tan",
+       "trim"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Floral Crossbody Bag",
+     "stats": {
+      "n": 74,
+      "floor": 10.0,
+      "p25": 17.99,
+      "median": 25.0,
+      "p75": 45.0
+     },
+     "category": {
+      "id": "169291",
+      "name": "Women's Bags & Handbags",
+      "votes": 74
+     }
+    },
+    "deal": {
+     "est_resale": 21.25,
+     "basis": "median ask $25.00 of 74 listings \u00d7 0.85",
+     "fees": 3.44,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 8.81,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$21; no price tag seen",
+     "max_buy": 4.41
+    }
+   }
+  ]
+ },
+ "glasses_case_a.jpg": {
+  "timings_ms": {
+   "detect": 38460,
+   "identify": 28781,
+   "comps": 983,
+   "comp_lookups": 13,
+   "total": 83118
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "middle right",
+    "box": [
+     1479,
+     852,
+     1784,
+     1170
+    ],
+    "item": {
+     "is_item": true,
+     "what": "portable power station",
+     "brand": "EcoFlow",
+     "model": null,
+     "key_text": [
+      "ECOFLOW"
+     ],
+     "condition": "new_open",
+     "price_tag_usd": null,
+     "search_query": "EcoFlow portable power station",
+     "confidence": 0.6,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "EcoFlow portable power station",
+     "stats": {
+      "n": 48,
+      "floor": 187.34,
+      "p25": 300.0,
+      "median": 479.0,
+      "p75": 599.99
+     },
+     "category": {
+      "id": "41981",
+      "name": "Solar Panels & Kits",
+      "votes": 26
+     }
+    },
+    "deal": {
+     "est_resale": 407.15,
+     "basis": "median ask $479.00 of 48 listings \u00d7 0.85",
+     "fees": 58.66,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 339.49,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$407; no price tag seen",
+     "max_buy": 169.75
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     385,
+     879,
+     641,
+     1089
+    ],
+    "item": {
+     "is_item": true,
+     "what": "coiled black cable in clear plastic bag",
+     "brand": null,
+     "model": null,
+     "key_text": [
+      "COMBO",
+      "TOUCH"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "combo touch coiled cable cord",
+     "confidence": 0.45,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "combo touch coiled cable cord",
+     "stats": {
+      "n": 24,
+      "floor": 85.0,
+      "p25": 134.49,
+      "median": 251.0,
+      "p75": 399.99
+     },
+     "category": {
+      "id": "100006",
+      "name": "Patient Monitors",
+      "votes": 2
+     }
+    },
+    "deal": {
+     "est_resale": 213.35,
+     "basis": "median ask $251.00 of 24 listings \u00d7 0.85",
+     "fees": 30.93,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 173.42,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$213; no price tag seen",
+     "max_buy": 86.71
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     379,
+     1064,
+     700,
+     1427
+    ],
+    "item": {
+     "is_item": true,
+     "what": "iPad keyboard case",
+     "brand": "Logitech",
+     "model": "Combo Touch",
+     "key_text": [
+      "COMBO TOUCH",
+      "logitech"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Logitech Combo Touch Keyboard Case iPad",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Combo",
+       "Touch",
+       "Keyboard",
+       "Case",
+       "iPad",
+       "Gray"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Logitech Combo Touch Keyboard Case iPad",
+     "stats": {
+      "n": 89,
+      "floor": 33.25,
+      "p25": 65.99,
+      "median": 79.61,
+      "p75": 99.99
+     },
+     "category": {
+      "id": "176973",
+      "name": "Cases, Covers, Keyboard Folios",
+      "votes": 89
+     }
+    },
+    "deal": {
+     "est_resale": 67.67,
+     "basis": "median ask $79.61 of 89 listings \u00d7 0.85",
+     "fees": 10.08,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 48.59,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$68; no price tag seen",
+     "max_buy": 24.3
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     1194,
+     871,
+     1464,
+     1106
+    ],
+    "item": {
+     "is_item": true,
+     "what": "black fabric bag/pouch with white lettering",
+     "brand": null,
+     "model": null,
+     "key_text": [
+      "R1C"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "vintage black fabric bag white R1C logo",
+     "confidence": 0.55,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "vintage black fabric bag white R1C logo",
+     "stats": {
+      "n": 25,
+      "floor": 18.0,
+      "p25": 30.0,
+      "median": 64.99,
+      "p75": 139.99
+     },
+     "category": {
+      "id": "33665",
+      "name": "Gaskets & Seals",
+      "votes": 1
+     }
+    },
+    "deal": {
+     "est_resale": 55.24,
+     "basis": "median ask $64.99 of 25 listings \u00d7 0.85",
+     "fees": 8.3,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 37.94,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$55; no price tag seen",
+     "max_buy": 18.97
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     78,
+     515,
+     332,
+     697
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Apple Magic Mouse (retail box)",
+     "brand": "Apple",
+     "model": "Magic Mouse",
+     "key_text": [
+      "Magic Mouse"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Apple Magic Mouse",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Magic",
+       "Mouse"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Apple Magic Mouse",
+     "stats": {
+      "n": 89,
+      "floor": 23.0,
+      "p25": 44.99,
+      "median": 53.95,
+      "p75": 62.99
+     },
+     "category": {
+      "id": "23160",
+      "name": "Mice, Trackballs & Touchpads",
+      "votes": 89
+     }
+    },
+    "deal": {
+     "est_resale": 45.86,
+     "basis": "median ask $53.95 of 89 listings \u00d7 0.85",
+     "fees": 6.96,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 29.9,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$46; no price tag seen",
+     "max_buy": 14.95
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     0,
+     955,
+     385,
+     1184
+    ],
+    "item": {
+     "is_item": true,
+     "what": "sealed vintage toy/model kit in blue box",
+     "brand": null,
+     "model": null,
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "vintage sealed toy model kit blue box",
+     "confidence": 0.3,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "vintage sealed toy model kit blue box",
+     "stats": {
+      "n": 31,
+      "floor": 17.4,
+      "p25": 34.99,
+      "median": 50.0,
+      "p75": 90.07
+     },
+     "category": {
+      "id": "19029",
+      "name": "Contemporary Manufacture",
+      "votes": 2
+     }
+    },
+    "deal": {
+     "est_resale": 42.5,
+     "basis": "median ask $50.00 of 31 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.02,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$42; no price tag seen",
+     "max_buy": 13.51
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     641,
+     1137,
+     803,
+     1393
+    ],
+    "item": {
+     "is_item": true,
+     "what": "magnetic keyboard case",
+     "brand": "ESR",
+     "model": "Rebound Magnetic Keyboard Case 360",
+     "key_text": [
+      "MAGNETIC",
+      "KEYBOARD",
+      "CASE",
+      "360"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "ESR Rebound Magnetic Keyboard Case 360",
+     "confidence": 0.82,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "ESR Rebound Magnetic Keyboard Case 360",
+     "stats": {
+      "n": 60,
+      "floor": 24.99,
+      "p25": 39.99,
+      "median": 49.96,
+      "p75": 57.74
+     },
+     "category": {
+      "id": "176973",
+      "name": "Cases, Covers, Keyboard Folios",
+      "votes": 59
+     }
+    },
+    "deal": {
+     "est_resale": 42.47,
+     "basis": "median ask $49.96 of 60 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 26.99,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$42; no price tag seen",
+     "max_buy": 13.49
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     0,
+     1166,
+     412,
+     1521
+    ],
+    "item": {
+     "is_item": true,
+     "what": "WiFi 6 router",
+     "brand": "Netgear",
+     "model": "AX1800",
+     "key_text": [
+      "AX1800",
+      "WiFi",
+      "6",
+      "Router"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Netgear Ax1800 Stream WiFi Router",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Ax1800",
+       "Stream",
+       "WiFi",
+       "Router"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Netgear Ax1800 Stream WiFi Router",
+     "stats": {
+      "n": 78,
+      "floor": 15.0,
+      "p25": 33.26,
+      "median": 49.88,
+      "p75": 63.88
+     },
+     "category": {
+      "id": "44995",
+      "name": "Wireless Routers",
+      "votes": 78
+     }
+    },
+    "deal": {
+     "est_resale": 42.4,
+     "basis": "median ask $49.88 of 78 listings \u00d7 0.85",
+     "fees": 6.47,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 26.93,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$42; no price tag seen",
+     "max_buy": 13.46
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     127,
+     613,
+     379,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed earphones/headphones",
+     "brand": "Google",
+     "model": "Home mini",
+     "key_text": [
+      "Centrics",
+      "10+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Google Home mini Smart",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "brand_read": "Centrics",
+     "consensus": {
+      "words": [
+       "Home",
+       "mini",
+       "Smart"
+      ],
+      "support": 15,
+      "dropped": [
+       "centrics",
+       "earphones",
+       "headphones",
+       "wired"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Google Home mini Smart",
+     "stats": {
+      "n": 77,
+      "floor": 11.0,
+      "p25": 27.99,
+      "median": 35.0,
+      "p75": 46.99
+     },
+     "category": {
+      "id": "184435",
+      "name": "Smart Speakers",
+      "votes": 77
+     }
+    },
+    "deal": {
+     "est_resale": 29.75,
+     "basis": "median ask $35.00 of 77 listings \u00d7 0.85",
+     "fees": 4.66,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 16.09,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$30; no price tag seen",
+     "max_buy": 8.04
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1397,
+     449,
+     1704,
+     671
+    ],
+    "item": {
+     "is_item": true,
+     "what": "vintage brown leather case with shoulder strap",
+     "brand": null,
+     "model": null,
+     "key_text": [],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "vintage brown leather camera case strap",
+     "confidence": 0.62,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "vintage brown leather camera case strap",
+     "stats": {
+      "n": 81,
+      "floor": 11.37,
+      "p25": 20.0,
+      "median": 30.0,
+      "p75": 45.0
+     },
+     "category": {
+      "id": "107894",
+      "name": "Cases, Bags & Covers",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 25.5,
+     "basis": "median ask $30.00 of 81 listings \u00d7 0.85",
+     "fees": 4.05,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 12.45,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$26; no price tag seen",
+     "max_buy": 6.22
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     1663,
+     386,
+     1827,
+     644
+    ],
+    "item": {
+     "is_item": true,
+     "what": "vintage camera",
+     "brand": null,
+     "model": null,
+     "key_text": [],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "vintage camera with strap",
+     "confidence": 0.4,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "vintage camera with strap",
+     "stats": {
+      "n": 86,
+      "floor": 8.5,
+      "p25": 17.0,
+      "median": 27.49,
+      "p75": 37.87
+     },
+     "category": {
+      "id": "107894",
+      "name": "Cases, Bags & Covers",
+      "votes": 25
+     }
+    },
+    "deal": {
+     "est_resale": 23.37,
+     "basis": "median ask $27.49 of 86 listings \u00d7 0.85",
+     "fees": 3.74,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 10.63,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$23; no price tag seen",
+     "max_buy": 5.32
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     784,
+     1018,
+     1151,
+     1378
+    ],
+    "item": {
+     "is_item": true,
+     "what": "black graphic t-shirt",
+     "brand": null,
+     "model": null,
+     "key_text": [
+      "RIP"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": 49.99,
+     "search_query": "black rip graphic print t-shirt",
+     "confidence": 0.4,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "black rip graphic print t-shirt",
+     "stats": {
+      "n": 68,
+      "floor": 9.0,
+      "p25": 16.0,
+      "median": 22.95,
+      "p75": 38.24
+     },
+     "category": {
+      "id": "15687",
+      "name": "T-Shirts",
+      "votes": 48
+     }
+    },
+    "deal": {
+     "est_resale": 19.51,
+     "basis": "median ask $22.95 of 68 listings \u00d7 0.85",
+     "fees": 3.19,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.32,
+     "buy_price": 49.99,
+     "profit": -33.67,
+     "roi": -0.67,
+     "max_buy": 8.16,
+     "verdict": "UNSURE",
+     "reason": "item identity unclear"
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     1075,
+     1075,
+     1520,
+     1223
+    ],
+    "item": {
+     "is_item": true,
+     "what": "VR headset box",
+     "brand": "Meta",
+     "model": "Quest",
+     "key_text": [
+      "Meta",
+      "Quest",
+      "49.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 499.99,
+     "search_query": "Meta Quest VR headset",
+     "confidence": 0.72,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "Meta Quest VR headset",
+     "stats": {
+      "n": 42,
+      "floor": 110.0,
+      "p25": 210.0,
+      "median": 294.94,
+      "p75": 450.0
+     },
+     "category": {
+      "id": "184645",
+      "name": "Standalone VR Headsets",
+      "votes": 24
+     }
+    },
+    "deal": {
+     "est_resale": 250.7,
+     "basis": "median ask $294.94 of 42 listings \u00d7 0.85",
+     "fees": 36.28,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 205.42,
+     "buy_price": 499.99,
+     "profit": -294.57,
+     "roi": -0.59,
+     "max_buy": 102.71,
+     "verdict": "PASS",
+     "reason": "~$-295 profit after fees and shipping"
+    }
+   }
+  ]
+ },
+ "glasses_case_b.jpg": {
+  "timings_ms": {
+   "detect": 43038,
+   "identify": 16567,
+   "comps": 4143,
+   "comp_lookups": 7,
+   "total": 76557
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "middle left",
+    "box": [
+     379,
+     899,
+     598,
+     1130
+    ],
+    "item": {
+     "is_item": true,
+     "what": "tablet keyboard case",
+     "brand": "Logitech",
+     "model": "Combo Touch",
+     "key_text": [
+      "COMBO TOUCH",
+      "logitech"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Logitech Combo Touch Keyboard Case iPad",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Combo",
+       "Touch",
+       "Keyboard",
+       "Case",
+       "iPad"
+      ],
+      "support": 14,
+      "dropped": [
+       "tablet"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Logitech Combo Touch Keyboard Case iPad",
+     "stats": {
+      "n": 90,
+      "floor": 33.25,
+      "p25": 69.99,
+      "median": 85.0,
+      "p75": 103.74
+     },
+     "category": {
+      "id": "176973",
+      "name": "Cases, Covers, Keyboard Folios",
+      "votes": 90
+     }
+    },
+    "deal": {
+     "est_resale": 72.25,
+     "basis": "median ask $85.00 of 90 listings \u00d7 0.85",
+     "fees": 10.74,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 52.51,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$72; no price tag seen",
+     "max_buy": 26.25
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     104,
+     966,
+     393,
+     1184
+    ],
+    "item": {
+     "is_item": true,
+     "what": "WiFi 6 router",
+     "brand": "Netgear",
+     "model": "AX1800 WiFi 6 Router",
+     "key_text": [
+      "AX1800",
+      "WiFi",
+      "6",
+      "Router"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Netgear WiFi Ax1800 Router Wireless",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "WiFi",
+       "Ax1800",
+       "Router",
+       "Wireless"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Netgear WiFi Ax1800 Router Wireless",
+     "stats": {
+      "n": 89,
+      "floor": 15.0,
+      "p25": 33.24,
+      "median": 45.0,
+      "p75": 52.5
+     },
+     "category": {
+      "id": "44995",
+      "name": "Wireless Routers",
+      "votes": 89
+     }
+    },
+    "deal": {
+     "est_resale": 38.25,
+     "basis": "median ask $45.00 of 89 listings \u00d7 0.85",
+     "fees": 5.87,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 23.38,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$38; no price tag seen",
+     "max_buy": 11.69
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     127,
+     756,
+     393,
+     899
+    ],
+    "item": {
+     "is_item": true,
+     "what": "cordless power tool kit in carrying case",
+     "brand": null,
+     "model": null,
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "cordless power tool kit carrying case",
+     "confidence": 0.5,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "cordless power tool kit carrying case",
+     "stats": {
+      "n": 74,
+      "floor": 14.0,
+      "p25": 23.01,
+      "median": 39.0,
+      "p75": 65.81
+     },
+     "category": {
+      "id": "184655",
+      "name": "Cordless Drills",
+      "votes": 17
+     }
+    },
+    "deal": {
+     "est_resale": 33.15,
+     "basis": "median ask $39.00 of 74 listings \u00d7 0.85",
+     "fees": 5.14,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 19.01,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$33; no price tag seen",
+     "max_buy": 9.51
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     795,
+     879,
+     999,
+     1092
+    ],
+    "item": {
+     "is_item": true,
+     "what": "black fabric carry bag",
+     "brand": "RIG",
+     "model": null,
+     "key_text": [
+      "RIG"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "RIG black fabric carry bag",
+     "confidence": 0.6,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "RIG black fabric carry bag",
+     "stats": {
+      "n": 8,
+      "floor": 13.89,
+      "p25": 16.19,
+      "median": 17.95,
+      "p75": 20.43
+     },
+     "category": {
+      "id": "52357",
+      "name": "Bags",
+      "votes": 4
+     }
+    },
+    "deal": {
+     "est_resale": 15.26,
+     "basis": "median ask $17.95 of 8 listings \u00d7 0.85",
+     "fees": 2.58,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 12.68,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$15; no price tag seen",
+     "max_buy": 6.34
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1622,
+     708,
+     1921,
+     1086
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed Christmas centerpiece decoration",
+     "brand": null,
+     "model": "Christmas",
+     "key_text": [
+      "Christmas",
+      "Centerpiece"
+     ],
+     "condition": "unknown",
+     "price_tag_usd": null,
+     "search_query": "Christmas",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Christmas"
+      ],
+      "support": 15,
+      "dropped": [
+       "centerpiece",
+       "decorative"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Christmas",
+     "stats": {
+      "n": 32,
+      "floor": 10.0,
+      "p25": 19.5,
+      "median": 28.62,
+      "p75": 47.58
+     },
+     "category": {
+      "id": "73467",
+      "name": "Other Decorative Collectibles",
+      "votes": 4
+     }
+    },
+    "deal": {
+     "est_resale": 24.33,
+     "basis": "median ask $28.62 of 32 listings \u00d7 0.85",
+     "fees": 3.88,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 11.45,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$24; no price tag seen",
+     "max_buy": 5.72
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     1716,
+     0,
+     1874,
+     310
+    ],
+    "item": {
+     "is_item": true,
+     "what": "white two-tier jewelry display stand",
+     "brand": null,
+     "model": null,
+     "key_text": [],
+     "condition": "new_open",
+     "price_tag_usd": null,
+     "search_query": "white two tier jewelry display stand bracelet holder",
+     "confidence": 0.82,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "white two tier jewelry display stand bracelet holder",
+     "stats": {
+      "n": 94,
+      "floor": 9.99,
+      "p25": 19.49,
+      "median": 27.02,
+      "p75": 38.58
+     },
+     "category": {
+      "id": "262017",
+      "name": "Jewelry Boxes, Organizers & Packaging",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 22.97,
+     "basis": "median ask $27.02 of 94 listings \u00d7 0.85",
+     "fees": 3.69,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 10.28,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$23; no price tag seen",
+     "max_buy": 5.14
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1307,
+     768,
+     1520,
+     997
+    ],
+    "item": {
+     "is_item": true,
+     "what": "EcoFlow product box",
+     "brand": "EcoFlow",
+     "model": null,
+     "key_text": [
+      "ECOFLOW"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": null,
+     "search_query": "EcoFlow product box packaging",
+     "confidence": 0.6,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "EcoFlow product box packaging",
+     "stats": {
+      "n": 0
+     },
+     "category": null
+    },
+    "deal": {
+     "verdict": "UNSURE",
+     "reason": "only 0 comparable listings",
+     "est_resale": null
+    }
+   }
+  ]
+ },
+ "phone_kayou_tcg.jpg": {
+  "timings_ms": {
+   "detect": 147049,
+   "identify": 37317,
+   "comps": 1035,
+   "comp_lookups": 13,
+   "total": 185405
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "top left",
+    "box": [
+     824,
+     339,
+     1252,
+     810
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game booster box",
+     "brand": "Bandai Namco",
+     "model": "Gundam Card Game - Stardust Trails",
+     "key_text": [
+      "Stardust Trails",
+      "GUNDAM CARD GAME",
+      "135+8"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 4.99,
+     "search_query": "Gundam Card Game Stardust Trails booster box",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "Gundam Card Game Stardust Trails booster box",
+     "stats": {
+      "n": 7,
+      "floor": 62.5,
+      "p25": 74.0,
+      "median": 99.99,
+      "p75": 140.0
+     },
+     "category": {
+      "id": "183456",
+      "name": "CCG Sealed Packs",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 84.99,
+     "basis": "median ask $99.99 of 7 listings \u00d7 0.85",
+     "fees": 12.56,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 63.43,
+     "buy_price": 4.99,
+     "profit": 58.44,
+     "roi": 11.71,
+     "max_buy": 31.71,
+     "verdict": "CHECK",
+     "reason": "~$85 on eBay vs $4.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3080,
+     999,
+     3996,
+     1224
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Winx Club boxed toy/collectible",
+     "brand": "Winx",
+     "model": null,
+     "key_text": [
+      "Winx",
+      "R"
+     ],
+     "condition": "unknown",
+     "price_tag_usd": null,
+     "search_query": "Winx Club boxed collectible toy",
+     "confidence": 0.55,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Winx Club boxed collectible toy",
+     "stats": {
+      "n": 33,
+      "floor": 39.99,
+      "p25": 99.0,
+      "median": 165.66,
+      "p75": 225.0
+     },
+     "category": {
+      "id": "262346",
+      "name": "Dolls & Doll Playsets",
+      "votes": 33
+     }
+    },
+    "deal": {
+     "est_resale": 140.81,
+     "basis": "median ask $165.66 of 33 listings \u00d7 0.85",
+     "fees": 20.55,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 111.26,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$141; no price tag seen",
+     "max_buy": 55.63
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     488,
+     1071,
+     860,
+     1473
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed collectible product",
+     "brand": null,
+     "model": null,
+     "key_text": [
+      "KAYO"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "KAYO sealed collectible box",
+     "confidence": 0.3,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "KAYO sealed collectible box",
+     "stats": {
+      "n": 27,
+      "floor": 22.5,
+      "p25": 51.29,
+      "median": 75.0,
+      "p75": 101.49
+     },
+     "category": {
+      "id": "183464",
+      "name": "CCG Playmats",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 63.75,
+     "basis": "median ask $75.00 of 27 listings \u00d7 0.85",
+     "fees": 9.52,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 45.23,
+     "buy_price": 9.99,
+     "profit": 35.24,
+     "roi": 3.53,
+     "max_buy": 22.61,
+     "verdict": "UNSURE",
+     "reason": "item identity unclear"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2608,
+     282,
+     2888,
+     825
+    ],
+    "item": {
+     "is_item": true,
+     "what": "sealed trading card pack",
+     "brand": "Kayou",
+     "model": "Naruto Shippuden Platinum Series 04",
+     "key_text": [
+      "NARUTO",
+      "SHIPPUDEN",
+      "04",
+      "SERIES"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Kayou Naruto Chapter Series Jin Cards",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Naruto",
+       "Chapter",
+       "Series",
+       "Jin",
+       "Cards",
+       "Booster"
+      ],
+      "support": 10,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Kayou Naruto Chapter Series Jin Cards",
+     "stats": {
+      "n": 16,
+      "floor": 22.99,
+      "p25": 47.24,
+      "median": 51.44,
+      "p75": 71.21
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 16
+     }
+    },
+    "deal": {
+     "est_resale": 43.72,
+     "basis": "median ask $51.44 of 16 listings \u00d7 0.85",
+     "fees": 6.66,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 28.06,
+     "buy_price": 9.99,
+     "profit": 18.07,
+     "roi": 1.81,
+     "max_buy": 14.03,
+     "verdict": "CHECK",
+     "reason": "~$44 on eBay vs $9.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     3144,
+     255,
+     3528,
+     783
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Winx Club trading card pack",
+     "brand": "Winx Club",
+     "model": "Platinum Series 01 Magic Edition",
+     "key_text": [
+      "Winx Club",
+      "Platinum",
+      "Series 01",
+      "Magic Edition"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 3.99,
+     "search_query": "Winx Club Kayou Fairy Diary Cards Edition",
+     "confidence": 0.92,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Kayou",
+       "Fairy",
+       "Diary",
+       "Cards",
+       "Edition",
+       "Packs"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Winx Club Kayou Fairy Diary Cards Edition",
+     "stats": {
+      "n": 8,
+      "floor": 10.0,
+      "p25": 16.74,
+      "median": 21.87,
+      "p75": 25.41
+     },
+     "category": {
+      "id": "180349",
+      "name": "Contemporary Manufacture",
+      "votes": 8
+     }
+    },
+    "deal": {
+     "est_resale": 18.59,
+     "basis": "median ask $21.87 of 8 listings \u00d7 0.85",
+     "fees": 3.06,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 15.53,
+     "buy_price": 3.99,
+     "profit": 11.54,
+     "roi": 2.89,
+     "max_buy": 7.76,
+     "verdict": "CHECK",
+     "reason": "~$19 on eBay vs $3.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     1660,
+     2208,
+     2032,
+     2649
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed mini card album collectible",
+     "brand": "Kayou",
+     "model": "KPop Demon",
+     "key_text": [
+      "Mini Card Album",
+      "HUNTR/X",
+      "01 SERIES",
+      "NETFLIX"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Kayou KPop Demon Hunters Collector Edition",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "KPop",
+       "Demon",
+       "Hunters",
+       "Collector",
+       "Edition"
+      ],
+      "support": 14,
+      "dropped": [
+       "album",
+       "huntr",
+       "pop",
+       "series"
+      ]
+     }
+    },
+    "comps": {
+     "query": "KAYOU KPop Demon Netflix Hunters Edition",
+     "stats": {
+      "n": 52,
+      "floor": 12.0,
+      "p25": 29.21,
+      "median": 38.6,
+      "p75": 55.5
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 32.81,
+     "basis": "median ask $38.60 of 52 listings \u00d7 0.85",
+     "fees": 5.1,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 18.71,
+     "buy_price": 9.99,
+     "profit": 8.72,
+     "roi": 0.87,
+     "max_buy": 9.36,
+     "verdict": "CHECK",
+     "reason": "~$33 on eBay vs $9.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     2232,
+     282,
+     2536,
+     825
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card pack",
+     "brand": "Kayou",
+     "model": "Demon Slayer",
+     "key_text": [
+      "Demon Slayer",
+      "Infinity Castle",
+      "01 Series",
+      "Platinum"
+     ],
+     "condition": "unknown",
+     "price_tag_usd": 3.99,
+     "search_query": "Kayou Demon Slayer Infinity Castle Series",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Demon",
+       "Slayer",
+       "Infinity",
+       "Castle",
+       "Series",
+       "English"
+      ],
+      "support": 15,
+      "dropped": [
+       "trading"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Kayou Demon Slayer Infinity Castle Daybreak",
+     "stats": {
+      "n": 7,
+      "floor": 27.99,
+      "p25": 29.49,
+      "median": 29.8,
+      "p75": 45.49
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 25.33,
+     "basis": "median ask $29.80 of 7 listings \u00d7 0.85",
+     "fees": 4.02,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 12.31,
+     "buy_price": 3.99,
+     "profit": 8.32,
+     "roi": 2.09,
+     "max_buy": 6.16,
+     "verdict": "CHECK",
+     "reason": "~$25 on eBay vs $3.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2968,
+     825,
+     3996,
+     1056
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Pok\u00e9mon TCG sealed box",
+     "brand": "Pok\u00e9mon",
+     "model": null,
+     "key_text": [
+      "Pok\u00e9mon"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Pok\u00e9mon TCG sealed box pink",
+     "confidence": 0.6,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Pok\u00e9mon TCG sealed box pink",
+     "stats": {
+      "n": 25,
+      "floor": 25.0,
+      "p25": 32.0,
+      "median": 35.0,
+      "p75": 67.5
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 25
+     }
+    },
+    "deal": {
+     "est_resale": 29.75,
+     "basis": "median ask $35.00 of 25 listings \u00d7 0.85",
+     "fees": 4.66,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 16.09,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$30; no price tag seen",
+     "max_buy": 8.04
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2888,
+     249,
+     3168,
+     771
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card booster pack",
+     "brand": "KAYOU",
+     "model": "My Little Pony Friendship Eternal Cards Platinum Series 04",
+     "key_text": [
+      "My Little Pony",
+      "Series 04",
+      "Platinum",
+      "KAYOU"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 3.99,
+     "search_query": "KAYOU Little Pony Friendship Eternal Moon",
+     "confidence": 0.92,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Little",
+       "Pony",
+       "Friendship",
+       "Eternal",
+       "Moon",
+       "Edition"
+      ],
+      "support": 13,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "KAYOU Little Pony Friendship Eternal Moon",
+     "stats": {
+      "n": 14,
+      "floor": 11.35,
+      "p25": 19.99,
+      "median": 27.49,
+      "p75": 39.99
+     },
+     "category": {
+      "id": "183053",
+      "name": "Sealed Trading Card Packs",
+      "votes": 14
+     }
+    },
+    "deal": {
+     "est_resale": 23.37,
+     "basis": "median ask $27.49 of 14 listings \u00d7 0.85",
+     "fees": 3.74,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 10.63,
+     "buy_price": 3.99,
+     "profit": 6.64,
+     "roi": 1.66,
+     "max_buy": 5.32,
+     "verdict": "PASS",
+     "reason": "~$7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom right",
+    "box": [
+     3132,
+     1764,
+     3968,
+     2313
+    ],
+    "item": {
+     "is_item": true,
+     "what": "plush card binder",
+     "brand": "KPop Demon Hunters",
+     "model": "KPop Demon Hunters #01",
+     "key_text": [
+      "KPOP",
+      "DEMON",
+      "HUNTERS",
+      "01"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 19.99,
+     "search_query": "KPop Demon Hunters plush card binder",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "KPop Demon Hunters plush card binder",
+     "stats": {
+      "n": 3,
+      "floor": 29.99,
+      "p25": 37.99,
+      "median": 45.99,
+      "p75": 48.73
+     },
+     "category": {
+      "id": "230",
+      "name": "Other Stuffed Animals",
+      "votes": 1
+     }
+    },
+    "deal": {
+     "est_resale": 39.09,
+     "basis": "median ask $45.99 of 3 listings \u00d7 0.85",
+     "fees": 5.99,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 24.1,
+     "buy_price": 19.99,
+     "profit": 4.11,
+     "roi": 0.21,
+     "max_buy": 12.05,
+     "verdict": "PASS",
+     "reason": "~$4 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     152,
+     1140,
+     632,
+     1593
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Kayou My Little Pony trading card box",
+     "brand": "Kayou",
+     "model": "My Little Pony",
+     "key_text": [
+      "Kayou",
+      "My",
+      "Little",
+      "Pony"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Kayou My Little Pony trading card box",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "Kayou My Little Pony trading card box",
+     "stats": {
+      "n": 60,
+      "floor": 14.15,
+      "p25": 24.95,
+      "median": 31.74,
+      "p75": 53.32
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 45
+     }
+    },
+    "deal": {
+     "est_resale": 26.98,
+     "basis": "median ask $31.74 of 60 listings \u00d7 0.85",
+     "fees": 4.26,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 13.72,
+     "buy_price": 9.99,
+     "profit": 3.73,
+     "roi": 0.37,
+     "max_buy": 6.86,
+     "verdict": "PASS",
+     "reason": "~$4 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3100,
+     1140,
+     3996,
+     1422
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Winx Club Collector Box (sealed)",
+     "brand": "Winx Club",
+     "model": "Collector Box (4 packs)",
+     "key_text": [
+      "Winx Club",
+      "COLLECTOR BOX",
+      "4 PACKS",
+      "8+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 19.99,
+     "search_query": "Winx Club Collector Box 4 Packs",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "Winx Club Collector Box 4 Packs",
+     "stats": {
+      "n": 14,
+      "floor": 18.88,
+      "p25": 24.5,
+      "median": 42.33,
+      "p75": 57.49
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 14
+     }
+    },
+    "deal": {
+     "est_resale": 35.98,
+     "basis": "median ask $42.33 of 14 listings \u00d7 0.85",
+     "fees": 5.55,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 21.43,
+     "buy_price": 19.99,
+     "profit": 1.44,
+     "roi": 0.07,
+     "max_buy": 10.71,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     2552,
+     894,
+     2852,
+     1446
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed trading card collectible box",
+     "brand": "KAYOU",
+     "model": "Winx Club",
+     "key_text": [
+      "KAYOU",
+      "8+",
+      "COLLEGE BOX",
+      "INCLUDES 5"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 19.99,
+     "search_query": "KAYOU Winx Club Fairy Edition Collector",
+     "confidence": 0.86,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Winx",
+       "Club",
+       "Fairy",
+       "Edition",
+       "Collector",
+       "Packs"
+      ],
+      "support": 11,
+      "dropped": [
+       "college"
+      ]
+     }
+    },
+    "comps": {
+     "query": "KAYOU Winx Club Fairy Edition Collector",
+     "stats": {
+      "n": 24,
+      "floor": 18.88,
+      "p25": 25.75,
+      "median": 40.59,
+      "p75": 45.0
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 24
+     }
+    },
+    "deal": {
+     "est_resale": 34.5,
+     "basis": "median ask $40.59 of 24 listings \u00d7 0.85",
+     "fees": 5.34,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 20.16,
+     "buy_price": 19.99,
+     "profit": 0.17,
+     "roi": 0.01,
+     "max_buy": 10.08,
+     "verdict": "PASS",
+     "reason": "~$0 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     768,
+     2244,
+     1244,
+     2616
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card box",
+     "brand": "KAYOU",
+     "model": "KPop Demon",
+     "key_text": [
+      "KPOP",
+      "DEMON",
+      "HUNTERS",
+      "CLASSIC"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 39.99,
+     "search_query": "KAYOU KPop Demon Netflix Hunters Edition",
+     "confidence": 0.92,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "KPop",
+       "Demon",
+       "Netflix",
+       "Hunters",
+       "Edition",
+       "Booster"
+      ],
+      "support": 12,
+      "dropped": [
+       "trading"
+      ]
+     }
+    },
+    "comps": {
+     "query": "KAYOU KPop Demon Netflix Hunters Edition",
+     "stats": {
+      "n": 52,
+      "floor": 12.0,
+      "p25": 29.21,
+      "median": 38.6,
+      "p75": 55.5
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 52
+     }
+    },
+    "deal": {
+     "est_resale": 32.81,
+     "basis": "median ask $38.60 of 52 listings \u00d7 0.85",
+     "fees": 5.1,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 18.71,
+     "buy_price": 39.99,
+     "profit": -21.28,
+     "roi": -0.53,
+     "max_buy": 9.36,
+     "verdict": "PASS",
+     "reason": "~$-21 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     248,
+     1821,
+     824,
+     2259
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card box",
+     "brand": "Kayou",
+     "model": "Demon Slayer",
+     "key_text": [
+      "DEMON SLAYER",
+      "GOLD",
+      "01",
+      "Collectible Cards"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 47.99,
+     "search_query": "Kayou Demon Slayer Infinity Castle Daybreak",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Demon",
+       "Slayer",
+       "Infinity",
+       "Castle",
+       "Daybreak",
+       "Breath"
+      ],
+      "support": 8,
+      "dropped": [
+       "gold"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Kayou Demon Slayer Infinity Castle Daybreak",
+     "stats": {
+      "n": 7,
+      "floor": 27.99,
+      "p25": 29.49,
+      "median": 29.8,
+      "p75": 45.49
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 25.33,
+     "basis": "median ask $29.80 of 7 listings \u00d7 0.85",
+     "fees": 4.02,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 12.31,
+     "buy_price": 47.99,
+     "profit": -35.68,
+     "roi": -0.74,
+     "max_buy": 6.16,
+     "verdict": "PASS",
+     "reason": "~$-36 profit after fees and shipping"
+    }
+   }
+  ]
+ },
+ "phone_mtg_commander.jpg": {
+  "timings_ms": {
+   "detect": 59919,
+   "identify": 69679,
+   "comps": 1371,
+   "comp_lookups": 21,
+   "total": 130980
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "top left",
+    "box": [
+     688,
+     633,
+     1168,
+     1221
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Commander Deck box",
+     "brand": "Magic: The Gathering / Wizards of the Coast",
+     "model": "Lorwyn Eclipsed Commander Deck",
+     "key_text": [
+      "Lorwyn Eclipsed",
+      "Commander Deck",
+      "Dance of the Elements",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 49.99,
+     "search_query": "Magic: The Gathering / Wizards of the Coast Commander Decks",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Commander",
+       "Decks"
+      ],
+      "support": 9,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering / Wizards of the Coast Commander Decks",
+     "stats": {
+      "n": 41,
+      "floor": 45.0,
+      "p25": 70.0,
+      "median": 134.95,
+      "p75": 224.99
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 41
+     }
+    },
+    "deal": {
+     "est_resale": 114.71,
+     "basis": "median ask $134.95 of 41 listings \u00d7 0.85",
+     "fees": 16.82,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 88.89,
+     "buy_price": 49.99,
+     "profit": 38.9,
+     "roi": 0.78,
+     "max_buy": 44.45,
+     "verdict": "CHECK",
+     "reason": "~$115 on eBay vs $49.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     740,
+     1533,
+     1260,
+     1935
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Final Fantasy Commander Deck (Limit Break / Cloud)",
+     "brand": "Magic: The Gathering",
+     "model": "Final Fantasy Limit Break Commander Deck",
+     "key_text": [
+      "LIMIT BREAK",
+      "FINAL FANTASY",
+      "COMMANDER DECK",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.0,
+     "search_query": "Magic The Gathering Final Fantasy Limit Break Commander Deck",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "Magic The Gathering Final Fantasy Limit Break Commander Deck",
+     "stats": {
+      "n": 48,
+      "floor": 50.0,
+      "p25": 69.99,
+      "median": 99.99,
+      "p75": 149.99
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 48
+     }
+    },
+    "deal": {
+     "est_resale": 84.99,
+     "basis": "median ask $99.99 of 48 listings \u00d7 0.85",
+     "fees": 12.56,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 63.43,
+     "buy_price": 29.0,
+     "profit": 34.43,
+     "roi": 1.19,
+     "max_buy": 31.71,
+     "verdict": "CHECK",
+     "reason": "~$85 on eBay vs $29.00 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     1848,
+     2514,
+     2288,
+     2925
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game booster box",
+     "brand": "Magic the Gathering",
+     "model": "Marvel Super",
+     "key_text": [
+      "MAGIC",
+      "SUPER",
+      "HEROES",
+      "MARVEL"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Magic the Gathering Marvel Super Heroes",
+     "confidence": 0.92,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Marvel",
+       "Super",
+       "Heroes"
+      ],
+      "support": 13,
+      "dropped": [
+       "booster"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Magic the Gathering Marvel Super Heroes",
+     "stats": {
+      "n": 17,
+      "floor": 24.88,
+      "p25": 42.99,
+      "median": 82.0,
+      "p75": 107.88
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 17
+     }
+    },
+    "deal": {
+     "est_resale": 69.7,
+     "basis": "median ask $82.00 of 17 listings \u00d7 0.85",
+     "fees": 10.37,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 50.33,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$70; no price tag seen",
+     "max_buy": 25.16
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     340,
+     0,
+     840,
+     396
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Star Trek trading card game booster box",
+     "brand": "Magic: The Gathering (Wizards of the Coast)",
+     "model": "Star Trek",
+     "key_text": [
+      "STAR TREK",
+      "1 BOOSTER",
+      "15 CARDS",
+      "RARES & FOILS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Magic: The Gathering (Wizards of the Coast) Star Trek Collector Booster",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Star",
+       "Trek",
+       "Collector",
+       "Booster"
+      ],
+      "support": 12,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering (Wizards of the Coast) Star Trek Collector Booster",
+     "stats": {
+      "n": 7,
+      "floor": 43.0,
+      "p25": 55.0,
+      "median": 60.0,
+      "p75": 63.88
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 51.0,
+     "basis": "median ask $60.00 of 7 listings \u00d7 0.85",
+     "fees": 7.7,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 34.3,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$51; no price tag seen",
+     "max_buy": 17.15
+    }
+   },
+   {
+    "where": "bottom right",
+    "box": [
+     2928,
+     2430,
+     3288,
+     2934
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game starter collection box",
+     "brand": "Magic: The Gathering",
+     "model": "Foundations Starter Collection",
+     "key_text": [
+      "Foundations",
+      "Starter",
+      "Collection"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Magic: The Gathering Foundations Starter Collection",
+     "confidence": 0.97,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Foundations",
+       "Starter",
+       "Collection"
+      ],
+      "support": 11,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Foundations Starter Collection",
+     "stats": {
+      "n": 11,
+      "floor": 20.95,
+      "p25": 48.75,
+      "median": 59.99,
+      "p75": 65.47
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 11
+     }
+    },
+    "deal": {
+     "est_resale": 50.99,
+     "basis": "median ask $59.99 of 11 listings \u00d7 0.85",
+     "fees": 7.7,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 34.29,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$51; no price tag seen",
+     "max_buy": 17.14
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     2408,
+     2523,
+     2928,
+     2934
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game bundle box",
+     "brand": "Magic: The Gathering",
+     "model": "Reality Fracture Bundle",
+     "key_text": [
+      "REALITY",
+      "FRACTURE",
+      "BUNDLE",
+      "MAGIC"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Magic: The Gathering Reality Fracture",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Reality",
+       "Fracture"
+      ],
+      "support": 13,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Reality Fracture",
+     "stats": {
+      "n": 44,
+      "floor": 29.99,
+      "p25": 43.87,
+      "median": 54.95,
+      "p75": 79.93
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 44
+     }
+    },
+    "deal": {
+     "est_resale": 46.71,
+     "basis": "median ask $54.95 of 44 listings \u00d7 0.85",
+     "fees": 7.08,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 30.63,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$47; no price tag seen",
+     "max_buy": 15.31
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3448,
+     1746,
+     3888,
+     2208
+    ],
+    "item": {
+     "is_item": true,
+     "what": "sealed basketball trading card box",
+     "brand": "Topps",
+     "model": "2026-27 Basketball Flagship Collection",
+     "key_text": [
+      "2026-27",
+      "TOPPS",
+      "BASKETBALL",
+      "FLAGSHIP"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.0,
+     "search_query": "Topps Flagship Basketball NBA sealed 2026-27",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Flagship",
+       "Basketball",
+       "NBA",
+       "sealed"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Topps Flagship Basketball NBA sealed 2026-27",
+     "stats": {
+      "n": 64,
+      "floor": 24.0,
+      "p25": 42.48,
+      "median": 70.0,
+      "p75": 106.24
+     },
+     "category": {
+      "id": "261332",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 64
+     }
+    },
+    "deal": {
+     "est_resale": 59.5,
+     "basis": "median ask $70.00 of 64 listings \u00d7 0.85",
+     "fees": 8.91,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 41.59,
+     "buy_price": 29.0,
+     "profit": 12.59,
+     "roi": 0.43,
+     "max_buy": 20.8,
+     "verdict": "CHECK",
+     "reason": "~$60 on eBay vs $29.00 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2540,
+     477,
+     3820,
+     783
+    ],
+    "item": {
+     "is_item": true,
+     "what": "sealed product box",
+     "brand": "Ultra Pro",
+     "model": null,
+     "key_text": [
+      "Ultra PRO"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Ultra Pro sealed box",
+     "confidence": 0.5,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Ultra Pro sealed box",
+     "stats": {
+      "n": 50,
+      "floor": 11.0,
+      "p25": 23.13,
+      "median": 35.0,
+      "p75": 46.06
+     },
+     "category": {
+      "id": "183462",
+      "name": "CCG Deck Boxes, Storage Cases & Dividers",
+      "votes": 19
+     }
+    },
+    "deal": {
+     "est_resale": 29.75,
+     "basis": "median ask $35.00 of 50 listings \u00d7 0.85",
+     "fees": 4.66,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 16.09,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$30; no price tag seen",
+     "max_buy": 8.04
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     120,
+     1302,
+     800,
+     1641
+    ],
+    "item": {
+     "is_item": true,
+     "what": "KPop Demon Hunters box",
+     "brand": "KPop Demon Hunters",
+     "model": null,
+     "key_text": [
+      "KPOP",
+      "DEMON",
+      "HUNTERS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "KPop Demon Hunters box",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "KPop Demon Hunters box",
+     "stats": {
+      "n": 56,
+      "floor": 14.98,
+      "p25": 25.81,
+      "median": 34.39,
+      "p75": 39.99
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 26
+     }
+    },
+    "deal": {
+     "est_resale": 29.23,
+     "basis": "median ask $34.39 of 56 listings \u00d7 0.85",
+     "fees": 4.58,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 15.65,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$29; no price tag seen",
+     "max_buy": 7.83
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2480,
+     684,
+     3768,
+     897
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Ultra Pro Marvel card storage box",
+     "brand": "Ultra PRO",
+     "model": null,
+     "key_text": [
+      "Ultra",
+      "PRO",
+      "Marvel"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Ultra Pro Marvel card storage box",
+     "confidence": 0.6,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Ultra Pro Marvel card storage box",
+     "stats": {
+      "n": 3,
+      "floor": 15.81,
+      "p25": 18.88,
+      "median": 21.95,
+      "p75": 520.98
+     },
+     "category": {
+      "id": "183440",
+      "name": "Card Storage Boxes & Dividers",
+      "votes": 1
+     }
+    },
+    "deal": {
+     "est_resale": 18.66,
+     "basis": "median ask $21.95 of 3 listings \u00d7 0.85",
+     "fees": 3.07,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 15.59,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$19; no price tag seen",
+     "max_buy": 7.79
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     768,
+     0,
+     1220,
+     411
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Jumpstart Marvel Super Heroes box",
+     "brand": "Wizards of the Coast",
+     "model": "Jumpstart Marvel Super Heroes",
+     "key_text": [
+      "Jumpstart",
+      "Marvel",
+      "Super Heroes",
+      "Magic"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Magic the Gathering Jumpstart Marvel Super Heroes",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Magic the Gathering Jumpstart Marvel Super Heroes",
+     "stats": {
+      "n": 22,
+      "floor": 9.0,
+      "p25": 15.24,
+      "median": 21.48,
+      "p75": 30.91
+     },
+     "category": {
+      "id": "183456",
+      "name": "CCG Sealed Packs",
+      "votes": 22
+     }
+    },
+    "deal": {
+     "est_resale": 18.26,
+     "basis": "median ask $21.48 of 22 listings \u00d7 0.85",
+     "fees": 3.01,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 15.25,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$18; no price tag seen",
+     "max_buy": 7.62
+    }
+   },
+   {
+    "where": "bottom center",
+    "box": [
+     2408,
+     2175,
+     2928,
+     2529
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering trading card game bundle box",
+     "brand": "Magic: The Gathering",
+     "model": "Reality Fracture Bundle",
+     "key_text": [
+      "Reality",
+      "Fracture",
+      "Bundle",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 24.0,
+     "search_query": "Magic: The Gathering Reality Fracture",
+     "confidence": 0.82,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Reality",
+       "Fracture"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Reality Fracture",
+     "stats": {
+      "n": 44,
+      "floor": 29.99,
+      "p25": 43.87,
+      "median": 54.95,
+      "p75": 79.93
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 44
+     }
+    },
+    "deal": {
+     "est_resale": 46.71,
+     "basis": "median ask $54.95 of 44 listings \u00d7 0.85",
+     "fees": 7.08,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 30.63,
+     "buy_price": 24.0,
+     "profit": 6.63,
+     "roi": 0.28,
+     "max_buy": 15.31,
+     "verdict": "PASS",
+     "reason": "~$7 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     824,
+     2307,
+     1448,
+     2778
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering x Star Trek trading card bundle box",
+     "brand": "Magic: The Gathering",
+     "model": "Star Trek Bundle",
+     "key_text": [
+      "STAR TREK",
+      "BUNDLE",
+      "MAGIC",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.0,
+     "search_query": "Magic: The Gathering Star Trek",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Star",
+       "Trek"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Star Trek",
+     "stats": {
+      "n": 40,
+      "floor": 29.99,
+      "p25": 40.0,
+      "median": 54.35,
+      "p75": 78.75
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 40
+     }
+    },
+    "deal": {
+     "est_resale": 46.2,
+     "basis": "median ask $54.35 of 40 listings \u00d7 0.85",
+     "fees": 7.01,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 30.19,
+     "buy_price": 29.0,
+     "profit": 1.19,
+     "roi": 0.04,
+     "max_buy": 15.1,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     984,
+     2193,
+     1528,
+     2565
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Star Trek bundle box",
+     "brand": "Magic: The Gathering",
+     "model": "Star Trek Bundle",
+     "key_text": [
+      "STAR",
+      "TREK",
+      "BUNDLE",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.0,
+     "search_query": "Magic: The Gathering Star Trek",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Star",
+       "Trek"
+      ],
+      "support": 13,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Star Trek",
+     "stats": {
+      "n": 40,
+      "floor": 29.99,
+      "p25": 40.0,
+      "median": 54.35,
+      "p75": 78.75
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 40
+     }
+    },
+    "deal": {
+     "est_resale": 46.2,
+     "basis": "median ask $54.35 of 40 listings \u00d7 0.85",
+     "fees": 7.01,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 30.19,
+     "buy_price": 29.0,
+     "profit": 1.19,
+     "roi": 0.04,
+     "max_buy": 15.1,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     528,
+     2199,
+     888,
+     2925
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed collectible scene box",
+     "brand": "MMC",
+     "model": "Scene Box - Enterprise-D",
+     "key_text": [
+      "SCENE BOX",
+      "ENTERPRISE-D",
+      "MMC"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 47.0,
+     "search_query": "MMC Scene Box Enterprise-D",
+     "confidence": 0.6,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "MMC Scene Box Enterprise-D",
+     "stats": {
+      "n": 0
+     },
+     "category": null
+    },
+    "deal": {
+     "verdict": "UNSURE",
+     "reason": "only 0 comparable listings",
+     "est_resale": null
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     1152,
+     1623,
+     1644,
+     2034
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Final Fantasy Commander Deck",
+     "brand": "Magic The Gathering / Final Fantasy",
+     "model": "Final Fantasy VI Revival Trance Commander Deck",
+     "key_text": [
+      "Final Fantasy",
+      "Commander Deck",
+      "Revival Trance"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 34.0,
+     "search_query": "Magic The Gathering / Final Fantasy Commander Revival Deck Trance",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Commander",
+       "Revival",
+       "Deck",
+       "Trance"
+      ],
+      "support": 10,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic The Gathering / Final Fantasy Commander Revival Deck Trance",
+     "stats": {
+      "n": 53,
+      "floor": 27.99,
+      "p25": 40.0,
+      "median": 56.39,
+      "p75": 89.99
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 53
+     }
+    },
+    "deal": {
+     "est_resale": 47.93,
+     "basis": "median ask $56.39 of 53 listings \u00d7 0.85",
+     "fees": 7.26,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 31.67,
+     "buy_price": 34.0,
+     "profit": -2.33,
+     "roi": -0.07,
+     "max_buy": 15.84,
+     "verdict": "PASS",
+     "reason": "~$-2 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     352,
+     1614,
+     824,
+     2118
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Commander deck box",
+     "brand": "Magic: The Gathering",
+     "model": "Counter Intelligence Commander Deck (Edge of Eternities)",
+     "key_text": [
+      "Counter Intelligence",
+      "Edge of Eternities",
+      "Commander Deck"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 47.0,
+     "search_query": "Magic: The Gathering Edge Eternities Commander Deck",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Edge",
+       "Eternities",
+       "Commander",
+       "Deck"
+      ],
+      "support": 8,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Edge Eternities Commander Deck",
+     "stats": {
+      "n": 29,
+      "floor": 39.99,
+      "p25": 53.15,
+      "median": 59.99,
+      "p75": 94.99
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 29
+     }
+    },
+    "deal": {
+     "est_resale": 50.99,
+     "basis": "median ask $59.99 of 29 listings \u00d7 0.85",
+     "fees": 7.7,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 34.29,
+     "buy_price": 47.0,
+     "profit": -12.71,
+     "roi": -0.27,
+     "max_buy": 17.14,
+     "verdict": "PASS",
+     "reason": "~$-13 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     2080,
+     585,
+     2432,
+     1170
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Marvel Super Heroes Fantastic Four Commander Deck box",
+     "brand": "Magic: The Gathering / Marvel",
+     "model": "Fantastic Four Commander Deck",
+     "key_text": [
+      "Fantastic Four",
+      "Commander Deck",
+      "Super Heroes",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 39.99,
+     "search_query": "Magic: The Gathering / Marvel Super Fantastic Heroes Four Commander",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Super",
+       "Fantastic",
+       "Heroes",
+       "Four",
+       "Commander",
+       "Deck"
+      ],
+      "support": 10,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering / Marvel Super Fantastic Heroes Four Commander",
+     "stats": {
+      "n": 62,
+      "floor": 30.0,
+      "p25": 43.49,
+      "median": 49.25,
+      "p75": 69.25
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 62
+     }
+    },
+    "deal": {
+     "est_resale": 41.86,
+     "basis": "median ask $49.25 of 62 listings \u00d7 0.85",
+     "fees": 6.39,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 26.47,
+     "buy_price": 39.99,
+     "profit": -13.52,
+     "roi": -0.34,
+     "max_buy": 13.23,
+     "verdict": "PASS",
+     "reason": "~$-14 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     0,
+     1935,
+     488,
+     2316
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed Dragon Ball figure",
+     "brand": "Bandai Namco",
+     "model": "Goku (Super Saiyan God)",
+     "key_text": [
+      "Bandai",
+      "Goku",
+      "39.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.0,
+     "search_query": "Bandai Dragon Ball Super Goku Super Saiyan God figure",
+     "confidence": 0.85,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "Bandai Dragon Ball Super Goku Super Saiyan God figure",
+     "stats": {
+      "n": 32,
+      "floor": 12.0,
+      "p25": 24.55,
+      "median": 29.99,
+      "p75": 45.5
+     },
+     "category": {
+      "id": "261068",
+      "name": "Action Figures",
+      "votes": 32
+     }
+    },
+    "deal": {
+     "est_resale": 25.49,
+     "basis": "median ask $29.99 of 32 listings \u00d7 0.85",
+     "fees": 4.05,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 12.44,
+     "buy_price": 29.0,
+     "profit": -16.56,
+     "roi": -0.57,
+     "max_buy": 6.22,
+     "verdict": "PASS",
+     "reason": "~$-17 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1752,
+     600,
+     2084,
+     1179
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Marvel Super Heroes 'Wakanda Forever' Commander Deck",
+     "brand": "Magic the Gathering / Marvel",
+     "model": "Wakanda Forever Commander Deck",
+     "key_text": [
+      "WAKANDA",
+      "FOREVER",
+      "COMMANDER",
+      "DECK"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 44.99,
+     "search_query": "Magic the Gathering / Marvel Super Heroes Wakanda Forever Commander",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Super",
+       "Heroes",
+       "Wakanda",
+       "Forever",
+       "Commander",
+       "Deck"
+      ],
+      "support": 10,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic the Gathering / Marvel Super Heroes Wakanda Forever Commander",
+     "stats": {
+      "n": 56,
+      "floor": 34.0,
+      "p25": 43.38,
+      "median": 50.0,
+      "p75": 77.06
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 56
+     }
+    },
+    "deal": {
+     "est_resale": 42.5,
+     "basis": "median ask $50.00 of 56 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.02,
+     "buy_price": 44.99,
+     "profit": -17.97,
+     "roi": -0.4,
+     "max_buy": 13.51,
+     "verdict": "PASS",
+     "reason": "~$-18 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1380,
+     618,
+     1768,
+     1188
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic The Gathering Marvel Super Heroes Avengers Assemble Commander Deck box",
+     "brand": "Magic The Gathering / Marvel",
+     "model": "Avengers Assemble Commander Deck",
+     "key_text": [
+      "Avengers",
+      "Assemble",
+      "Commander",
+      "Deck"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 44.99,
+     "search_query": "Magic The Gathering / Marvel Super Heroes commander deck",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Super",
+       "Heroes",
+       "commander",
+       "deck"
+      ],
+      "support": 10,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic The Gathering / Marvel Super Heroes commander deck",
+     "stats": {
+      "n": 46,
+      "floor": 30.0,
+      "p25": 41.25,
+      "median": 49.99,
+      "p75": 74.24
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 46
+     }
+    },
+    "deal": {
+     "est_resale": 42.49,
+     "basis": "median ask $49.99 of 46 listings \u00d7 0.85",
+     "fees": 6.48,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.01,
+     "buy_price": 44.99,
+     "profit": -17.98,
+     "roi": -0.4,
+     "max_buy": 13.51,
+     "verdict": "PASS",
+     "reason": "~$-18 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2488,
+     831,
+     3728,
+     1029
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed action figure",
+     "brand": "McFarlane",
+     "model": null,
+     "key_text": [
+      "McFarlane"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 39.99,
+     "search_query": "McFarlane Toys sealed action figure box",
+     "confidence": 0.5,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "McFarlane Toys sealed action figure box",
+     "stats": {
+      "n": 49,
+      "floor": 14.95,
+      "p25": 23.5,
+      "median": 34.0,
+      "p75": 59.98
+     },
+     "category": {
+      "id": "261068",
+      "name": "Action Figures",
+      "votes": 49
+     }
+    },
+    "deal": {
+     "est_resale": 28.9,
+     "basis": "median ask $34.00 of 49 listings \u00d7 0.85",
+     "fees": 4.54,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 15.36,
+     "buy_price": 39.99,
+     "profit": -24.63,
+     "roi": -0.62,
+     "max_buy": 7.68,
+     "verdict": "PASS",
+     "reason": "~$-25 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     1048,
+     627,
+     1448,
+     1203
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering trading card game commander deck",
+     "brand": "Magic: The Gathering / Star Trek",
+     "model": "We Are The Borg Commander Deck",
+     "key_text": [
+      "WE ARE THE BORG",
+      "STAR TREK",
+      "COMMANDER DECK",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 74.99,
+     "search_query": "Magic: The Gathering / Star Trek Commander Are Deck Borg",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Commander",
+       "Are",
+       "Deck",
+       "Borg"
+      ],
+      "support": 10,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering / Star Trek Commander Are Deck Borg",
+     "stats": {
+      "n": 33,
+      "floor": 42.0,
+      "p25": 69.99,
+      "median": 75.0,
+      "p75": 139.98
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 33
+     }
+    },
+    "deal": {
+     "est_resale": 63.75,
+     "basis": "median ask $75.00 of 33 listings \u00d7 0.85",
+     "fees": 9.52,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 45.23,
+     "buy_price": 74.99,
+     "profit": -29.76,
+     "roi": -0.4,
+     "max_buy": 22.61,
+     "verdict": "PASS",
+     "reason": "~$-30 profit after fees and shipping"
+    }
+   }
+  ]
+ },
+ "phone_tcg_endcap.jpg": {
+  "timings_ms": {
+   "detect": 50065,
+   "identify": 20652,
+   "comps": 717,
+   "comp_lookups": 10,
+   "total": 71439
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "middle left",
+    "box": [
+     740,
+     1350,
+     1260,
+     1782
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed collectible card/game set",
+     "brand": "Invincible",
+     "model": "Keepsake Season",
+     "key_text": [
+      "INVINCIBLE",
+      "KEEPSAKE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 59.99,
+     "search_query": "Invincible Keepsake Season CASE",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Keepsake",
+       "Season",
+       "CASE"
+      ],
+      "support": 7,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Invincible Keepsake Season CASE",
+     "stats": {
+      "n": 12,
+      "floor": 124.99,
+      "p25": 243.74,
+      "median": 401.38,
+      "p75": 556.71
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 12
+     }
+    },
+    "deal": {
+     "est_resale": 341.17,
+     "basis": "median ask $401.38 of 12 listings \u00d7 0.85",
+     "fees": 49.22,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 282.95,
+     "buy_price": 59.99,
+     "profit": 222.96,
+     "roi": 3.72,
+     "max_buy": 141.47,
+     "verdict": "CHECK",
+     "reason": "~$341 on eBay vs $59.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3048,
+     1350,
+     3488,
+     1800
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Yu-Gi-Oh! trading card booster box",
+     "brand": "Magnificent",
+     "model": "Yu-Gi-Oh Maestros",
+     "key_text": [
+      "MAGNIFICENT",
+      "MAESTROS",
+      "KONAMI",
+      "Yu-Gi-Oh!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 34.99,
+     "search_query": "Magnificent Yu-Gi-Oh Maestros Display Sealed",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "brand_read": "Konami / Yu-Gi-Oh!",
+     "consensus": {
+      "words": [
+       "Yu-Gi-Oh",
+       "Maestros",
+       "Display",
+       "Sealed"
+      ],
+      "support": 13,
+      "dropped": [
+       "booster"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Magnificent Yu-Gi-Oh Maestros Display Sealed",
+     "stats": {
+      "n": 28,
+      "floor": 174.99,
+      "p25": 191.05,
+      "median": 232.49,
+      "p75": 287.18
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 28
+     }
+    },
+    "deal": {
+     "est_resale": 197.62,
+     "basis": "median ask $232.49 of 28 listings \u00d7 0.85",
+     "fees": 28.68,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 159.94,
+     "buy_price": 34.99,
+     "profit": 124.95,
+     "roi": 3.57,
+     "max_buy": 79.97,
+     "verdict": "CHECK",
+     "reason": "~$198 on eBay vs $34.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3528,
+     786,
+     3996,
+     1287
+    ],
+    "item": {
+     "is_item": true,
+     "what": "racing wheel and pedals set",
+     "brand": "Logitech G923 (PlayStation)",
+     "model": "Racing Wheel",
+     "key_text": [
+      "G923",
+      "RACING",
+      "WHEELS",
+      "PEDALS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Logitech G923 (PlayStation) Racing Wheel Pedals Black",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Racing",
+       "Wheel",
+       "Pedals",
+       "Black"
+      ],
+      "support": 15,
+      "dropped": [
+       "wheels"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Logitech G923 (PlayStation) Racing Wheel Pedals Black",
+     "stats": {
+      "n": 84,
+      "floor": 89.1,
+      "p25": 179.99,
+      "median": 246.06,
+      "p75": 284.96
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 84
+     }
+    },
+    "deal": {
+     "est_resale": 209.15,
+     "basis": "median ask $246.06 of 84 listings \u00d7 0.85",
+     "fees": 30.33,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 169.82,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$209; no price tag seen",
+     "max_buy": 84.91
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     3612,
+     432,
+     3996,
+     897
+    ],
+    "item": {
+     "is_item": true,
+     "what": "racing wheel and pedals bundle",
+     "brand": "Logitech G",
+     "model": "G923",
+     "key_text": [
+      "G923",
+      "RACING",
+      "WHEEL"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Logitech G G29 Racing Wheel Pedals G923",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "G29",
+       "Racing",
+       "Wheel",
+       "Pedals"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Logitech G G29 Racing Wheel Pedals G923",
+     "stats": {
+      "n": 88,
+      "floor": 60.99,
+      "p25": 149.98,
+      "median": 200.0,
+      "p75": 262.49
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 88
+     }
+    },
+    "deal": {
+     "est_resale": 170.0,
+     "basis": "median ask $200.00 of 88 listings \u00d7 0.85",
+     "fees": 24.73,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 136.27,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$170; no price tag seen",
+     "max_buy": 68.14
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     1048,
+     366,
+     1380,
+     816
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Star Wars: Unlimited trading card booster pack",
+     "brand": "Star",
+     "model": "Star Wars Unlimited: Homeworlds",
+     "key_text": [
+      "HOMEWORLDS",
+      "16-CARD",
+      "BOOSTER",
+      "PACK"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 4.99,
+     "search_query": "Star Wars Homeworlds Unlimited Booster",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "brand_read": "Fantasy Flight / Star Wars",
+     "consensus": {
+      "words": [
+       "Wars",
+       "Homeworlds",
+       "Unlimited",
+       "Booster"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Star Wars Homeworlds Unlimited Booster",
+     "stats": {
+      "n": 41,
+      "floor": 30.99,
+      "p25": 69.99,
+      "median": 79.99,
+      "p75": 169.99
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 41
+     }
+    },
+    "deal": {
+     "est_resale": 67.99,
+     "basis": "median ask $79.99 of 41 listings \u00d7 0.85",
+     "fees": 10.13,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 48.86,
+     "buy_price": 4.99,
+     "profit": 43.87,
+     "roi": 8.79,
+     "max_buy": 24.43,
+     "verdict": "CHECK",
+     "reason": "~$68 on eBay vs $4.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1968,
+     330,
+     2332,
+     801
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card box",
+     "brand": "Invincible",
+     "model": "2026 Invincible Keepsake Premiere Edition Season 2",
+     "key_text": [
+      "INVINCIBLE",
+      "SEASON 2",
+      "6 CARDS",
+      "PER PACK"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 5.99,
+     "search_query": "Invincible Keepsake Season Premiere 2026",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Keepsake",
+       "Season",
+       "Premiere"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Invincible Keepsake Season Premiere 2026",
+     "stats": {
+      "n": 47,
+      "floor": 15.0,
+      "p25": 30.46,
+      "median": 45.0,
+      "p75": 59.92
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 47
+     }
+    },
+    "deal": {
+     "est_resale": 38.25,
+     "basis": "median ask $45.00 of 47 listings \u00d7 0.85",
+     "fees": 5.87,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 23.38,
+     "buy_price": 5.99,
+     "profit": 17.39,
+     "roi": 2.9,
+     "max_buy": 11.69,
+     "verdict": "CHECK",
+     "reason": "~$38 on eBay vs $5.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     684,
+     951,
+     1252,
+     1239
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card box",
+     "brand": "Keepsake",
+     "model": "2026 Invincible Keepsake Premiere Edition Season 2",
+     "key_text": [
+      "INVINCIBLE",
+      "SEASON 2",
+      "KEEPSAKE",
+      "12 PACKS"
+     ],
+     "condition": "unknown",
+     "price_tag_usd": null,
+     "search_query": "Keepsake Invincible Season Premiere Hobby 2026",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Invincible",
+       "Season",
+       "Premiere",
+       "Hobby"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Keepsake Invincible Season Premiere Hobby 2026",
+     "stats": {
+      "n": 31,
+      "floor": 27.99,
+      "p25": 44.98,
+      "median": 59.0,
+      "p75": 68.97
+     },
+     "category": {
+      "id": "261035",
+      "name": "Sealed Trading Card Boxes",
+      "votes": 31
+     }
+    },
+    "deal": {
+     "est_resale": 50.15,
+     "basis": "median ask $59.00 of 31 listings \u00d7 0.85",
+     "fees": 7.58,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 33.57,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$50; no price tag seen",
+     "max_buy": 16.79
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     688,
+     2490,
+     1048,
+     2925
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game gift box",
+     "brand": "Star",
+     "model": "Wars Unlimited",
+     "key_text": [
+      "Star Wars",
+      "Unlimited",
+      "Gift Box"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Star Wars Unlimited Sealed",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "brand_read": "Topps",
+     "consensus": {
+      "words": [
+       "Wars",
+       "Unlimited",
+       "Sealed"
+      ],
+      "support": 14,
+      "dropped": [
+       "card",
+       "topps",
+       "trading"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Star Wars Unlimited Sealed",
+     "stats": {
+      "n": 46,
+      "floor": 16.5,
+      "p25": 39.89,
+      "median": 48.72,
+      "p75": 64.73
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 46
+     }
+    },
+    "deal": {
+     "est_resale": 41.41,
+     "basis": "median ask $48.72 of 46 listings \u00d7 0.85",
+     "fees": 6.33,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 26.08,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$41; no price tag seen",
+     "max_buy": 13.04
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     2368,
+     321,
+     2728,
+     846
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game booster box",
+     "brand": "Invincible Overpower",
+     "model": "Invincible Overpower Card Game",
+     "key_text": [
+      "Invincible",
+      "Overpower",
+      "Card Game",
+      "$5.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Invincible Overpower Card Game trading cards",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Invincible Overpower Card Game trading cards",
+     "stats": {
+      "n": 9,
+      "floor": 10.99,
+      "p25": 20.0,
+      "median": 23.0,
+      "p75": 25.0
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 9
+     }
+    },
+    "deal": {
+     "est_resale": 19.55,
+     "basis": "median ask $23.00 of 9 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.35,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$20; no price tag seen",
+     "max_buy": 8.18
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     504,
+     372,
+     1048,
+     792
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Disney Lorcana trading card game 2-player starter set box",
+     "brand": "Disney Lorcana",
+     "model": "Technically Terrific \u2014 Madcap Whimsy 2-Player Starter Set",
+     "key_text": [
+      "Technically Terrific",
+      "Madcap Whimsy",
+      "2-Player Starter Set",
+      "Madam Mim"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.99,
+     "search_query": "Disney Lorcana Player Starter Technically Terrific Madcap",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Player",
+       "Starter",
+       "Technically",
+       "Terrific",
+       "Madcap",
+       "Whimsy"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Disney Lorcana Player Starter Technically Terrific Madcap",
+     "stats": {
+      "n": 18,
+      "floor": 24.89,
+      "p25": 29.99,
+      "median": 39.99,
+      "p75": 50.0
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 18
+     }
+    },
+    "deal": {
+     "est_resale": 33.99,
+     "basis": "median ask $39.99 of 18 listings \u00d7 0.85",
+     "fees": 5.26,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 19.73,
+     "buy_price": 29.99,
+     "profit": -10.26,
+     "roi": -0.34,
+     "max_buy": 9.87,
+     "verdict": "PASS",
+     "reason": "~$-10 profit after fees and shipping"
+    }
+   }
+  ]
+ },
+ "phone_switch_mtg.jpg": {
+  "timings_ms": {
+   "detect": 45340,
+   "identify": 73677,
+   "comps": 1057,
+   "comp_lookups": 15,
+   "total": 120082
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "middle left",
+    "box": [
+     0,
+     1467,
+     740,
+     2265
+    ],
+    "item": {
+     "is_item": true,
+     "what": "racing wheel and pedals set",
+     "brand": "Logitech G",
+     "model": "G923 Racing Wheel and Pedals",
+     "key_text": [
+      "G923",
+      "RACING",
+      "WHEEL",
+      "PEDALS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 25.99,
+     "search_query": "Logitech G Racing Pedals Wheel Black G923",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Racing",
+       "Pedals",
+       "Wheel",
+       "Black"
+      ],
+      "support": 13,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Logitech G Racing Pedals Wheel Black G923",
+     "stats": {
+      "n": 82,
+      "floor": 60.0,
+      "p25": 173.12,
+      "median": 200.0,
+      "p75": 263.74
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 82
+     }
+    },
+    "deal": {
+     "est_resale": 170.0,
+     "basis": "median ask $200.00 of 82 listings \u00d7 0.85",
+     "fees": 24.73,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 136.27,
+     "buy_price": 25.99,
+     "profit": 110.28,
+     "roi": 4.24,
+     "max_buy": 68.14,
+     "verdict": "CHECK",
+     "reason": "~$170 on eBay vs $25.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     368,
+     810,
+     1304,
+     1362
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game beginner box",
+     "brand": "Magic: The Gathering",
+     "model": "Foundations Beginner Box",
+     "key_text": [
+      "FOUNDATIONS",
+      "BEGINNER BOX",
+      "13+",
+      "MAGIC"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 25.99,
+     "search_query": "Magic: The Gathering Foundations Beginner",
+     "confidence": 0.98,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Foundations",
+       "Beginner"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Foundations Beginner",
+     "stats": {
+      "n": 12,
+      "floor": 55.0,
+      "p25": 120.0,
+      "median": 187.5,
+      "p75": 203.24
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 12
+     }
+    },
+    "deal": {
+     "est_resale": 159.38,
+     "basis": "median ask $187.50 of 12 listings \u00d7 0.85",
+     "fees": 23.21,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 127.17,
+     "buy_price": 25.99,
+     "profit": 101.18,
+     "roi": 3.89,
+     "max_buy": 63.59,
+     "verdict": "CHECK",
+     "reason": "~$159 on eBay vs $25.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "bottom left",
+    "box": [
+     0,
+     2013,
+     812,
+     2697
+    ],
+    "item": {
+     "is_item": true,
+     "what": "racing wheel and pedals set",
+     "brand": "Logitech G",
+     "model": "Racing Wheel",
+     "key_text": [
+      "G923",
+      "RACING",
+      "WHEEL",
+      "logitech"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Logitech G Racing Wheel Pedals G923",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Racing",
+       "Wheel",
+       "Pedals"
+      ],
+      "support": 15,
+      "dropped": [
+       "playstation"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Logitech G Racing Wheel Pedals G923",
+     "stats": {
+      "n": 77,
+      "floor": 60.0,
+      "p25": 140.0,
+      "median": 200.0,
+      "p75": 249.99
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 77
+     }
+    },
+    "deal": {
+     "est_resale": 170.0,
+     "basis": "median ask $200.00 of 77 listings \u00d7 0.85",
+     "fees": 24.73,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 136.27,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$170; no price tag seen",
+     "max_buy": 68.14
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     0,
+     693,
+     524,
+     1647
+    ],
+    "item": {
+     "is_item": true,
+     "what": "racing wheel and pedals",
+     "brand": "Logitech",
+     "model": "G23",
+     "key_text": [
+      "G23",
+      "RACING WHEEL",
+      "PEDALS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Logitech G23 Racing Wheel Pedals PlayStation",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Logitech G23 Racing Wheel Pedals PlayStation",
+     "stats": {
+      "n": 75,
+      "floor": 63.0,
+      "p25": 165.0,
+      "median": 199.99,
+      "p75": 269.99
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 66
+     }
+    },
+    "deal": {
+     "est_resale": 169.99,
+     "basis": "median ask $199.99 of 75 listings \u00d7 0.85",
+     "fees": 24.73,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 136.26,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$170; no price tag seen",
+     "max_buy": 68.13
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     1232,
+     753,
+     2052,
+     1299
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game beginner box",
+     "brand": "Magic: The Gathering",
+     "model": "Foundations Beginner Box",
+     "key_text": [
+      "FOUNDATIONS",
+      "BEGINNER",
+      "BOX",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 59.99,
+     "search_query": "Magic: The Gathering Foundations Beginner",
+     "confidence": 0.98,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Foundations",
+       "Beginner"
+      ],
+      "support": 14,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Foundations Beginner",
+     "stats": {
+      "n": 12,
+      "floor": 55.0,
+      "p25": 120.0,
+      "median": 187.5,
+      "p75": 203.24
+     },
+     "category": {
+      "id": "261044",
+      "name": "CCG Sealed Boxes",
+      "votes": 12
+     }
+    },
+    "deal": {
+     "est_resale": 159.38,
+     "basis": "median ask $187.50 of 12 listings \u00d7 0.85",
+     "fees": 23.21,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 127.17,
+     "buy_price": 59.99,
+     "profit": 67.18,
+     "roi": 1.12,
+     "max_buy": 63.59,
+     "verdict": "CHECK",
+     "reason": "~$159 on eBay vs $59.99 here looks too good for new stock: check the label is this item's and the comps are the same product"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3304,
+     1350,
+     3848,
+     1722
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card commander deck box",
+     "brand": "Magic The Gathering",
+     "model": "Lorwyn Eclipsed Commander Deck",
+     "key_text": [
+      "Dance of the Elements"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Magic The Gathering Lorwyn Eclipsed Commander Dance Deck",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column",
+     "consensus": {
+      "words": [
+       "Lorwyn",
+       "Eclipsed",
+       "Commander",
+       "Dance",
+       "Deck",
+       "Elements"
+      ],
+      "support": 11,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic The Gathering Lorwyn Eclipsed Commander Dance Deck",
+     "stats": {
+      "n": 33,
+      "floor": 43.0,
+      "p25": 49.9,
+      "median": 50.99,
+      "p75": 69.52
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 33
+     }
+    },
+    "deal": {
+     "est_resale": 43.34,
+     "basis": "median ask $50.99 of 33 listings \u00d7 0.85",
+     "fees": 6.6,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 27.74,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$43; no price tag seen",
+     "max_buy": 13.87
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     1968,
+     771,
+     2180,
+     1545
+    ],
+    "item": {
+     "is_item": true,
+     "what": "gaming headset",
+     "brand": "Nintendo Switch 2",
+     "model": null,
+     "key_text": [
+      "Nintendo Switch 2"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Nintendo Switch 2 white headset",
+     "confidence": 0.72,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "Nintendo Switch 2 white headset",
+     "stats": {
+      "n": 57,
+      "floor": 9.86,
+      "p25": 20.0,
+      "median": 27.99,
+      "p75": 34.99
+     },
+     "category": {
+      "id": "171821",
+      "name": "Headsets",
+      "votes": 39
+     }
+    },
+    "deal": {
+     "est_resale": 23.79,
+     "basis": "median ask $27.99 of 57 listings \u00d7 0.85",
+     "fees": 3.8,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 10.99,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$24; no price tag seen",
+     "max_buy": 5.5
+    }
+   },
+   {
+    "where": "bottom right",
+    "box": [
+     3304,
+     1881,
+     3932,
+     2424
+    ],
+    "item": {
+     "is_item": true,
+     "what": "travel case for Nintendo Switch",
+     "brand": "Nintendo",
+     "model": "Switch",
+     "key_text": [
+      "GO TRAVEL CASE",
+      "NINTENDO SWITCH 2",
+      "10x GAME CARD",
+      "MADE FOR"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 34.99,
+     "search_query": "Nintendo Switch",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "brand_read": "Beacon",
+     "consensus": {
+      "words": [
+       "Switch"
+      ],
+      "support": 13,
+      "dropped": [
+       "beacon",
+       "travel"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Nintendo Switch",
+     "stats": {
+      "n": 55,
+      "floor": 24.97,
+      "p25": 55.82,
+      "median": 67.98,
+      "p75": 125.0
+     },
+     "category": {
+      "id": "139973",
+      "name": "Video Games",
+      "votes": 24
+     }
+    },
+    "deal": {
+     "est_resale": 57.78,
+     "basis": "median ask $67.98 of 55 listings \u00d7 0.85",
+     "fees": 8.67,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 40.11,
+     "buy_price": 34.99,
+     "profit": 5.12,
+     "roi": 0.15,
+     "max_buy": 20.05,
+     "verdict": "PASS",
+     "reason": "~$5 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     2168,
+     777,
+     2824,
+     1101
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Nintendo Switch 2 screen protector",
+     "brand": "abrand",
+     "model": "PRISM",
+     "key_text": [
+      "Switch",
+      "2",
+      "Screen",
+      "Protector"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "abrand PRISM Nintendo Switch 2 screen protector",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "no shelf label in its column"
+    },
+    "comps": {
+     "query": "abrand PRISM Nintendo Switch 2 screen protector",
+     "stats": {
+      "n": 0
+     },
+     "category": null
+    },
+    "deal": {
+     "verdict": "UNSURE",
+     "reason": "only 0 comparable listings",
+     "est_resale": null
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     3352,
+     1122,
+     3924,
+     1647
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Magic: The Gathering Commander Deck box",
+     "brand": "Magic: The Gathering",
+     "model": "Lorwyn Eclipsed Commander Deck (Dance of the Elements)",
+     "key_text": [
+      "DANCE OF THE ELEMENTS",
+      "Lorwyn Eclipsed",
+      "COMMANDER DECK",
+      "13+"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 34.99,
+     "search_query": "Magic: The Gathering Lorwyn Eclipsed Commander Deck",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Lorwyn",
+       "Eclipsed",
+       "Commander",
+       "Deck"
+      ],
+      "support": 8,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Magic: The Gathering Lorwyn Eclipsed Commander Deck",
+     "stats": {
+      "n": 37,
+      "floor": 35.0,
+      "p25": 47.0,
+      "median": 53.98,
+      "p75": 80.0
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 37
+     }
+    },
+    "deal": {
+     "est_resale": 45.88,
+     "basis": "median ask $53.98 of 37 listings \u00d7 0.85",
+     "fees": 6.97,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 29.91,
+     "buy_price": 34.99,
+     "profit": -5.08,
+     "roi": -0.15,
+     "max_buy": 14.96,
+     "verdict": "PASS",
+     "reason": "~$-5 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     784,
+     33,
+     2032,
+     606
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Nintendo Switch 2 travel kit",
+     "brand": "KillSwitch",
+     "model": "Nintendo Switch 2 Travel Kit",
+     "key_text": [
+      "KILLSWITCH",
+      "Switch 2",
+      "Travel Kit",
+      "79.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 79.99,
+     "search_query": "KillSwitch Nintendo Switch 2 Travel Kit",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "price_label_text": "Nintendo Switch Travel Case"
+    },
+    "comps": {
+     "query": "KillSwitch Nintendo Switch 2 Travel Kit",
+     "stats": {
+      "n": 4,
+      "floor": 77.99,
+      "p25": 95.21,
+      "median": 100.95,
+      "p75": 100.95
+     },
+     "category": {
+      "id": "171831",
+      "name": "Bags, Skins & Travel Cases",
+      "votes": 4
+     }
+    },
+    "deal": {
+     "est_resale": 85.81,
+     "basis": "median ask $100.95 of 4 listings \u00d7 0.85",
+     "fees": 12.68,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 64.13,
+     "buy_price": 79.99,
+     "profit": -15.86,
+     "roi": -0.2,
+     "max_buy": 32.06,
+     "verdict": "PASS",
+     "reason": "~$-16 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "bottom right",
+    "box": [
+     2412,
+     1863,
+     2980,
+     2424
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card game box",
+     "brand": "Disney Lorcana (Ravensburger)",
+     "model": "Illumineer's Quest: The Great Hunny Rescue",
+     "key_text": [
+      "THE GREAT HUNNY RESCUE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 41.99,
+     "search_query": "Disney Lorcana (Ravensburger) TCG Hunny Rescue Sealed",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "TCG",
+       "Hunny",
+       "Rescue",
+       "Sealed"
+      ],
+      "support": 9,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Disney Lorcana (Ravensburger) TCG Hunny Rescue Sealed",
+     "stats": {
+      "n": 31,
+      "floor": 24.5,
+      "p25": 34.0,
+      "median": 40.99,
+      "p75": 56.0
+     },
+     "category": {
+      "id": "183457",
+      "name": "CCG Sealed Decks & Kits",
+      "votes": 31
+     }
+    },
+    "deal": {
+     "est_resale": 34.84,
+     "basis": "median ask $40.99 of 31 listings \u00d7 0.85",
+     "fees": 5.39,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 20.45,
+     "buy_price": 41.99,
+     "profit": -21.54,
+     "roi": -0.51,
+     "max_buy": 10.22,
+     "verdict": "PASS",
+     "reason": "~$-22 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     1008,
+     1680,
+     1380,
+     2079
+    ],
+    "item": {
+     "is_item": true,
+     "what": "trading card box",
+     "brand": "Invincible",
+     "model": "Keepsake",
+     "key_text": [
+      "INVINCIBLE",
+      "SEASON",
+      "2",
+      "KEEPSAKE"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 59.99,
+     "search_query": "Invincible Keepsake",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "consensus": {
+      "words": [
+       "Keepsake"
+      ],
+      "support": 13,
+      "dropped": [
+       "edition",
+       "premiere"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Invincible Keepsake",
+     "stats": {
+      "n": 10,
+      "floor": 21.0,
+      "p25": 28.5,
+      "median": 55.99,
+      "p75": 130.0
+     },
+     "category": {
+      "id": "183050",
+      "name": "Trading Card Singles",
+      "votes": 10
+     }
+    },
+    "deal": {
+     "est_resale": 47.59,
+     "basis": "median ask $55.99 of 10 listings \u00d7 0.85",
+     "fees": 7.21,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 31.38,
+     "buy_price": 59.99,
+     "profit": -28.61,
+     "roi": -0.48,
+     "max_buy": 15.69,
+     "verdict": "PASS",
+     "reason": "~$-29 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     2852,
+     1083,
+     3428,
+     1602
+    ],
+    "item": {
+     "is_item": true,
+     "what": "game console accessory grip kit",
+     "brand": "Nintendo",
+     "model": "Switch 2 Joy-Con Ergonomics Kit (Grip Kit)",
+     "key_text": [
+      "SWITCH 2",
+      "GRIP KIT",
+      "JOY-CON",
+      "ERGONOMICS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 44.99,
+     "search_query": "Nintendo Switch 2 Joy-Con Grip Kit",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label"
+    },
+    "comps": {
+     "query": "Nintendo Switch 2 Joy-Con Grip Kit",
+     "stats": {
+      "n": 43,
+      "floor": 4.99,
+      "p25": 11.79,
+      "median": 15.99,
+      "p75": 22.74
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 30
+     }
+    },
+    "deal": {
+     "est_resale": 13.59,
+     "basis": "median ask $15.99 of 43 listings \u00d7 0.85",
+     "fees": 2.34,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 11.25,
+     "buy_price": 44.99,
+     "profit": -33.74,
+     "roi": -0.75,
+     "max_buy": 5.62,
+     "verdict": "PASS",
+     "reason": "~$-34 profit after fees"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     3352,
+     0,
+     3996,
+     612
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Joy-Con 2 controller pair",
+     "brand": "Nintendo",
+     "model": "Joy-Con Switch",
+     "key_text": [
+      "Joy-Con",
+      "2",
+      "Light",
+      "Purple"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 99.99,
+     "search_query": "Nintendo Joy-Con Switch Purple Green",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "price_label_text": "Nintendo Joy-Con 2 (L) (R)",
+     "consensus": {
+      "words": [
+       "Joy-Con",
+       "Switch",
+       "Purple",
+       "Green"
+      ],
+      "support": 13,
+      "dropped": [
+       "con",
+       "joy"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Nintendo Joy-Con Switch Purple Green",
+     "stats": {
+      "n": 74,
+      "floor": 23.99,
+      "p25": 62.96,
+      "median": 75.0,
+      "p75": 88.95
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 74
+     }
+    },
+    "deal": {
+     "est_resale": 63.75,
+     "basis": "median ask $75.00 of 74 listings \u00d7 0.85",
+     "fees": 9.52,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 45.23,
+     "buy_price": 99.99,
+     "profit": -54.76,
+     "roi": -0.55,
+     "max_buy": 22.61,
+     "verdict": "PASS",
+     "reason": "~$-55 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     2852,
+     0,
+     3448,
+     645
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Joy-Con 2 controller pair",
+     "brand": "Nintendo",
+     "model": "Joy-Con Switch",
+     "key_text": [
+      "Joy-Con 2",
+      "Light Purple",
+      "Light Green"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 99.99,
+     "search_query": "Nintendo Joy-Con Switch Purple Green",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "test it powers on and works"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "price_label_text": "Nintendo Joy-Con 2 (L) (R)",
+     "consensus": {
+      "words": [
+       "Joy-Con",
+       "Switch",
+       "Purple",
+       "Green"
+      ],
+      "support": 14,
+      "dropped": [
+       "con",
+       "joy"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Nintendo Joy-Con Switch Purple Green",
+     "stats": {
+      "n": 74,
+      "floor": 23.99,
+      "p25": 62.96,
+      "median": 75.0,
+      "p75": 88.95
+     },
+     "category": {
+      "id": "117042",
+      "name": "Controllers & Attachments",
+      "votes": 74
+     }
+    },
+    "deal": {
+     "est_resale": 63.75,
+     "basis": "median ask $75.00 of 74 listings \u00d7 0.85",
+     "fees": 9.52,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 45.23,
+     "buy_price": 99.99,
+     "profit": -54.76,
+     "roi": -0.55,
+     "max_buy": 22.61,
+     "verdict": "PASS",
+     "reason": "~$-55 profit after fees and shipping"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     0,
+     252,
+     804,
+     552
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Nintendo Switch 2 travel kit",
+     "brand": "Nintendo",
+     "model": "Switch 2 Travel Kit",
+     "key_text": [
+      "Switch",
+      "2",
+      "Travel",
+      "Kit"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 79.99,
+     "search_query": "Nintendo Switch 2 Travel Kit",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "shelf label",
+     "price_label_text": "Nintendo Switch Travel Case"
+    },
+    "comps": {
+     "query": "Nintendo Switch 2 Travel Kit",
+     "stats": {
+      "n": 40,
+      "floor": 7.98,
+      "p25": 15.0,
+      "median": 21.49,
+      "p75": 42.24
+     },
+     "category": {
+      "id": "171831",
+      "name": "Bags, Skins & Travel Cases",
+      "votes": 37
+     }
+    },
+    "deal": {
+     "est_resale": 18.27,
+     "basis": "median ask $21.49 of 40 listings \u00d7 0.85",
+     "fees": 3.01,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 15.26,
+     "buy_price": 79.99,
+     "profit": -64.73,
+     "roi": -0.81,
+     "max_buy": 7.63,
+     "verdict": "PASS",
+     "reason": "~$-65 profit after fees"
+    }
+   }
+  ]
+ }
+}

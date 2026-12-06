@@ -257,3 +257,58 @@ def test_screens_are_not_items():
     assert items.NOT_ITEM.search("smartphone screen showing Card Scout app (not a resale item)")
     assert not items.NOT_ITEM.search("Bose SoundDock portable speaker")
     assert not items.NOT_ITEM.search("TV stand")
+
+
+def test_shelf_labels_go_to_the_item_in_their_column():
+    # a 2000x1500 retail shelf; item boxes in pixels, labels in 0-1000
+    deck = ({"box": [700, 300, 900, 800]}, {"what": "commander deck", "brand": "Magic: The Gathering", "model": "Fallout",
+                                             "price_tag_usd": 29.0})  # the crop read a neighbour's label
+    pack = ({"box": [1200, 100, 1400, 400]}, {"what": "booster pack", "brand": "Kayou", "model": "Naruto"})
+    wheel = ({"box": [0, 900, 300, 1400]}, {"what": "racing wheel", "brand": "Logitech", "price_tag_usd": 29.0})
+    labels = [{"box": [370, 545, 440, 575], "price": 59.99, "text": "Magic Fallout Commander"},  # shelf edge under the deck
+              {"box": [380, 170, 430, 195], "price": 34.99, "text": ""},  # the rail above the deck: the shelf above's
+              {"box": [620, 30, 680, 60], "price": 3.97, "text": ""},  # hook label above the pack
+              {"box": [380, 545, 430, 570], "price": 44.99, "text": "Wizards Marvel Wakanda"}]  # wrong words: skipped
+    n = items.assign_shelf_labels([deck, pack, wheel], labels, 2000, 1500)
+    assert n == 2
+    assert deck[1]["price_tag_usd"] == 59.99 and deck[1]["price_tag_source"] == "shelf label"
+    assert pack[1]["price_tag_usd"] == 3.97
+    assert wheel[1]["price_tag_usd"] is None  # no label in its column: the crop's $29 was a neighbour's
+
+
+def test_label_reply_is_parsed():
+    text = ('```json\n[{"bbox_2d": [100, 520, 160, 560], "price": 19.99, "text": "Kayou Winx Collector"},\n'
+            '{"bbox_2d": [300, 520, 360, 560], "price": "$4.97"}]\n```')
+    got = [(m.group(2), m.group(3)) for m in items.LABEL_RE.finditer(text)]
+    assert got == [("19.99", "Kayou Winx Collector"), ("4.97", None)]
+
+
+def test_retail_guard_turns_too_good_new_stock_into_a_check():
+    d = items.flip_math({"confidence": 0.9, "est_weight_lb": 1}, _comp(200), 30)
+    assert d["verdict"] == "BUY" and items.retail_guard(d)["verdict"] == "CHECK"
+    fair = items.flip_math({"confidence": 0.9, "est_weight_lb": 1}, _comp(100), 50)
+    assert items.retail_guard(fair) == fair  # under 2x: left alone
+
+
+def test_own_name_words_do_not_exclude_comps():
+    assert items._excluded("MTG Star Trek Bundle Sealed", "magic star trek bundle") is False
+    assert items._excluded("Lot of 3 MTG Star Trek Bundles", "magic star trek bundle") is True
+    assert items._excluded("Bose Wave bundle w/ CDs", "bose wave music system") is True
+
+
+def test_a_maker_name_alone_does_not_match_a_label():
+    prism = {"brand": None, "model": "PRISM Nintendo Switch 2", "what": "screen protector"}
+    assert items._label_contradicts("Nintendo Joy-Con (L/R)", prism)
+    assert not items._label_contradicts("Nintendo Switch", prism)  # nothing specific to go on
+    assert not items._label_contradicts("Nintendo Switch Travel Case", {"model": "Switch 2 Travel Kit", "what": "travel kit"})
+
+
+def test_stickers_on_items_do_not_make_a_retail_shelf():
+    boxes = [[0, 0, 400, 500], [500, 0, 900, 500]]
+    stickers = [{"box": [300, 400, 350, 440], "price": 4}, {"box": [800, 400, 850, 440], "price": 7},
+                {"box": [310, 300, 360, 340], "price": 2}]
+    rails = [{"box": [100, 520, 160, 550], "price": 19.99}, {"box": [600, 520, 660, 550], "price": 9.99},
+             {"box": [700, 520, 760, 550], "price": 4.99}]
+    assert not items.is_retail_shelf(stickers, boxes)
+    assert items.is_retail_shelf(rails, boxes)
+    assert not items.is_retail_shelf(rails[:2], boxes)  # too few to tell
