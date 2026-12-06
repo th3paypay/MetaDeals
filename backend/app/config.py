@@ -26,10 +26,18 @@ class Settings(BaseSettings):
     claude_fallbacks: bool = True  # server-side refusal fallback ("default" mode)
 
     # Model routing: local model on the Spark first (free), Claude only when it pays off.
-    local_vlm_url: str = "http://vlm:8000/v1"
-    local_vlm_model: str = "card-vlm"
+    # Qwen4-35B-A3B NVFP4 at high effort (A/B on 276 real photos, Dec 5: eval/CARD_AB.md). Rollback to card-vlm:
+    # LOCAL_VLM_URL=http://vlm:8000/v1 LOCAL_VLM_MODEL=card-vlm LOCAL_VLM_REASONING_EFFORT= (empty)
+    local_vlm_url: str = "http://vlm-qwen4:8000/v1"
+    local_vlm_model: str = "card-qwen4"
     local_vlm_api_key: str = ""  # for servers that require one (e.g. TensorFold's TENSORFOLD_API_KEY)
     local_vlm_extra_body: str = ""  # JSON merged into each request, e.g. {"chat_template_kwargs":{"enable_thinking":false}}
+    # Thinking models (Qwen4): off | low | high | xhigh, sent as reasoning_effort on every call; "" = don't send (card-vlm).
+    # With thinking on, max_tokens and timeouts are raised to these floors so the JSON isn't cut off after the reasoning.
+    local_vlm_reasoning_effort: str = "high"
+    local_vlm_min_max_tokens: int = 16000
+    local_vlm_min_max_tokens_tools: int = 48000
+    local_vlm_reasoning_timeout: float = 300
     claude_mode: str = "cli"  # cli = Claude Code CLI on the subscription | api = ANTHROPIC_API_KEY | off
     claude_cli_token_file: str = "/run/secrets/claude_oauth_token"
     claude_cli_model: str = "sonnet"  # cheap+good for card reads; uses less of the subscription than Opus

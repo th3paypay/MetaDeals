@@ -1,0 +1,673 @@
+{
+ "meta": {
+  "label": "qwen3vl-solo",
+  "model": "card-vlm",
+  "url": "http://vlm:8000/v1",
+  "reasoning_effort": null,
+  "parallel": 1,
+  "wall_s": 95.1,
+  "n": 20
+ },
+ "rows": [
+  {
+   "set": "seller",
+   "file": "00014931400b7b52172bf3a9cfda7bad.jpg",
+   "accept": [
+    "swsh11-198"
+   ],
+   "slab": false,
+   "read_s": 3.64,
+   "pick": "swsh11-198",
+   "conf": 0.95,
+   "read": {
+    "name": "Magnezone VSTAR",
+    "number": "198",
+    "set_total": "196",
+    "set_name_guess": "SWSH050",
+    "hp": "270"
+   },
+   "total_s": 4.07,
+   "calls": 2,
+   "completion_tokens": 161,
+   "model_s": 4.29,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "0038112a75b07c925fb52d69c5da09b3.jpg",
+   "accept": [
+    "sv04.5-234"
+   ],
+   "slab": true,
+   "read_s": 3.51,
+   "pick": "sv04.5-234",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard ex",
+    "number": "234",
+    "set_total": "091",
+    "set_name_guess": "PAL",
+    "hp": "330"
+   },
+   "total_s": 4.45,
+   "calls": 2,
+   "completion_tokens": 153,
+   "model_s": 4.14,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "00a054222c583e765a393b7dc0213d18.jpg",
+   "accept": [
+    "me01-179"
+   ],
+   "slab": false,
+   "read_s": 4.41,
+   "pick": "me01-179",
+   "conf": 0.95,
+   "read": {
+    "name": "Mega Lucario ex",
+    "number": "179",
+    "set_total": "132",
+    "set_name_guess": "Mega Evolution",
+    "hp": "340"
+   },
+   "total_s": 4.94,
+   "calls": 3,
+   "completion_tokens": 191,
+   "model_s": 6.33,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": true,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "00b48305747f3026c85276c9bec5070c.jpg",
+   "accept": [
+    "swsh11-198"
+   ],
+   "slab": false,
+   "read_s": 6.85,
+   "pick": "swsh11-198",
+   "conf": 0.95,
+   "read": {
+    "name": "Magnezone VSTAR",
+    "number": "198",
+    "set_total": "196",
+    "set_name_guess": "Chilling Reign",
+    "hp": "270"
+   },
+   "total_s": 7.05,
+   "calls": 3,
+   "completion_tokens": 265,
+   "model_s": 7.25,
+   "json_ok": 2,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "00c7cb628273e415f1ac474468c581d0.jpg",
+   "accept": [
+    "me06-113"
+   ],
+   "slab": false,
+   "read_s": 6.58,
+   "pick": "me06-113",
+   "conf": 0.6,
+   "read": {
+    "name": "Inkay",
+    "number": "113",
+    "set_total": "103",
+    "set_name_guess": "Duelist",
+    "hp": "60"
+   },
+   "total_s": 7.59,
+   "calls": 3,
+   "completion_tokens": 247,
+   "model_s": 7.01,
+   "json_ok": 2,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "00f3b35aeefe463bff902e8945863d4d.jpg",
+   "accept": [
+    "sv04.5-234"
+   ],
+   "slab": true,
+   "read_s": 3.57,
+   "pick": "sv04.5-234",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard ex",
+    "number": "234",
+    "set_total": "091",
+    "set_name_guess": "PAL",
+    "hp": "330"
+   },
+   "total_s": 3.81,
+   "calls": 2,
+   "completion_tokens": 156,
+   "model_s": 4.2,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "01117e93384c64ed865ede90e76b838c.jpg",
+   "accept": [
+    "me01-179"
+   ],
+   "slab": false,
+   "read_s": 3.6,
+   "pick": "me01-179",
+   "conf": 0.95,
+   "read": {
+    "name": "Mega Lucario ex",
+    "number": "172",
+    "set_total": "182",
+    "set_name_guess": "SWSH050",
+    "hp": "340"
+   },
+   "total_s": 3.97,
+   "calls": 2,
+   "completion_tokens": 150,
+   "model_s": 3.98,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "01121cd2472e5e10a3d1fddec4d352a9.jpg",
+   "accept": [
+    "me01-184"
+   ],
+   "slab": true,
+   "read_s": 3.32,
+   "pick": "me01-184",
+   "conf": 0.95,
+   "read": {
+    "name": "Lillie's Determination",
+    "number": "184",
+    "set_total": "132",
+    "set_name_guess": "MEG",
+    "hp": null
+   },
+   "total_s": 3.6,
+   "calls": 2,
+   "completion_tokens": 147,
+   "model_s": 4.04,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "01332941ac24ff7b23ab50e5fa845fd7.jpg",
+   "accept": [
+    "sv08.5-179"
+   ],
+   "slab": false,
+   "read_s": 3.65,
+   "pick": "sv08.5-179",
+   "conf": 0.55,
+   "read": {
+    "name": "Pikachu ex",
+    "number": "179",
+    "set_total": "131",
+    "set_name_guess": "Prism Palace",
+    "hp": "200"
+   },
+   "total_s": 4.63,
+   "calls": 2,
+   "completion_tokens": 155,
+   "model_s": 4.09,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "014ef1b81dd995ef764744cad3cf8065.jpg",
+   "accept": [
+    "sv04.5-234"
+   ],
+   "slab": true,
+   "read_s": 3.77,
+   "pick": "sv04.5-234",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard ex",
+    "number": "234",
+    "set_total": "091",
+    "set_name_guess": "SWSH050",
+    "hp": "330"
+   },
+   "total_s": 4.01,
+   "calls": 2,
+   "completion_tokens": 160,
+   "model_s": 4.28,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "015602bf6ebb0b9ad9deb66ed8285c8e.jpg",
+   "accept": [
+    "sv03-223"
+   ],
+   "slab": true,
+   "read_s": 3.66,
+   "pick": "sv03-223",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard ex",
+    "number": "087",
+    "set_total": "197",
+    "set_name_guess": "SWSH050",
+    "hp": "330"
+   },
+   "total_s": 3.88,
+   "calls": 2,
+   "completion_tokens": 157,
+   "model_s": 4.22,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "01790f0a39eb577f2567dc8178aba335.jpg",
+   "accept": [
+    "me01-184"
+   ],
+   "slab": true,
+   "read_s": 3.38,
+   "pick": "me01-184",
+   "conf": 0.95,
+   "read": {
+    "name": "Lillie's Determination",
+    "number": "184",
+    "set_total": "132",
+    "set_name_guess": "MEG",
+    "hp": null
+   },
+   "total_s": 3.64,
+   "calls": 2,
+   "completion_tokens": 144,
+   "model_s": 3.97,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "018931a12e8ab884405f77c1f63231b1.jpg",
+   "accept": [
+    "sv07-166"
+   ],
+   "slab": false,
+   "read_s": 3.38,
+   "pick": "sv07-166",
+   "conf": 0.95,
+   "read": {
+    "name": "Lacey",
+    "number": "166",
+    "set_total": "142",
+    "set_name_guess": "Scarlet & Violet",
+    "hp": null
+   },
+   "total_s": 3.66,
+   "calls": 2,
+   "completion_tokens": 146,
+   "model_s": 4.0,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "01a3bb4c42dec7912d04c0f99778fcf1.jpg",
+   "accept": [
+    "me02.5-253"
+   ],
+   "slab": false,
+   "read_s": 3.9,
+   "pick": "me02.5-253",
+   "conf": 0.95,
+   "read": {
+    "name": "Mega Audino ex",
+    "number": "253",
+    "set_total": "217",
+    "set_name_guess": "Ascension",
+    "hp": "270"
+   },
+   "total_s": 4.43,
+   "calls": 3,
+   "completion_tokens": 185,
+   "model_s": 5.55,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "022ea5b2b257de9af0ee64857c9a658b.jpg",
+   "accept": [
+    "me06-122"
+   ],
+   "slab": false,
+   "read_s": 6.85,
+   "pick": "me06-122",
+   "conf": 0.7,
+   "read": {
+    "name": "Mega Golem ex",
+    "number": "122",
+    "set_total": "103",
+    "set_name_guess": "Duelist",
+    "hp": "350"
+   },
+   "total_s": 7.97,
+   "calls": 3,
+   "completion_tokens": 270,
+   "model_s": 7.27,
+   "json_ok": 2,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "02383f387c2a199c69b8bda2781f8ae7.jpg",
+   "accept": [
+    "sv03.5-206"
+   ],
+   "slab": false,
+   "read_s": 3.32,
+   "pick": "sv03.5-206",
+   "conf": 0.95,
+   "read": {
+    "name": "Switch",
+    "number": "206",
+    "set_total": "165",
+    "set_name_guess": "MEW",
+    "hp": null
+   },
+   "total_s": 3.54,
+   "calls": 2,
+   "completion_tokens": 145,
+   "model_s": 4.0,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "023ed675a8a4c35fcafc9554930b2ebe.jpg",
+   "accept": [
+    "sv03.5-206"
+   ],
+   "slab": false,
+   "read_s": 3.2,
+   "pick": "sv03.5-206",
+   "conf": 0.95,
+   "read": {
+    "name": "Switch",
+    "number": "206",
+    "set_total": "165",
+    "set_name_guess": "MEW",
+    "hp": null
+   },
+   "total_s": 3.37,
+   "calls": 2,
+   "completion_tokens": 136,
+   "model_s": 3.82,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "025605cf9b1d741c3d44c9168985fd90.jpg",
+   "accept": [
+    "sv02-255"
+   ],
+   "slab": false,
+   "read_s": 6.22,
+   "pick": "sv02-255",
+   "conf": 0.7,
+   "read": {
+    "name": "Saguarro",
+    "number": "255",
+    "set_total": "193",
+    "set_name_guess": "Paleo",
+    "hp": null
+   },
+   "total_s": 6.37,
+   "calls": 3,
+   "completion_tokens": 270,
+   "model_s": 6.73,
+   "json_ok": 2,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "02d0508d34ffbe67bd43d2859ae05a7a.jpg",
+   "accept": [
+    "sm5-173"
+   ],
+   "slab": false,
+   "read_s": 4.68,
+   "pick": "sm5-173",
+   "conf": 0.55,
+   "read": {
+    "name": "Solgaleo GX",
+    "number": "172",
+    "set_total": "256",
+    "set_name_guess": "Sword & Shield",
+    "hp": "250"
+   },
+   "total_s": 5.56,
+   "calls": 3,
+   "completion_tokens": 198,
+   "model_s": 6.86,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "seller",
+   "file": "02fc9473b3b210344bacd0a067fb86aa.jpg",
+   "accept": [
+    "sv07-166"
+   ],
+   "slab": false,
+   "read_s": 4.0,
+   "pick": "sv07-166",
+   "conf": 0.95,
+   "read": {
+    "name": "Lacey",
+    "number": "166",
+    "set_total": "142",
+    "set_name_guess": "Scarlet & Violet",
+    "hp": null
+   },
+   "total_s": 4.4,
+   "calls": 2,
+   "completion_tokens": 178,
+   "model_s": 4.61,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  }
+ ]
+}

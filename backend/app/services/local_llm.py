@@ -41,10 +41,31 @@ def _image_part(image: bytes, mime: str = "image/jpeg") -> dict:
     return {"type": "image_url", "image_url": {"url": f"data:{mime};base64,{base64.b64encode(image).decode()}"}}
 
 
+EFFORTS = {"off", "low", "high", "xhigh"}
+# Qwen4 slips a CJK character into ~4% of English replies; one retry with a new seed clears it
+CJK_RE = re.compile(r"[぀-ヿ㐀-䶿一-鿿가-힯]")
+
+
+def reasoning_effort() -> str:
+    """The configured effort, or "" to send none. Qwen4 rejects "medium" (HTTP 400): it maps to "high"."""
+    e = get_settings().local_vlm_reasoning_effort.strip().lower()
+    e = "high" if e == "medium" else e
+    if e and e not in EFFORTS:
+        raise ValueError(f"LOCAL_VLM_REASONING_EFFORT must be one of {sorted(EFFORTS)}, got {e!r}")
+    return e
+
+
 async def chat(messages: list[dict], *, schema: dict | None = None, tools: list[dict] | None = None,
                max_tokens: int = 800, timeout: float = 60) -> tuple[dict, dict]:
     """Returns (assistant message, usage)."""
     s = get_settings()
+    effort = reasoning_effort()
+    thinking = effort not in ("", "off")
+    if thinking:
+        # high effort thinks for thousands of tokens before the answer: callers' small budgets (20 for a number,
+        # 60 for a box) would end every reply inside the reasoning
+        max_tokens = max(max_tokens, s.local_vlm_min_max_tokens_tools if tools else s.local_vlm_min_max_tokens)
+        timeout = max(timeout, s.local_vlm_reasoning_timeout)
     body: dict = {"model": s.local_vlm_model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
     if schema:
         body["response_format"] = {"type": "json_schema", "json_schema": {"name": "out", "schema": schema, "strict": True}}
@@ -53,10 +74,30 @@ async def chat(messages: list[dict], *, schema: dict | None = None, tools: list[
         body["tool_choice"] = "auto"
     if s.local_vlm_extra_body:
         body.update(json.loads(s.local_vlm_extra_body))
-    r = await http.client().post(s.local_vlm_url.rstrip("/") + "/chat/completions", json=body, timeout=timeout, headers=_auth())
-    r.raise_for_status()
-    data = r.json()
-    return data["choices"][0]["message"], data.get("usage") or {}
+    if effort:
+        body["reasoning_effort"] = effort
+        kw = body.get("chat_template_kwargs")
+        if isinstance(kw, dict) and "enable_thinking" in kw:  # never both: the effort decides
+            body["chat_template_kwargs"] = {k: v for k, v in kw.items() if k != "enable_thinking"} or None
+            if body["chat_template_kwargs"] is None:
+                del body["chat_template_kwargs"]
+    url = s.local_vlm_url.rstrip("/") + "/chat/completions"
+    for attempt in range(2):
+        r = await http.client().post(url, json=body, timeout=timeout, headers=_auth())
+        r.raise_for_status()
+        data = r.json()
+        choice = data["choices"][0]
+        msg, content = choice["message"], choice["message"].get("content") or ""
+        if not effort or attempt:
+            break
+        if choice.get("finish_reason") == "length" or not (content.strip() or msg.get("tool_calls")):
+            # cut off mid-thought: once more with room to finish (under the server's 65536-token context)
+            body["max_tokens"] = min(body["max_tokens"] * 2, 56000)
+        elif CJK_RE.search(content):
+            body["seed"] = int(time.time() * 1000) % 2**31
+        else:
+            break
+    return msg, data.get("usage") or {}
 
 
 BOX_RE = re.compile(r"\[\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\]")

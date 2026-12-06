@@ -17,8 +17,10 @@ services:
       retries: 20
 
   vlm:
-    # Local vision-language model on the Spark's GPU (free): Qwen3-VL-30B-A3B-Instruct FP8, 3B active params.
-    # Same image/recipe as the Dominus VLM on this machine. OpenAI-compatible API, localhost only.
+    # ROLLBACK ONLY since Dec 5 (replaced by vlm-qwen4, eval/CARD_AB.md): Qwen3-VL-30B-A3B-Instruct FP8 ("card-vlm").
+    # `docker compose stop vlm-qwen4 && docker compose --profile card-vlm up -d vlm`, and set LOCAL_VLM_URL /
+    # LOCAL_VLM_MODEL / LOCAL_VLM_REASONING_EFFORT as in backend/app/config.py. Never run both: they nearly fill the Spark.
+    profiles: ["card-vlm"]
     image: ghcr.io/aeon-7/aeon-vllm-ultimate:latest
     restart: unless-stopped
     entrypoint: ["vllm"]
@@ -31,6 +33,36 @@ services:
       - ${VLM_MODEL_DIR:-~/models/dominus/qwen3-vl-30b-a3b-fp8}:/m:ro
     ports:
       - "127.0.0.1:${VLM_PORT:-30020}:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1:8000/v1/models >/dev/null || exit 1"]
+      interval: 20s
+      timeout: 5s
+      retries: 60
+      start_period: 600s
+
+  vlm-qwen4:
+    # The local model since Dec 5: cardscout's own Qwen4-35B-A3B NVFP4 (thinking model with vision), called at
+    # reasoning_effort high (backend/app/config.py). Never the Dominus "qwen4" container on :8100. Weights are shared
+    # read-only. restart "no": the Spark is shared with Dominus, one stack runs at a time.
+    image: vllm/vllm-openai:qwen4
+    container_name: cardscout-qwen4
+    restart: "no"
+    command: ["/m", "--served-model-name", "card-qwen4", "--host", "0.0.0.0", "--port", "8000", "--trust-remote-code",
+              "--max-model-len", "65536", "--gpu-memory-utilization", "${QWEN4_GPU_MEM:-0.45}", "--max-num-seqs", "16",
+              "--enable-prefix-caching", "--async-scheduling-depth", "3",
+              "--kv-cache-dtype", "fp8", "--attention-config.indexer_kv_dtype", "fp8",  # never nvfp4 KV on GB10: crashes
+              "--engram-config", '{"disk_offload":true}',  # Engram table in RAM once starved the box
+              "--reasoning-parser", "qwen4", "--enable-auto-tool-choice", "--tool-call-parser", "qwen4",
+              "--speculative-config", '{"method":"mtp","num_speculative_tokens":2,"index_share_for_mtp_iteration":true,"draft_lm_head_quantization":"fp8"}']
+    gpus: all
+    ipc: host
+    logging:
+      options: {max-size: "50m", max-file: "3"}
+    volumes:
+      - ${QWEN4_MODEL_DIR:-~/models/qwen4-35b-a3b-nvfp4}:/m:ro
+      - ${QWEN4_CACHE_DIR:-~/.cache/cardscout-qwen4}:/root/.cache
+    ports:
+      - "127.0.0.1:${QWEN4_PORT:-30021}:8000"
     healthcheck:
       test: ["CMD-SHELL", "curl -sf http://127.0.0.1:8000/v1/models >/dev/null || exit 1"]
       interval: 20s
@@ -82,7 +114,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
-      vlm:
+      vlm-qwen4:
         condition: service_started
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8088/api/v1/health').status==200 else 1)"]

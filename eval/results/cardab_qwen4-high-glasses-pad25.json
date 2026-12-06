@@ -1,0 +1,1303 @@
+{
+ "meta": {
+  "label": "qwen4-high-glasses-pad25",
+  "model": "card-qwen4",
+  "url": "http://vlm-qwen4:8000/v1",
+  "reasoning_effort": "high",
+  "parallel": 8,
+  "wall_s": 252.0,
+  "n": 39
+ },
+ "rows": [
+  {
+   "set": "glasses",
+   "file": "b30bd12931a3452585685f34e57f5c17.jpg",
+   "accept": [
+    "ecard1-26",
+    "ecard1-62"
+   ],
+   "slab": false,
+   "read_s": 30.74,
+   "pick": null,
+   "conf": 0.0,
+   "read": {
+    "name": null,
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 30.74,
+   "calls": 3,
+   "completion_tokens": 469,
+   "model_s": 35.87,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "ad2c0bb73a814ef48de3eae34dbefcc3.jpg",
+   "accept": [
+    "base1-58"
+   ],
+   "slab": false,
+   "read_s": 36.29,
+   "pick": null,
+   "conf": 0.0,
+   "read": {
+    "name": null,
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 36.29,
+   "calls": 3,
+   "completion_tokens": 567,
+   "model_s": 52.65,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base1-4.jpg",
+   "accept": [
+    "base1-4"
+   ],
+   "slab": false,
+   "read_s": 38.7,
+   "pick": null,
+   "conf": 0.0,
+   "read": {
+    "name": null,
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 38.7,
+   "calls": 3,
+   "completion_tokens": 653,
+   "model_s": 55.51,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base1-58.jpg",
+   "accept": [
+    "base1-58"
+   ],
+   "slab": false,
+   "read_s": 41.34,
+   "pick": "base1-58",
+   "conf": 0.71,
+   "read": {
+    "name": "Pikachu",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Base Set",
+    "hp": "40"
+   },
+   "total_s": 43.52,
+   "calls": 3,
+   "completion_tokens": 751,
+   "model_s": 52.32,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": true,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "50b2496e5c2e4d6aaa12d25d1e8b500e.jpg",
+   "accept": [
+    "base1-58"
+   ],
+   "slab": false,
+   "read_s": 52.22,
+   "pick": "bw11-RC7",
+   "conf": 0.33,
+   "read": {
+    "name": "Pikachu",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "40"
+   },
+   "total_s": 52.8,
+   "calls": 3,
+   "completion_tokens": 959,
+   "model_s": 68.82,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base1-2.jpg",
+   "accept": [
+    "base1-2"
+   ],
+   "slab": false,
+   "read_s": 50.47,
+   "pick": "base1-2",
+   "conf": 0.24,
+   "read": {
+    "name": "Blastoise",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 51.94,
+   "calls": 3,
+   "completion_tokens": 935,
+   "model_s": 67.41,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base2-7.jpg",
+   "accept": [
+    "base2-7"
+   ],
+   "slab": false,
+   "read_s": 21.66,
+   "pick": "ex6-9",
+   "conf": 0.33,
+   "read": {
+    "name": "Nidoqueen",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "90"
+   },
+   "total_s": 22.69,
+   "calls": 3,
+   "completion_tokens": 664,
+   "model_s": 28.88,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "512572fd39e541c89b74193777987beb.jpg",
+   "accept": [
+    "ecard1-26",
+    "ecard1-62"
+   ],
+   "slab": false,
+   "read_s": 50.31,
+   "pick": "ecard1-62",
+   "conf": 0.71,
+   "read": {
+    "name": "Rapidash",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "70"
+   },
+   "total_s": 53.55,
+   "calls": 3,
+   "completion_tokens": 933,
+   "model_s": 66.53,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "bfd579b1a47948a1b45667ae90d98902.jpg",
+   "accept": [
+    "ecard1-26",
+    "ecard1-62"
+   ],
+   "slab": false,
+   "read_s": 50.49,
+   "pick": "ecard1-62",
+   "conf": 0.52,
+   "read": {
+    "name": "Rapidash",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "70"
+   },
+   "total_s": 54.12,
+   "calls": 3,
+   "completion_tokens": 922,
+   "model_s": 66.49,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "neo1-9.jpg",
+   "accept": [
+    "neo1-9"
+   ],
+   "slab": false,
+   "read_s": 34.92,
+   "pick": "neo1-9",
+   "conf": 0.55,
+   "read": {
+    "name": "Lugia",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Neo Genesis",
+    "hp": "90"
+   },
+   "total_s": 37.03,
+   "calls": 3,
+   "completion_tokens": 758,
+   "model_s": 38.32,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": true,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "gym2-2.jpg",
+   "accept": [
+    "gym2-2"
+   ],
+   "slab": false,
+   "read_s": 36.28,
+   "pick": "gym2-2",
+   "conf": 0.95,
+   "read": {
+    "name": "Blaine's Charizard",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Wizards Black Star Promo",
+    "hp": "100"
+   },
+   "total_s": 36.62,
+   "calls": 3,
+   "completion_tokens": 918,
+   "model_s": 50.48,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "hgss1-1.jpg",
+   "accept": [
+    "hgss1-1"
+   ],
+   "slab": false,
+   "read_s": 37.4,
+   "pick": "hgss1-1",
+   "conf": 0.95,
+   "read": {
+    "name": "Arcanine",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "110"
+   },
+   "total_s": 38.07,
+   "calls": 3,
+   "completion_tokens": 923,
+   "model_s": 47.9,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "ecard1-6.jpg",
+   "accept": [
+    "ecard1-6"
+   ],
+   "slab": false,
+   "read_s": 41.76,
+   "pick": "ecard1-6",
+   "conf": 0.87,
+   "read": {
+    "name": "Charizard",
+    "number": "4",
+    "set_total": "102",
+    "set_name_guess": "Base",
+    "hp": "120"
+   },
+   "total_s": 42.33,
+   "calls": 3,
+   "completion_tokens": 930,
+   "model_s": 49.42,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "pl2-103.jpg",
+   "accept": [
+    "pl2-103"
+   ],
+   "slab": false,
+   "read_s": 46.91,
+   "pick": "pl2-103",
+   "conf": 0.42,
+   "read": {
+    "name": "Alakazam",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "100"
+   },
+   "total_s": 48.59,
+   "calls": 3,
+   "completion_tokens": 1035,
+   "model_s": 54.33,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "dp3-3.jpg",
+   "accept": [
+    "dp3-3"
+   ],
+   "slab": false,
+   "read_s": 56.97,
+   "pick": "dp3-3",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "EX FireRed & LeafGreen",
+    "hp": "130"
+   },
+   "total_s": 57.25,
+   "calls": 3,
+   "completion_tokens": 1336,
+   "model_s": 68.2,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "xy12-11.jpg",
+   "accept": [
+    "xy12-11"
+   ],
+   "slab": false,
+   "read_s": 32.19,
+   "pick": "xy12-11",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard",
+    "number": "11",
+    "set_total": "108",
+    "set_name_guess": "Evolutions",
+    "hp": "150"
+   },
+   "total_s": 32.41,
+   "calls": 3,
+   "completion_tokens": 784,
+   "model_s": 34.56,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": true,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "bw1-114.jpg",
+   "accept": [
+    "bw1-114"
+   ],
+   "slab": false,
+   "read_s": 69.07,
+   "pick": "bw1-114",
+   "conf": 0.55,
+   "read": {
+    "name": "Zekrom",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Black & White",
+    "hp": "130"
+   },
+   "total_s": 69.85,
+   "calls": 3,
+   "completion_tokens": 1480,
+   "model_s": 74.32,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": true,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "xy1-5.jpg",
+   "accept": [
+    "xy1-5"
+   ],
+   "slab": false,
+   "read_s": 48.31,
+   "pick": "xy1-5",
+   "conf": 0.95,
+   "read": {
+    "name": "Beedrill",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "120"
+   },
+   "total_s": 48.89,
+   "calls": 3,
+   "completion_tokens": 1260,
+   "model_s": 55.11,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "swsh1-1.jpg",
+   "accept": [
+    "swsh1-1"
+   ],
+   "slab": false,
+   "read_s": 30.88,
+   "pick": "swsh1-1",
+   "conf": 0.85,
+   "read": {
+    "name": "Celebi V",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Silver Tempest",
+    "hp": "180"
+   },
+   "total_s": 31.77,
+   "calls": 3,
+   "completion_tokens": 728,
+   "model_s": 33.81,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sm12-194.jpg",
+   "accept": [
+    "sm12-194"
+   ],
+   "slab": false,
+   "read_s": 44.63,
+   "pick": "sm12-194",
+   "conf": 0.64,
+   "read": {
+    "name": "Island Challenge Amulet",
+    "number": "160",
+    "set_total": "236",
+    "set_name_guess": "Cosmic Eclipse",
+    "hp": null
+   },
+   "total_s": 45.32,
+   "calls": 3,
+   "completion_tokens": 1080,
+   "model_s": 47.52,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": true,
+    "set_name": true,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base3-4.jpg",
+   "accept": [
+    "base3-4"
+   ],
+   "slab": false,
+   "read_s": 110.3,
+   "pick": "base3-4",
+   "conf": 0.95,
+   "read": {
+    "name": "Dragonite",
+    "number": "4",
+    "set_total": "102",
+    "set_name_guess": "Base Set",
+    "hp": "100"
+   },
+   "total_s": 112.77,
+   "calls": 3,
+   "completion_tokens": 2535,
+   "model_s": 118.34,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sm1-138.jpg",
+   "accept": [
+    "sm1-138"
+   ],
+   "slab": false,
+   "read_s": 56.42,
+   "pick": "sm1-138",
+   "conf": 0.62,
+   "read": {
+    "name": "Lurantis GX",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Sun & Moon",
+    "hp": "210"
+   },
+   "total_s": 57.25,
+   "calls": 3,
+   "completion_tokens": 1374,
+   "model_s": 64.03,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": true,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "swshp-SWSH050.jpg",
+   "accept": [
+    "swshp-SWSH050"
+   ],
+   "slab": false,
+   "read_s": 31.23,
+   "pick": "swshp-SWSH050",
+   "conf": 0.57,
+   "read": {
+    "name": "Charizard V",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Evolving Skies",
+    "hp": "220"
+   },
+   "total_s": 32.01,
+   "calls": 3,
+   "completion_tokens": 717,
+   "model_s": 35.34,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "swsh4-44.jpg",
+   "accept": [
+    "swsh4-44"
+   ],
+   "slab": false,
+   "read_s": 60.51,
+   "pick": "swsh4-44",
+   "conf": 0.71,
+   "read": {
+    "name": "Pikachu VMAX",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Sword & Shield",
+    "hp": "310"
+   },
+   "total_s": 61.24,
+   "calls": 3,
+   "completion_tokens": 1196,
+   "model_s": 63.71,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sv06-130.jpg",
+   "accept": [
+    "sv06-130"
+   ],
+   "slab": false,
+   "read_s": 41.52,
+   "pick": null,
+   "conf": 0.0,
+   "read": {
+    "name": null,
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 41.52,
+   "calls": 3,
+   "completion_tokens": 697,
+   "model_s": 43.89,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sv04.5-234.jpg",
+   "accept": [
+    "sv04.5-234"
+   ],
+   "slab": false,
+   "read_s": 49.16,
+   "pick": null,
+   "conf": 0.0,
+   "read": {
+    "name": null,
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 49.16,
+   "calls": 3,
+   "completion_tokens": 869,
+   "model_s": 57.73,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sv08-238.jpg",
+   "accept": [
+    "sv08-238"
+   ],
+   "slab": false,
+   "read_s": 49.69,
+   "pick": "30th-032",
+   "conf": 0.33,
+   "read": {
+    "name": "Pikachu",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 50.67,
+   "calls": 3,
+   "completion_tokens": 879,
+   "model_s": 53.47,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "swsh9-154.jpg",
+   "accept": [
+    "swsh9-154"
+   ],
+   "slab": false,
+   "read_s": 82.72,
+   "pick": "swsh9-154",
+   "conf": 0.39,
+   "read": {
+    "name": "Charizard V",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Sword & Shield",
+    "hp": "220"
+   },
+   "total_s": 84.41,
+   "calls": 3,
+   "completion_tokens": 1521,
+   "model_s": 87.3,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "ex3-100.jpg",
+   "accept": [
+    "ex3-100"
+   ],
+   "slab": false,
+   "read_s": 43.72,
+   "pick": "ex3-100",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Base",
+    "hp": "120"
+   },
+   "total_s": 44.0,
+   "calls": 3,
+   "completion_tokens": 1010,
+   "model_s": 49.51,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sv03.5-199.jpg",
+   "accept": [
+    "sv03.5-199"
+   ],
+   "slab": false,
+   "read_s": 77.81,
+   "pick": "sv03.5-199",
+   "conf": 0.95,
+   "read": {
+    "name": "Charizard ex",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Obsidian Flames",
+    "hp": "330"
+   },
+   "total_s": 79.42,
+   "calls": 3,
+   "completion_tokens": 1577,
+   "model_s": 93.68,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "ex8-105.jpg",
+   "accept": [
+    "ex8-105"
+   ],
+   "slab": false,
+   "read_s": 30.02,
+   "pick": "ex8-105",
+   "conf": 0.63,
+   "read": {
+    "name": "Latias",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "EX Deoxys",
+    "hp": "80"
+   },
+   "total_s": 31.6,
+   "calls": 3,
+   "completion_tokens": 711,
+   "model_s": 34.91,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base2-58.jpg",
+   "accept": [
+    "base2-58"
+   ],
+   "slab": false,
+   "read_s": 14.74,
+   "pick": null,
+   "conf": 0.0,
+   "read": {
+    "name": null,
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 14.74,
+   "calls": 3,
+   "completion_tokens": 424,
+   "model_s": 19.08,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": false
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "sv02-254.jpg",
+   "accept": [
+    "sv02-254"
+   ],
+   "slab": false,
+   "read_s": 106.8,
+   "pick": "sv02-254",
+   "conf": 0.95,
+   "read": {
+    "name": "Iono",
+    "number": "214",
+    "set_total": "183",
+    "set_name_guess": "151",
+    "hp": null
+   },
+   "total_s": 107.22,
+   "calls": 3,
+   "completion_tokens": 2785,
+   "model_s": 148.6,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "dp1-130.jpg",
+   "accept": [
+    "dp1-130"
+   ],
+   "slab": false,
+   "read_s": 44.86,
+   "pick": "dp1-130",
+   "conf": 0.45,
+   "read": {
+    "name": "ENERGY",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": null
+   },
+   "total_s": 45.09,
+   "calls": 3,
+   "completion_tokens": 1226,
+   "model_s": 52.95,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": false,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "base4-87.jpg",
+   "accept": [
+    "base4-87"
+   ],
+   "slab": false,
+   "read_s": 22.73,
+   "pick": "base4-87",
+   "conf": 0.71,
+   "read": {
+    "name": "Pikachu",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": "Base Set",
+    "hp": "40"
+   },
+   "total_s": 23.76,
+   "calls": 3,
+   "completion_tokens": 684,
+   "model_s": 25.07,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "bw5-101.jpg",
+   "accept": [
+    "bw5-101"
+   ],
+   "slab": false,
+   "read_s": 36.07,
+   "pick": "bw5-101",
+   "conf": 0.42,
+   "read": {
+    "name": "Twist Mountain",
+    "number": "107",
+    "set_total": "108",
+    "set_name_guess": "HeartGold SoulSilver",
+    "hp": null
+   },
+   "total_s": 36.66,
+   "calls": 3,
+   "completion_tokens": 964,
+   "model_s": 41.14,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": true,
+    "set_name": false,
+    "hp": false,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "pl2-112.jpg",
+   "accept": [
+    "pl2-112"
+   ],
+   "slab": false,
+   "read_s": 27.4,
+   "pick": "pl2-112",
+   "conf": 0.95,
+   "read": {
+    "name": "Pikachu",
+    "number": "100",
+    "set_total": "101",
+    "set_name_guess": null,
+    "hp": "40"
+   },
+   "total_s": 28.09,
+   "calls": 3,
+   "completion_tokens": 990,
+   "model_s": 32.85,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "swsh7-215.jpg",
+   "accept": [
+    "swsh7-215"
+   ],
+   "slab": false,
+   "read_s": 137.69,
+   "pick": "swsh7-215",
+   "conf": 0.95,
+   "read": {
+    "name": "Umbreon VMAX",
+    "number": null,
+    "set_total": null,
+    "set_name_guess": null,
+    "hp": "310"
+   },
+   "total_s": 138.09,
+   "calls": 3,
+   "completion_tokens": 3830,
+   "model_s": 191.5,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": false,
+    "set_total": false,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  },
+  {
+   "set": "glasses",
+   "file": "ecard1-62.jpg",
+   "accept": [
+    "ecard1-62"
+   ],
+   "slab": false,
+   "read_s": 42.59,
+   "pick": "ecard1-62",
+   "conf": 0.95,
+   "read": {
+    "name": "Rapidash",
+    "number": "62",
+    "set_total": "165",
+    "set_name_guess": "Expedition",
+    "hp": "70"
+   },
+   "total_s": 43.12,
+   "calls": 3,
+   "completion_tokens": 1257,
+   "model_s": 45.55,
+   "json_ok": 1,
+   "json_bad": 0,
+   "ok": {
+    "name": true,
+    "number": true,
+    "set_total": true,
+    "set_name": false,
+    "hp": true,
+    "printing": true
+   },
+   "wrong_confident": false
+  }
+ ]
+}
