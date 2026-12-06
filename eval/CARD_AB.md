@@ -91,7 +91,8 @@ per card, which the user accepted on Dec 5 ("speed is less important, what we re
 - **Glasses photos:** Qwen4 is worse: 30/39 vs 34/39.
   - Its card boxes come out narrow, cutting off a quarter to a third of the card, so the read sees a cut-off card.
   - Widening the margin from 6% to 25% did not help (still 30/39, `cardab_qwen4-high-glasses-pad25.json`), so the
-    margin was reverted.
+    margin was reverted. Its latency is not comparable: card-vlm was started by mistake alongside Qwen4 during
+    that run, because compose still listed it as an api dependency. That is fixed, and all other runs had one server.
   - Both models read almost no collector numbers on glasses frames (4 and 3 of 39): image matching carries that set.
 - **Overall:**
   - Name 254 vs 241 and printing 264 vs 262.
