@@ -1,0 +1,1698 @@
+{
+ "glasses_funko_wall.jpg": {
+  "timings_ms": {
+   "detect": 43364,
+   "identify": 63395,
+   "comps": 926,
+   "comp_lookups": 19,
+   "total": 138314
+  },
+  "error": null,
+  "items": [
+   {
+    "where": "middle center",
+    "box": [
+     938,
+     533,
+     1417,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "sealed bulk bag of assorted small collectibles (stickers/pins)",
+     "brand": null,
+     "model": "Sports Cards",
+     "key_text": [
+      "$9.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 29.99,
+     "search_query": "Sports Cards",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Sports",
+       "Cards"
+      ],
+      "support": 15,
+      "dropped": [
+       "bulk",
+       "pins",
+       "stickers"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Sports Cards",
+     "stats": {
+      "n": 7,
+      "floor": 200.0,
+      "p25": 225.0,
+      "median": 250.0,
+      "p75": 450.0
+     },
+     "category": {
+      "id": "261329",
+      "name": "Trading Card Lots",
+      "votes": 7
+     }
+    },
+    "deal": {
+     "est_resale": 212.5,
+     "basis": "median ask $250.00 of 7 listings \u00d7 0.85",
+     "fees": 30.81,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 172.69,
+     "buy_price": 29.99,
+     "profit": 142.7,
+     "roi": 4.76,
+     "max_buy": 86.34,
+     "verdict": "BUY",
+     "reason": "~$143 profit (476% ROI)"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     1323,
+     14,
+     1546,
+     272
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure (boxed)",
+     "brand": "Funko",
+     "model": "Bullseye (Marvel) #1546",
+     "key_text": [
+      "POP!",
+      "BULLSEYE",
+      "1546"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Wilson Bethel Signed Daredevil Bullseye 1546",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Wilson",
+       "Bethel",
+       "Signed",
+       "Daredevil",
+       "Bullseye",
+       "POP"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Wilson Bethel Signed Daredevil Bullseye 1546",
+     "stats": {
+      "n": 15,
+      "floor": 90.99,
+      "p25": 90.99,
+      "median": 90.99,
+      "p75": 90.99
+     },
+     "category": {
+      "id": "157002",
+      "name": "Movies",
+      "votes": 15
+     }
+    },
+    "deal": {
+     "est_resale": 77.34,
+     "basis": "median ask $90.99 of 15 listings \u00d7 0.85",
+     "fees": 11.47,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 56.87,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$77; no price tag seen",
+     "max_buy": 28.43
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1417,
+     528,
+     1765,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "plush Christmas gnome dolls",
+     "brand": null,
+     "model": null,
+     "key_text": [
+      "10.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 12.99,
+     "search_query": "assorted plush Christmas gnome dwarf dolls",
+     "confidence": 0.72,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "assorted plush Christmas gnome dwarf dolls",
+     "stats": {
+      "n": 17,
+      "floor": 37.09,
+      "p25": 48.25,
+      "median": 63.18,
+      "p75": 72.99
+     },
+     "category": {
+      "id": "26425",
+      "name": "Other Collectible Lots",
+      "votes": 17
+     }
+    },
+    "deal": {
+     "est_resale": 53.7,
+     "basis": "median ask $63.18 of 17 listings \u00d7 0.85",
+     "fees": 8.08,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 36.62,
+     "buy_price": 12.99,
+     "profit": 23.63,
+     "roi": 1.82,
+     "max_buy": 18.31,
+     "verdict": "MAYBE",
+     "reason": "~$24 profit; thin"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1018,
+     14,
+     1212,
+     306
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure",
+     "brand": "Funko",
+     "model": "Zero #71 (Disney / Nightmare Before Christmas)",
+     "key_text": [
+      "POP!",
+      "Disney",
+      "71",
+      "ZERO",
+      "GLITTER",
+      "2022 FALL",
+      "3000 PCS"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Pop Zero Glitter",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Zero",
+       "Glitter"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Zero Glitter",
+     "stats": {
+      "n": 31,
+      "floor": 15.0,
+      "p25": 34.99,
+      "median": 65.0,
+      "p75": 86.49
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 31
+     }
+    },
+    "deal": {
+     "est_resale": 55.25,
+     "basis": "median ask $65.00 of 31 listings \u00d7 0.85",
+     "fees": 8.31,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 37.94,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$55; no price tag seen",
+     "max_buy": 18.97
+    }
+   },
+   {
+    "where": "middle center",
+    "box": [
+     1090,
+     713,
+     1397,
+     1123
+    ],
+    "item": {
+     "is_item": true,
+     "what": "bulk bag of football trading cards",
+     "brand": "Pro Set",
+     "model": null,
+     "key_text": [
+      "DUANE BICKETT",
+      "PRO SET"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": 5.99,
+     "search_query": "vintage football trading cards bulk lot",
+     "confidence": 0.82,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "vintage football trading cards bulk lot",
+     "stats": {
+      "n": 13,
+      "floor": 9.9,
+      "p25": 14.47,
+      "median": 18.8,
+      "p75": 20.8
+     },
+     "category": {
+      "id": "261329",
+      "name": "Trading Card Lots",
+      "votes": 13
+     }
+    },
+    "deal": {
+     "est_resale": 15.98,
+     "basis": "median ask $18.80 of 13 listings \u00d7 0.85",
+     "fees": 2.69,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 13.29,
+     "buy_price": 5.99,
+     "profit": 7.3,
+     "roi": 1.22,
+     "max_buy": 6.64,
+     "verdict": "PASS",
+     "reason": "~$7 profit after fees"
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     1409,
+     263,
+     1561,
+     508
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop figure in box",
+     "brand": "Funko",
+     "model": "Red Guardian #1482 (Thunderbolts)",
+     "key_text": [
+      "RED GUARDIAN",
+      "1482",
+      "POP!",
+      "THUNDERBOLTS"
+     ],
+     "condition": "unknown",
+     "price_tag_usd": null,
+     "search_query": "Funko POP 1482",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "POP"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko POP 1482",
+     "stats": {
+      "n": 54,
+      "floor": 8.49,
+      "p25": 14.86,
+      "median": 20.49,
+      "p75": 27.96
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 54
+     }
+    },
+    "deal": {
+     "est_resale": 17.42,
+     "basis": "median ask $20.49 of 54 listings \u00d7 0.85",
+     "fees": 2.89,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.53,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$17; no price tag seen",
+     "max_buy": 7.26
+    }
+   },
+   {
+    "where": "top right",
+    "box": [
+     1546,
+     253,
+     1675,
+     492
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! figure",
+     "brand": "Funko",
+     "model": "Kronk #1041",
+     "key_text": [
+      "KRONK",
+      "1041",
+      "Disney",
+      "POP!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Pop Vinyl Disney Kronk Exclusive 1041",
+     "confidence": 0.97,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Vinyl",
+       "Disney",
+       "Kronk",
+       "Exclusive"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Vinyl Disney Kronk Exclusive 1041",
+     "stats": {
+      "n": 72,
+      "floor": 7.99,
+      "p25": 15.0,
+      "median": 20.0,
+      "p75": 25.0
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 72
+     }
+    },
+    "deal": {
+     "est_resale": 17.0,
+     "basis": "median ask $20.00 of 72 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.17,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$17; no price tag seen",
+     "max_buy": 7.08
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     485,
+     691,
+     719,
+     982
+    ],
+    "item": {
+     "is_item": true,
+     "what": "pink plush bunny keychain with lanyard",
+     "brand": null,
+     "model": "Baby Three",
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Baby Three Pink Rabbit Plush",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Baby",
+       "Three",
+       "Pink",
+       "Rabbit",
+       "Plush"
+      ],
+      "support": 15,
+      "dropped": [
+       "bow"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Baby Three Pink Rabbit Plush",
+     "stats": {
+      "n": 95,
+      "floor": 6.0,
+      "p25": 15.0,
+      "median": 18.99,
+      "p75": 25.0
+     },
+     "category": {
+      "id": "230",
+      "name": "Other Stuffed Animals",
+      "votes": 45
+     }
+    },
+    "deal": {
+     "est_resale": 16.14,
+     "basis": "median ask $18.99 of 95 listings \u00d7 0.85",
+     "fees": 2.71,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 13.43,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$16; no price tag seen",
+     "max_buy": 6.71
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     281,
+     352,
+     537,
+     622
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! Games vinyl figure box",
+     "brand": "Funko",
+     "model": "Maggie #40 (Evolve 40)",
+     "key_text": [
+      "MAGGIE",
+      "EVOLVE",
+      "40",
+      "POP! GAMES"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko POP",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "POP"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko POP",
+     "stats": {
+      "n": 48,
+      "floor": 6.0,
+      "p25": 15.0,
+      "median": 18.27,
+      "p75": 28.39
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 48
+     }
+    },
+    "deal": {
+     "est_resale": 15.53,
+     "basis": "median ask $18.27 of 48 listings \u00d7 0.85",
+     "fees": 2.62,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 12.91,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$16; no price tag seen",
+     "max_buy": 6.46
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     31,
+     97,
+     291,
+     393
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "SWEET",
+      "1774",
+      "$9.99"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Funko Pop 1774",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 14,
+      "dropped": [
+       "figure",
+       "sweet"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 55,
+      "floor": 8.99,
+      "p25": 16.0,
+      "median": 22.99,
+      "p75": 44.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 19.54,
+     "basis": "median ask $22.99 of 55 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.34,
+     "buy_price": 9.99,
+     "profit": 6.35,
+     "roi": 0.64,
+     "max_buy": 8.17,
+     "verdict": "PASS",
+     "reason": "~$6 profit after fees"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     0,
+     101,
+     98,
+     401
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "ALBERT",
+      "1586"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Funko Pop 1586",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "albert",
+       "fragment",
+       "name"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 55,
+      "floor": 8.99,
+      "p25": 16.0,
+      "median": 22.99,
+      "p75": 44.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 19.54,
+     "basis": "median ask $22.99 of 55 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.34,
+     "buy_price": 9.99,
+     "profit": 6.35,
+     "roi": 0.64,
+     "max_buy": 8.17,
+     "verdict": "PASS",
+     "reason": "~$6 profit after fees"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     481,
+     639,
+     680,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "plush bunny charm with pink strap and bow",
+     "brand": "Bunny",
+     "model": "pink",
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Bunny pink",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "pink"
+      ],
+      "support": 13,
+      "dropped": [
+       "bow",
+       "charm",
+       "keychain",
+       "strap"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Bunny pink",
+     "stats": {
+      "n": 69,
+      "floor": 4.76,
+      "p25": 11.0,
+      "median": 15.32,
+      "p75": 22.0
+     },
+     "category": {
+      "id": "230",
+      "name": "Other Stuffed Animals",
+      "votes": 34
+     }
+    },
+    "deal": {
+     "est_resale": 13.02,
+     "basis": "median ask $15.32 of 69 listings \u00d7 0.85",
+     "fees": 2.26,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 10.76,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$13; no price tag seen",
+     "max_buy": 5.38
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     475,
+     338,
+     729,
+     605
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure",
+     "brand": "Funko",
+     "model": "POP! Heroes Black Manta #249 (Aquaman, Regal Cinemas Exclusive)",
+     "key_text": [
+      "BLACK MANTA",
+      "249",
+      "AQUAMAN",
+      "POP!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Funko Black Pop Manta Regal Aquaman 249",
+     "confidence": 0.97,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Black",
+       "Pop",
+       "Manta",
+       "Regal",
+       "Aquaman",
+       "Exclusive"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Black Pop Manta Regal Aquaman 249",
+     "stats": {
+      "n": 58,
+      "floor": 4.56,
+      "p25": 9.99,
+      "median": 12.91,
+      "p75": 16.36
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 58
+     }
+    },
+    "deal": {
+     "est_resale": 10.97,
+     "basis": "median ask $12.91 of 58 listings \u00d7 0.85",
+     "fees": 1.97,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 9.0,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$11; no price tag seen",
+     "max_buy": 4.5
+    }
+   },
+   {
+    "where": "middle right",
+    "box": [
+     1505,
+     691,
+     1755,
+     988
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Lot of gnome/dwarf figurines in clear plastic bag",
+     "brand": null,
+     "model": "Disney Seven",
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "Disney Seven Dwarfs",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "consensus": {
+      "words": [
+       "Disney",
+       "Seven",
+       "Dwarfs"
+      ],
+      "support": 15,
+      "dropped": [
+       "christmas",
+       "dwarf",
+       "figurine",
+       "gnome"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Disney Seven Dwarfs",
+     "stats": {
+      "n": 30,
+      "floor": 9.95,
+      "p25": 20.2,
+      "median": 24.99,
+      "p75": 37.1
+     },
+     "category": {
+      "id": "35855",
+      "name": "Snow White",
+      "votes": 30
+     }
+    },
+    "deal": {
+     "est_resale": 21.24,
+     "basis": "median ask $24.99 of 30 listings \u00d7 0.85",
+     "fees": 3.44,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 8.8,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$21; no price tag seen",
+     "max_buy": 4.4
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     0,
+     668,
+     311,
+     842
+    ],
+    "item": {
+     "is_item": true,
+     "what": "clear plastic bag",
+     "brand": null,
+     "model": null,
+     "key_text": [],
+     "condition": "new_sealed",
+     "price_tag_usd": null,
+     "search_query": "clear plastic poly bag sleeve",
+     "confidence": 0.3,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)"
+    },
+    "comps": {
+     "query": "clear plastic poly bag sleeve",
+     "stats": {
+      "n": 76,
+      "floor": 7.69,
+      "p25": 14.34,
+      "median": 23.63,
+      "p75": 35.0
+     },
+     "category": {
+      "id": "184239",
+      "name": "Open-Top Plastic Bags",
+      "votes": 21
+     }
+    },
+    "deal": {
+     "est_resale": 20.09,
+     "basis": "median ask $23.63 of 76 listings \u00d7 0.85",
+     "fees": 3.27,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 7.82,
+     "buy_price": null,
+     "verdict": "CHECK",
+     "reason": "worth ~$20; no price tag seen",
+     "max_buy": 3.91
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     631,
+     52,
+     850,
+     333
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! figure",
+     "brand": "Funko",
+     "model": "Pocahontas #1017",
+     "key_text": [
+      "POCAHONTAS",
+      "1017",
+      "Disney Princess"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 9.99,
+     "search_query": "Funko Pop Disney 1017",
+     "confidence": 0.98,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Disney"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Disney 1017",
+     "stats": {
+      "n": 71,
+      "floor": 6.0,
+      "p25": 11.89,
+      "median": 18.0,
+      "p75": 26.57
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 71
+     }
+    },
+    "deal": {
+     "est_resale": 15.3,
+     "basis": "median ask $18.00 of 71 listings \u00d7 0.85",
+     "fees": 2.59,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 12.71,
+     "buy_price": 9.99,
+     "profit": 2.72,
+     "roi": 0.27,
+     "max_buy": 6.36,
+     "verdict": "PASS",
+     "reason": "~$3 profit after fees"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     688,
+     316,
+     926,
+     591
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! Television vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "APRIL LUDGATE",
+      "502",
+      "Parks and Recreation"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 502",
+     "confidence": 0.98,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 15,
+      "dropped": [
+       "april",
+       "ludgate",
+       "parks",
+       "recreation"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 55,
+      "floor": 8.99,
+      "p25": 16.0,
+      "median": 22.99,
+      "p75": 44.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 19.54,
+     "basis": "median ask $22.99 of 55 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.34,
+     "buy_price": 14.99,
+     "profit": 1.35,
+     "roi": 0.09,
+     "max_buy": 8.17,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     885,
+     306,
+     1100,
+     567
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure",
+     "brand": "Funko",
+     "model": "POP",
+     "key_text": [
+      "Disney",
+      "1328",
+      "DARKWING DUCK"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko POP 1328",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "POP"
+      ],
+      "support": 15,
+      "dropped": [
+       "darkwing",
+       "duck"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 55,
+      "floor": 8.99,
+      "p25": 16.0,
+      "median": 22.99,
+      "p75": 44.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 19.54,
+     "basis": "median ask $22.99 of 55 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.34,
+     "buy_price": 14.99,
+     "profit": 1.35,
+     "roi": 0.09,
+     "max_buy": 8.17,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     1077,
+     292,
+     1264,
+     542
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "GENERAL FRANKY",
+      "1776"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 1776",
+     "confidence": 0.86,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 14,
+      "dropped": [
+       "franky",
+       "general",
+       "park",
+       "south"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 55,
+      "floor": 8.99,
+      "p25": 16.0,
+      "median": 22.99,
+      "p75": 44.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 19.54,
+     "basis": "median ask $22.99 of 55 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.34,
+     "buy_price": 14.99,
+     "profit": 1.35,
+     "roi": 0.09,
+     "max_buy": 8.17,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees"
+    }
+   },
+   {
+    "where": "middle left",
+    "box": [
+     0,
+     398,
+     180,
+     650
+    ],
+    "item": {
+     "is_item": true,
+     "what": "boxed vinyl figure",
+     "brand": "Funko",
+     "model": "Pop",
+     "key_text": [
+      "VICTOR PASGOW",
+      "1586"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop 1586",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop"
+      ],
+      "support": 14,
+      "dropped": [
+       "figure",
+       "pasgow",
+       "victor"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop 1774",
+     "stats": {
+      "n": 55,
+      "floor": 8.99,
+      "p25": 16.0,
+      "median": 22.99,
+      "p75": 44.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 55
+     }
+    },
+    "deal": {
+     "est_resale": 19.54,
+     "basis": "median ask $22.99 of 55 listings \u00d7 0.85",
+     "fees": 3.2,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 16.34,
+     "buy_price": 14.99,
+     "profit": 1.35,
+     "roi": 0.09,
+     "max_buy": 8.17,
+     "verdict": "PASS",
+     "reason": "~$1 profit after fees"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     231,
+     77,
+     485,
+     369
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! MLB figure",
+     "brand": "Funko",
+     "model": "Pop Vinyl",
+     "key_text": [
+      "JULIO",
+      "RODR\u00cdGUEZ",
+      "104",
+      "MLB"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop Vinyl 104",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Vinyl"
+      ],
+      "support": 15,
+      "dropped": [
+       "guez",
+       "julio",
+       "mlb",
+       "rodr",
+       "rodriguez"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Vinyl 104",
+     "stats": {
+      "n": 61,
+      "floor": 6.88,
+      "p25": 14.99,
+      "median": 20.0,
+      "p75": 50.0
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 61
+     }
+    },
+    "deal": {
+     "est_resale": 17.0,
+     "basis": "median ask $20.00 of 61 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.17,
+     "buy_price": 14.99,
+     "profit": -0.82,
+     "roi": -0.05,
+     "max_buy": 7.08,
+     "verdict": "PASS",
+     "reason": "~$-1 profit after fees"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     119,
+     376,
+     393,
+     639
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! Games vinyl figure",
+     "brand": "Funko",
+     "model": "Pop Vinyl",
+     "key_text": [
+      "SUNG JINWOO",
+      "POP! GAMES",
+      "SOLO LELING",
+      "1982"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop Vinyl 1982",
+     "confidence": 0.9,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Vinyl"
+      ],
+      "support": 15,
+      "dropped": [
+       "leling",
+       "sung"
+      ]
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Vinyl 104",
+     "stats": {
+      "n": 61,
+      "floor": 6.88,
+      "p25": 14.99,
+      "median": 20.0,
+      "p75": 50.0
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 61
+     }
+    },
+    "deal": {
+     "est_resale": 17.0,
+     "basis": "median ask $20.00 of 61 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.17,
+     "buy_price": 14.99,
+     "profit": -0.82,
+     "roi": -0.05,
+     "max_buy": 7.08,
+     "verdict": "PASS",
+     "reason": "~$-1 profit after fees"
+    }
+   },
+   {
+    "where": "top center",
+    "box": [
+     836,
+     37,
+     1040,
+     316
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop figure",
+     "brand": "Funko",
+     "model": "James T. Kirk #1689 (Star Trek, Glitter)",
+     "key_text": [
+      "James T. Kirk",
+      "1689",
+      "Glitter"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop Star Plus Trek James 1689",
+     "confidence": 0.96,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)",
+     "consensus": {
+      "words": [
+       "Pop",
+       "Star",
+       "Plus",
+       "Trek",
+       "James",
+       "Kirk"
+      ],
+      "support": 15,
+      "dropped": []
+     }
+    },
+    "comps": {
+     "query": "Funko Pop Star Plus Trek James 1689",
+     "stats": {
+      "n": 33,
+      "floor": 9.6,
+      "p25": 17.99,
+      "median": 19.99,
+      "p75": 24.99
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 33
+     }
+    },
+    "deal": {
+     "est_resale": 16.99,
+     "basis": "median ask $19.99 of 33 listings \u00d7 0.85",
+     "fees": 2.83,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 14.16,
+     "buy_price": 14.99,
+     "profit": -0.83,
+     "roi": -0.06,
+     "max_buy": 7.08,
+     "verdict": "PASS",
+     "reason": "~$-1 profit after fees"
+    }
+   },
+   {
+    "where": "top left",
+    "box": [
+     426,
+     68,
+     688,
+     355
+    ],
+    "item": {
+     "is_item": true,
+     "what": "Funko Pop! vinyl figure (boxed)",
+     "brand": "Funko Pop!",
+     "model": "Supervisor Dedra Meero #784 (Star Wars)",
+     "key_text": [
+      "DEDRA MEERO",
+      "784",
+      "$14.99",
+      "POP!"
+     ],
+     "condition": "new_sealed",
+     "price_tag_usd": 14.99,
+     "search_query": "Funko Pop Supervisor Dedra Meero 784",
+     "confidence": 0.95,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [
+      "often counterfeited: check tags/serials"
+     ],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "Funko Pop Supervisor Dedra Meero 784",
+     "stats": {
+      "n": 37,
+      "floor": 8.0,
+      "p25": 14.92,
+      "median": 17.99,
+      "p75": 30.09
+     },
+     "category": {
+      "id": "149372",
+      "name": "Collectible Figures & Bobbleheads",
+      "votes": 37
+     }
+    },
+    "deal": {
+     "est_resale": 15.29,
+     "basis": "median ask $17.99 of 37 listings \u00d7 0.85",
+     "fees": 2.59,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "buyer",
+     "net_after_fees": 12.7,
+     "buy_price": 14.99,
+     "profit": -2.29,
+     "roi": -0.15,
+     "max_buy": 6.35,
+     "verdict": "PASS",
+     "reason": "~$-2 profit after fees"
+    }
+   },
+   {
+    "where": "bottom right",
+    "box": [
+     1090,
+     962,
+     1661,
+     1326
+    ],
+    "item": {
+     "is_item": true,
+     "what": "toy semi truck with trailer",
+     "brand": "Chevron",
+     "model": null,
+     "key_text": [
+      "Chevron"
+     ],
+     "condition": "used_good",
+     "price_tag_usd": 19.99,
+     "search_query": "Chevron semi truck trailer toy",
+     "confidence": 0.8,
+     "attributes": [],
+     "condition_notes": "",
+     "flags": [],
+     "est_weight_lb": null,
+     "provider": "local:card-qwen4 (aisle)",
+     "price_tag_source": "sticker (verified)"
+    },
+    "comps": {
+     "query": "Chevron semi truck trailer toy",
+     "stats": {
+      "n": 24,
+      "floor": 9.95,
+      "p25": 20.0,
+      "median": 27.48,
+      "p75": 41.24
+     },
+     "category": {
+      "id": "180506",
+      "name": "Contemporary Manufacture",
+      "votes": 14
+     }
+    },
+    "deal": {
+     "est_resale": 23.36,
+     "basis": "median ask $27.48 of 24 listings \u00d7 0.85",
+     "fees": 3.74,
+     "shipping_est": 9.0,
+     "shipping_paid_by": "seller",
+     "net_after_fees": 10.62,
+     "buy_price": 19.99,
+     "profit": -9.37,
+     "roi": -0.47,
+     "max_buy": 5.31,
+     "verdict": "PASS",
+     "reason": "~$-9 profit after fees and shipping"
+    }
+   }
+  ]
+ }
+}

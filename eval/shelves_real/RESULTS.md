@@ -33,9 +33,41 @@ Thrift-style synthetic shelves (`scripts/aisle_eval.py`): 19/24 found and 9/18 t
   character name and number on the box ("Pocahontas #1017").
 - **Bundles.** Comps no longer exclude a word that is in the item's own name (MTG "Bundle" products had 0 comps).
 
+## Round 2: Funko boxes (same day)
+The model had been reading the boxes all along. On the Funko wall it read name and number on 15 of the 16 boxes it
+detected ("ZERO / 71 / GLITTER"), but it put them in `key_text` and answered model "Pop", so the eBay search was a
+generic "Funko Pop vinyl figure".
+
+| Funko wall, 3 runs each | named (of 18) |
+|---|---|
+| Start of the day | 3 |
+| Round 1 (bigger crops, collectible prompt) | 6–9 |
+| Name and number taken from the box text | 8–10 |
+| …applied after the brand is known (look-alikes are often what says "Funko") | 13–17 |
+| …plus a second detection pass in quarters on dense shelves | 15–16 |
+| …plus up to 40 items per shelf (Kronk, the smallest box, had been cut at 30) | **15–17** |
+
+Other changes in this round:
+- The clean-up step dropped boxes under 1.2% of the frame as "stickers". A boxed figure in a wide glasses shot is
+  about 1%, so the threshold is now 0.6%. Price stickers are under 0.5%.
+
+All 8 shelves, final code: products found **83/99** (retail 47/49, glasses 36/50), tags 10 right / 4 wrong of 19,
+0 false deals. Costs: 21 minutes for the 8 shelves and ~370 eBay calls. Synthetic thrift shelves: 19/24 found,
+10/18 tags (baseline 18 and 9).
+
+What the Funko wall is worth on eBay (median asks, not sold prices):
+- Sung Jinwoo #1982: $14.99 sticker → about $66 (MAYBE, about $24 profit)
+- Zero Glitter 2022 Fall Convention #71: no sticker read → about $78 (CHECK)
+- General Franky #1776: $14.99 → about $50 (MAYBE)
+- The rest: $15–35, roughly break-even at the sticker price.
+
 ## Still weak
 - The jewelry pegboard: the model boxes 0–1 items on a wall of dozens of small things.
-- Funko names vary from run to run (6–9 of 18). The 2022 Fall Convention glitter Zero (a limited edition of 3,000,
-  probably the one real find on that wall) was never named.
+- Funko wall: 1–3 boxes are still missed per run, a different set each time (detection varies, and two neighbouring
+  boxes sometimes get merged into one).
+- Bullseye #1546 was searched with an actor's name read off the box ("Wilson Bethel Signed"), so its comps are
+  probably signed copies.
+- Thrift shelves have no too-good guard: a $34.99 leather pouch was called BUY against $340 comps, almost certainly
+  the wrong comps.
 - Some labels still go to the neighbouring column, e.g. the Lorwyn deck once took the Star Trek deck's $74.99.
-- eBay cost: about 4 Browse calls per item, so a 30-item shelf uses ~120 of the 5,000 daily calls.
+- eBay cost: about 4.5 Browse calls per item, so a full 40-item shelf uses ~180 of the 5,000 daily calls.

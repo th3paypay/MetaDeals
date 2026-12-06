@@ -312,3 +312,53 @@ def test_stickers_on_items_do_not_make_a_retail_shelf():
     assert not items.is_retail_shelf(stickers, boxes)
     assert items.is_retail_shelf(rails, boxes)
     assert not items.is_retail_shelf(rails[:2], boxes)  # too few to tell
+
+
+def test_funko_named_from_its_box_text():
+    zero = {"brand": "Funko", "model": "Pop", "what": "Funko Pop vinyl figure (boxed)", "key_text": ["ZERO", "71", "GLITTER", "Disney"],
+            "search_query": "Funko Pop vinyl figure"}
+    items.name_funko(zero)
+    assert zero["model"] == "Zero Glitter Disney #71" and zero["search_query"] == "Funko Pop Zero Glitter Disney 71"
+    sweet = {"brand": "Funko", "model": "Pop", "what": "Funko Pop vinyl figure", "key_text": ["SWEET", "1774", "$9.99", "POP!"]}
+    items.name_funko(sweet)
+    assert sweet["model"] == "Sweet #1774"
+    named = {"brand": "Funko", "model": "Pocahontas #1017", "what": "Funko Pop figure", "key_text": ["POCAHONTAS", "1017"]}
+    items.name_funko(named)
+    assert named["model"] == "Pocahontas #1017"  # already named: untouched
+    mug = {"brand": "Pyrex", "model": None, "what": "mixing bowl", "key_text": ["443", "2.5 QT"]}
+    items.name_funko(mug)
+    assert mug["model"] is None  # not a Funko
+    art = {"brand": None, "model": None, "what": "Pop Art print", "key_text": ["WARHOL", "1962"]}
+    items.name_funko(art)
+    assert art["model"] is None
+
+
+def test_small_boxed_figures_survive_box_cleaning():
+    funko = [[688, 170, 762, 331], [758, 165, 818, 321]]  # two ~1% boxes side by side on a dense wall
+    assert all(b in items.clean_boxes(funko) for b in funko)
+
+
+def test_tile_boxes_map_back_to_the_whole_photo():
+    assert items._untile((0.0, 0.45, 1.0, 1.0), [100, 0, 200, 1000]) == [100, 450, 200, 1000]
+    assert items._untile((0.45, 0.0, 1.0, 0.55), [0, 0, 1000, 1000]) == [450, 0, 1000, 550]
+
+
+async def test_dense_shelves_get_a_second_look_in_quarters(monkeypatch):
+    calls = []
+
+    async def fake_detect(photo, regions=None):
+        calls.append(regions)
+        n = 14 if regions is None else 2
+        return [[i * 60, 0 if regions is None else 600, i * 60 + 50, 300 if regions is None else 900] for i in range(n)]
+
+    monkeypatch.setattr(items, "_detect", fake_detect)
+    boxes = await items._item_boxes(b"")
+    assert calls == [None, items.QUARTERS] and len(boxes) == 16
+    calls.clear()
+
+    async def sparse(photo, regions=None):
+        calls.append(regions)
+        return [[0, 0, 400, 400], [500, 0, 900, 400]]
+
+    monkeypatch.setattr(items, "_detect", sparse)
+    assert len(await items._item_boxes(b"")) == 2 and calls == [None]  # big items are never cut into quarters

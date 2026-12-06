@@ -1,0 +1,142 @@
+{
+ "summary": {
+  "all": {
+   "items": 26,
+   "found": 15,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 156.3
+  },
+  "glasses": {
+   "items": 26,
+   "found": 15,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 156.3
+  },
+  "phone": {
+   "items": 0,
+   "found": 0,
+   "products": 0,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 0
+  }
+ },
+ "shelves": [
+  {
+   "file": "glasses_funko_wall.jpg",
+   "source": "glasses",
+   "items": 26,
+   "found": 15,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [
+    "MAYBE Funko Sung Jinwoo #1982 (Solo Leveling) Funko Pop  tag 14.99 resale 61.62",
+    "MAYBE pound items bag of Christmas gnome/dwarf figurines tag 15.99 resale 57.03",
+    "MAYBE Funko Sweet #1774 Funko Pop vinyl figure Funko Pop tag 9.99 resale 42.5"
+   ],
+   "secs": 156.31,
+   "rows": [
+    {
+     "product": "sweet\\b|buffy",
+     "found": true,
+     "tag": 9.99
+    },
+    {
+     "product": "julio|rodr[i\u00ed]guez",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "dedra|meero",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "pocahontas",
+     "found": false
+    },
+    {
+     "product": "kirk|star trek",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "\\bzero\\b|nightmare before",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "bullseye",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "brisby|secret of nimh",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "red guardian",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "kronk",
+     "found": false
+    },
+    {
+     "product": "franky|one piece",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "darkwing",
+     "found": false
+    },
+    {
+     "product": "pascow|pet sematary",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "jinwoo|solo leveling",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "maggie|evolve",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "black manta|aquaman",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "april|ludgate|parks",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "plush|bunny|rabbit|keychain",
+     "found": true,
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "summary": {
+  "all": {
+   "items": 33,
+   "found": 17,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 170.2
+  },
+  "glasses": {
+   "items": 33,
+   "found": 17,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 170.2
+  },
+  "phone": {
+   "items": 0,
+   "found": 0,
+   "products": 0,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 0
+  }
+ },
+ "shelves": [
+  {
+   "file": "glasses_funko_wall.jpg",
+   "source": "glasses",
+   "items": 33,
+   "found": 17,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [
+    "BUY silver-plated decorative metal cross statue silver tag 19.99 resale 255.83",
+    "MAYBE pound items details toy semi truck with trailer po tag 14.99 resale 59.27",
+    "MAYBE Funko Sung Jinwoo #1982 Funko Pop vinyl figure Fun tag 14.99 resale 56.52",
+    "MAYBE Funko General Franky #1776 boxed vinyl figure Funk tag 14.99 resale 42.5",
+    "MAYBE Cards bag of loose vintage football trading cards  tag 15.99 resale 42.5"
+   ],
+   "secs": 170.179,
+   "rows": [
+    {
+     "product": "sweet\\b|buffy",
+     "found": true,
+     "tag": 9.99
+    },
+    {
+     "product": "julio|rodr[i\u00ed]guez",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "dedra|meero",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "pocahontas",
+     "found": true,
+     "tag": 9.99
+    },
+    {
+     "product": "kirk|star trek",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "\\bzero\\b|nightmare before",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "bullseye",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "brisby|secret of nimh",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "red guardian",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "kronk",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "franky|one piece",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "darkwing",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "pascow|pet sematary",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "jinwoo|solo leveling",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "maggie|evolve",
+     "found": false
+    },
+    {
+     "product": "black manta|aquaman",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "april|ludgate|parks",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "plush|bunny|rabbit|keychain",
+     "found": true,
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

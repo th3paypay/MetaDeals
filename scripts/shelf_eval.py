@@ -3,6 +3,7 @@
 hand-labelled products and price tags (eval/shelves_real/truth.json), scored through /api/v1/items/aisle.
 
   python3 scripts/shelf_eval.py run --token T --label L [--only glasses|phone] [--base URL]   # ~25 eBay calls/shelf
+  python3 scripts/shelf_eval.py run --token T --label L --file glasses_funko_wall.jpg       # one shelf
   python3 scripts/shelf_eval.py score --label L                                             # re-score saved replies
 
 Scores: found = labelled products some scanned item names; tags right/wrong = the price given to that product vs its
@@ -66,6 +67,7 @@ def main():
     ap.add_argument("--token", default="")
     ap.add_argument("--label", required=True)
     ap.add_argument("--only", choices=["glasses", "phone"])
+    ap.add_argument("--file", help="one shelf, e.g. glasses_funko_wall.jpg")
     ap.add_argument("--base", default="http://127.0.0.1:8088")
     a = ap.parse_args()
     truth = json.loads((SET / "truth.json").read_text())["shelves"]
@@ -73,7 +75,7 @@ def main():
     raw = json.loads(raw_path.read_text()) if raw_path.exists() else {}
     if a.cmd == "run":
         for s in truth:
-            if a.only and s["source"] != a.only:
+            if (a.only and s["source"] != a.only) or (a.file and s["file"] != a.file):
                 continue
             t0 = time.time()
             out = subprocess.run(["curl", "-s", "-m", "1800", "-H", f"Authorization: Bearer {a.token}", "-F", f"image=@{SET / s['file']}",

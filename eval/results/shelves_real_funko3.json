@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "all": {
+   "items": 25,
+   "found": 10,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 138.3
+  },
+  "glasses": {
+   "items": 25,
+   "found": 10,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 138.3
+  },
+  "phone": {
+   "items": 0,
+   "found": 0,
+   "products": 0,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "secs": 0
+  }
+ },
+ "shelves": [
+  {
+   "file": "glasses_funko_wall.jpg",
+   "source": "glasses",
+   "items": 25,
+   "found": 10,
+   "products": 18,
+   "tags_labelled": 0,
+   "tags_right": 0,
+   "tags_wrong": 0,
+   "false_deals": 0,
+   "deals": [
+    "BUY Sports Cards sealed bulk bag of assorted small col tag 29.99 resale 212.5",
+    "MAYBE plush Christmas gnome dolls assorted plush Christm tag 12.99 resale 53.7"
+   ],
+   "secs": 138.314,
+   "rows": [
+    {
+     "product": "sweet\\b|buffy",
+     "found": false
+    },
+    {
+     "product": "julio|rodr[i\u00ed]guez",
+     "found": false
+    },
+    {
+     "product": "dedra|meero",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "pocahontas",
+     "found": true,
+     "tag": 9.99
+    },
+    {
+     "product": "kirk|star trek",
+     "found": true,
+     "tag": 14.99
+    },
+    {
+     "product": "\\bzero\\b|nightmare before",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "bullseye",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "brisby|secret of nimh",
+     "found": false
+    },
+    {
+     "product": "red guardian",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "kronk",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "franky|one piece",
+     "found": false
+    },
+    {
+     "product": "darkwing",
+     "found": false
+    },
+    {
+     "product": "pascow|pet sematary",
+     "found": false
+    },
+    {
+     "product": "jinwoo|solo leveling",
+     "found": false
+    },
+    {
+     "product": "maggie|evolve",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "black manta|aquaman",
+     "found": true,
+     "tag": null
+    },
+    {
+     "product": "april|ludgate|parks",
+     "found": false
+    },
+    {
+     "product": "plush|bunny|rabbit|keychain",
+     "found": true,
+     "tag": 12.99
+    }
+   ]
+  }
+ ]
+}

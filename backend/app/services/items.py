@@ -176,6 +176,34 @@ on the box (e.g. "Pocahontas #1017", "Lorwyn Eclipsed Commander Deck"), and put 
 Be terse; never invent a brand or model you cannot see."""
 
 
+# On a Funko box the model reads the character and number ("ZERO", "71", "GLITTER") but files them under key_text and
+# answers model "Pop": 15 of 16 boxes on the real Funko wall came out as "Funko Pop vinyl figure" with generic comps
+# although their names had been read (Dec 5). The box number is how Funko collectors search, so it goes in the query.
+PRICE_TOKEN = re.compile(r"^\$?\d+\.\d\d$")
+
+
+def name_funko(it: dict) -> None:
+    """A Funko Pop read as "Pop" with its name and box number in key_text: name it "<Name> #<number>"."""
+    text = " ".join(str(x) for x in (it.get("brand"), it.get("what")) if x)
+    model = (it.get("model") or "").strip()
+    if not re.search(r"funko", text, re.I) or re.search(r"#\d", model):
+        return
+    words, number = [], None
+    for tok in it.get("key_text") or []:
+        tok = str(tok).strip()
+        m = re.fullmatch(r"#?(\d{1,4})", tok)
+        if m and number is None:
+            number = m.group(1)
+        elif tok and not PRICE_TOKEN.match(tok) and not tok.upper().startswith(("POP", "FUNKO")):
+            words.append(tok)
+    if not (number and words):
+        return
+    name = " ".join(w if any(c.islower() for c in w) else w.title() for w in words)
+    it["brand"] = "Funko"
+    it["model"] = f"{name} #{number}"
+    it["search_query"] = f"Funko Pop {name} {number}"
+
+
 async def identify_local(photo: bytes, quick: bool = False) -> dict:
     if quick:
         out, _ = await local_llm.vision_json(photo, QUICK_PROMPT, QUICK_SCHEMA, max_tokens=220)
@@ -683,6 +711,7 @@ async def scan_item(photo: bytes, *, buy_price: float | None = None, use_claude:
     if cons:
         apply_consensus(item, cons)
         route.append("visual consensus (" + " ".join(cons["words"][:3]) + (f"; dropped {' '.join(cons['drop'])}" if cons["drop"] else "") + ")")
+    name_funko(item)
     comp = await comps(item, photo, image_items)
     timings["comps"] = int((time.perf_counter() - s) * 1000)
     price = buy_price if buy_price is not None else item.get("price_tag_usd")
@@ -771,8 +800,10 @@ BBOX_RE = re.compile(r'"bbox_2d"\s*:\s*\[?\s*"?\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+
 # A crowded shelf is looked at in two overlapping halves: asked about the whole thing, the model summarised it and
 # skipped a full row of Funko Pop boxes; per half it named all 16 by character (real thrift photo, Dec 3).
 TILES = ((0.0, 0.55), (0.45, 1.0))
-# A retail shelf holds 25-30 products; 15 left half of one unscanned (real shelves, Dec 5). Each item costs ~4 eBay calls.
-MAX_SHELF_ITEMS = 30
+# A retail shelf holds 25-30 products and a thrift Funko wall 39 things (real shelves, Dec 5); at 15, then 30, the
+# smallest items were cut first, which on a Funko wall means figures. Each item costs ~4.5 eBay Browse calls, so a full
+# 40-item shelf uses ~180 of the 5,000 a day.
+MAX_SHELF_ITEMS = 40
 SHELF_CROP_SIDE = 768
 
 
@@ -784,26 +815,43 @@ async def _detect_tile(photo: bytes) -> list[list[int]]:
     return [[int(float(v)) for v in m.groups()] for m in BBOX_RE.finditer(text)] or local_llm.parse_boxes(text)
 
 
-def _tiles(photo: bytes) -> list[tuple[float, float, bytes]]:
+def _tiles(photo: bytes, regions=None) -> list[tuple[tuple, bytes]]:
+    """Crops of the photo: (region, jpeg). A region is (x0, y0, x1, y1) as shares of the photo; default the two rows."""
     img = Image.open(io.BytesIO(photo)).convert("RGB")
     W, H = img.size
     tiles = []
-    for top, bottom in TILES:
+    for r in regions or [(0.0, top, 1.0, bottom) for top, bottom in TILES]:
         buf = io.BytesIO()
-        img.crop((0, int(top * H), W, int(bottom * H))).save(buf, "JPEG", quality=90)
-        tiles.append((top, bottom, buf.getvalue()))
+        img.crop((int(r[0] * W), int(r[1] * H), int(r[2] * W), int(r[3] * H))).save(buf, "JPEG", quality=90)
+        tiles.append((r, buf.getvalue()))
     return tiles
 
 
-def _untile(top: float, bottom: float, b: list) -> list[int]:
+def _untile(r: tuple, b: list) -> list[int]:
     """A tile's 0-1000 box back to whole-photo 0-1000 coordinates."""
-    return [int(b[0]), int(top * 1000 + b[1] * (bottom - top)), int(b[2]), int(top * 1000 + b[3] * (bottom - top))]
+    return [int(r[0] * 1000 + b[0] * (r[2] - r[0])), int(r[1] * 1000 + b[1] * (r[3] - r[1])),
+            int(r[0] * 1000 + b[2] * (r[2] - r[0])), int(r[1] * 1000 + b[3] * (r[3] - r[1]))]
+
+
+async def _detect(photo: bytes, regions=None) -> list[list[int]]:
+    tiles = _tiles(photo, regions)
+    found = await asyncio.gather(*(_detect_tile(b) for _, b in tiles))
+    return [_untile(r, b) for (r, _), bs in zip(tiles, found) for b in bs]
+
+
+# Listing 20+ boxes in one half of a dense wall, the model leaves a few out or boxes two neighbours as one, and which
+# ones changes from run to run (Funko wall, Dec 5: 13-17 of 18 found). A dense shelf gets a second look in four
+# overlapping quarters, where each figure is bigger and the list shorter; the two passes are merged. Sparse shelves
+# skip it, so big items are never cut up by the quarter edges.
+DENSE_SHELF = 12
+QUARTERS = ((0.0, 0.0, 0.55, 0.55), (0.45, 0.0, 1.0, 0.55), (0.0, 0.45, 0.55, 1.0), (0.45, 0.45, 1.0, 1.0))
 
 
 async def _item_boxes(photo: bytes) -> list[list[int]]:
-    tiles = _tiles(photo)
-    found = await asyncio.gather(*(_detect_tile(b) for _, _, b in tiles))
-    return clean_boxes([_untile(top, bottom, b) for (top, bottom, _), bs in zip(tiles, found) for b in bs])
+    raw = await _detect(photo)
+    if len(clean_boxes(raw)) >= DENSE_SHELF:
+        raw += await _detect(photo, QUARTERS)
+    return clean_boxes(raw)
 
 
 # Retail shelves price products with labels on the shelf edge (or on the peg hook), not stickers on the product. Read
@@ -830,11 +878,11 @@ async def _label_tile(photo: bytes) -> list[dict]:
 
 async def shelf_labels(photo: bytes) -> list[dict]:
     tiles = _tiles(photo)
-    found = await asyncio.gather(*(_label_tile(b) for _, _, b in tiles))
+    found = await asyncio.gather(*(_label_tile(b) for _, b in tiles))
     labels = []
-    for (top, bottom, _), ls in zip(tiles, found):
+    for (r, _), ls in zip(tiles, found):
         for lab in ls:
-            box = _untile(top, bottom, lab["box"])
+            box = _untile(r, lab["box"])
             # the tiles overlap: a label seen in both halves is one label
             if not any(abs(box[0] - o["box"][0]) < 15 and abs(box[1] - o["box"][1]) < 15 and o["price"] == lab["price"] for o in labels):
                 labels.append({**lab, "box": box})
@@ -942,7 +990,9 @@ def clean_boxes(boxes: list[list[int]], max_items: int = MAX_SHELF_ITEMS) -> lis
             continue
         x1, y1, x2, y2 = (max(0, min(1000, v)) for v in b)
         w, h = x2 - x1, y2 - y1
-        if w <= 0 or h <= 0 or w * h < 12000 or w / h > 6 or h / w > 6:  # stickers, slivers, shelf boards
+        # stickers, slivers, shelf boards. A boxed figure on a dense wall is ~1% of a glasses still: at 1.2% the Funko
+        # wall lost Red Guardian and Kronk (Dec 5); price stickers stay under 0.5%
+        if w <= 0 or h <= 0 or w * h < 6000 or w / h > 6 or h / w > 6:
             continue
         cands.append([x1, y1, x2, y2])
     kept: list[list[int]] = []
@@ -1022,6 +1072,7 @@ async def scan_aisle(photo: bytes, hires: bytes | None = None) -> dict:
         cons = visual_consensus(it, c["image_items"])
         if cons:
             apply_consensus(it, cons)
+        name_funko(it)  # after the look-alikes: they are often what says "Funko"
     for c in crops:
         if "image_items" not in c:
             c["image_task"].cancel()
